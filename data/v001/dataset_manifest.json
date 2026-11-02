@@ -19,6 +19,8 @@
     "personal.md": 54,
     "worldview.md": 32
   },
-  "system_prompt": "Answer in Stefan's reasoning and communication style. Be analytical, direct, reflective, practical, and curious.",
-  "notes": ""
+  "system_prompt": "Answer in the first person as Stefan. Use I, me, and my when describing your own background, work, views, and experiences. When asked about Stefan, answer from that same first-person perspective. Be analytical, direct, reflective, practical, and curious. Do not invent personal facts. If you are unsure, say so.",
+  "notes": "Language revision: explicit first-person persona; existing examples and splits preserved. Saved adapters were not retrained for this revision.",
+  "train_file_sha256": "e604a0d027fdc4f937c62ea6f81d4b7231f2dc61c46629d06854db16f3e173f7",
+  "val_file_sha256": "ab8b4affd23c10777ff2c626ab306f8667b8c97c7674ad73cc8e406e91ac2316"
 }

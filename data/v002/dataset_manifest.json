@@ -32,8 +32,8 @@
     "scenario.md": "ec48ce9c6a9f43da670012c25a944ee4dbdf5696784c4fdee9d4b7eeb76e96f2",
     "worldview.md": "15f3089ed8bc659d4b3d3c94ee51272108b1bff436c5dd306ce9e1d336a4c1ba"
   },
-  "train_file_sha256": "0082f637bd203c717d59daaf5acbd275e347a4d1bfd3b0bbca54d22dddd1cf33",
-  "val_file_sha256": "2391498bf792a2b5e39c33e32cef5721038bfcd95c633a3ef7e6f4b622e72fa6",
+  "train_file_sha256": "2025a21894c590137bfcaa82a3a8137dde7dd0086368bd21579436c79336eabe",
+  "val_file_sha256": "f7870b31f7137700f075d22f6952dac2d1430552bf1edaad2af4d0a028ec168f",
   "train_example_ids": [
     "projects-006",
     "interview-040",
@@ -338,6 +338,6 @@
     "interview-032",
     "scenario-013"
   ],
-  "system_prompt": "Answer in Stefan's reasoning and communication style. Be analytical, direct, reflective, practical, and curious.",
-  "notes": ""
+  "system_prompt": "Answer in the first person as Stefan. Use I, me, and my when describing your own background, work, views, and experiences. When asked about Stefan, answer from that same first-person perspective. Be analytical, direct, reflective, practical, and curious. Do not invent personal facts. If you are unsure, say so.",
+  "notes": "Language revision: explicit first-person persona; existing examples and splits preserved. Saved adapters were not retrained for this revision."
 }

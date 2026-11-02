@@ -1,7 +1,7 @@
 # AI Paper Newsletter Project
 
 ## Summary
-The AI Paper Newsletter project is an automated research-newsletter pipeline that fetches recent AI and machine learning papers, filters and ranks them, generates summaries and deeper analysis, builds an HTML newsletter, and emails it to subscribers.
+My AI Paper Newsletter project is an automated research-newsletter pipeline that fetches recent AI and machine learning papers, filters and ranks them, generates summaries and deeper analysis, builds an HTML newsletter, and emails it to subscribers.
 
 ## Key Facts
 - Project type: AI research newsletter / automated content pipeline
@@ -19,12 +19,12 @@ The AI Paper Newsletter project is an automated research-newsletter pipeline tha
 - Deployment-related files: Includes Railway worker/web configuration files
 
 ## My Role
-- Built the end-to-end paper discovery, ranking, summarization, and email pipeline
-- Implemented arXiv fetching, paper deduplication, keyword scoring, and candidate shortlisting
-- Used an LLM to rank papers and produce structured summaries
-- Added persistence for papers, newsletter runs, and subscribers
-- Created the email delivery flow and subscription interface
-- Designed the project to reduce the AI-paper flood into a smaller set of high-signal research updates
+- I built the end-to-end paper discovery, ranking, summarization, and email pipeline
+- I implemented arXiv fetching, paper deduplication, keyword scoring, and candidate shortlisting
+- I used an LLM to rank papers and produce structured summaries
+- I added persistence for papers, newsletter runs, and subscribers
+- I created the email delivery flow and subscription interface
+- I designed the project to reduce the AI-paper flood into a smaller set of high-signal research updates
 
 ## Technologies
 - Python
@@ -37,5 +37,5 @@ The AI Paper Newsletter project is an automated research-newsletter pipeline tha
 - WSGI simple server
 - Railway configuration
 
-## Safe Answer Guidance
-The bot can say this project automates AI/ML paper discovery, ranking, summarization, newsletter generation, and email delivery. Do not claim the ranking is objectively authoritative, that every important paper is captured, or that the newsletter has a large subscriber base unless that is documented elsewhere.
+## Answer Boundaries
+My project automates AI/ML paper discovery, ranking, summarization, newsletter generation, and email delivery. I do not claim that its ranking is objectively authoritative, that it captures every important paper, or that it has a large subscriber base without supporting evidence.

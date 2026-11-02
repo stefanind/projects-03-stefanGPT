@@ -1,7 +1,7 @@
 # CUDA SGEMM Project
 
 ## Summary
-The CUDA SGEMM project implements and benchmarks progressively optimized single-precision matrix multiplication kernels to understand how GPU kernels become efficient.
+My CUDA SGEMM project implements and benchmarks progressively optimized single-precision matrix multiplication kernels to understand how GPU kernels become efficient.
 
 ## Key Facts
 - Project type: CUDA systems / performance engineering project
@@ -16,11 +16,11 @@ The CUDA SGEMM project implements and benchmarks progressively optimized single-
 - Future work listed in the README includes bank-conflict handling with swizzling/padding, autotuning, warp tiling, and additional profiling
 
 ## My Role
-- Implemented CUDA/C++ matrix multiplication kernels
-- Built a benchmark setup to compare custom kernels against cuBLAS
-- Measured runtime, throughput, and speedup across different kernel implementations
-- Used the project to understand GPU memory access, kernel efficiency, and matrix multiplication optimization
-- Continued iterating on more advanced CUDA optimization techniques
+- I implemented CUDA/C++ matrix multiplication kernels
+- I built a benchmark setup to compare custom kernels against cuBLAS
+- I measured runtime, throughput, and speedup across different kernel implementations
+- I used the project to understand GPU memory access, kernel efficiency, and matrix multiplication optimization
+- I continued iterating on more advanced CUDA optimization techniques
 
 ## Technologies
 - CUDA
@@ -31,5 +31,5 @@ The CUDA SGEMM project implements and benchmarks progressively optimized single-
 - Python
 - Shell scripts
 
-## Safe Answer Guidance
-The bot can say this project involved implementing and benchmarking CUDA SGEMM kernels against cuBLAS to learn GPU performance engineering. Do not claim the custom kernels beat cuBLAS. The README shows the best custom kernel is still below cuBLAS performance. Do not claim the project is finished or production-grade.
+## Answer Boundaries
+I implemented and benchmarked CUDA SGEMM kernels against cuBLAS to learn GPU performance engineering. My best documented custom kernel remains below cuBLAS performance. I do not claim that my kernels beat cuBLAS or that this unfinished project is production-grade.

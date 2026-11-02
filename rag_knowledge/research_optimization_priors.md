@@ -1,7 +1,7 @@
 # Research Optimization Priors Project
 
 ## Summary
-The research-optimization-priors project is independent research on whether teacher-derived or data-derived prior signals can help small language models learn or optimize more effectively.
+My research-optimization-priors project is independent research on whether teacher-derived or data-derived prior signals can help small language models learn or optimize more effectively.
 
 ## Key Facts
 - Project type: independent machine learning research / language model optimization project
@@ -17,12 +17,12 @@ The research-optimization-priors project is independent research on whether teac
 - Later diagnostic work examines teacher norm flow and tries to understand whether large transformation signals come from directional changes, residual stream scale growth, skip connections, attention updates, or MLP updates
 
 ## My Role
-- Designed and implemented research experiments around optimization priors for small language models
-- Modified the baseline GPT training script to test one intervention at a time
-- Built data-prior experiments using token statistics such as bigram priors
-- Built teacher-assisted experiments involving hidden-state geometry, relational KD, transformation matching, and logit distillation
-- Added diagnostic work to interpret teacher signal scale and norm flow
-- Used controlled comparisons against a baseline training script to evaluate whether each added signal helped
+- I designed and implemented research experiments around optimization priors for small language models
+- I modified the baseline GPT training script to test one intervention at a time
+- I built data-prior experiments using token statistics such as bigram priors
+- I built teacher-assisted experiments involving hidden-state geometry, relational KD, transformation matching, and logit distillation
+- I added diagnostic work to interpret teacher signal scale and norm flow
+- I used controlled comparisons against a baseline training script to evaluate whether each added signal helped
 
 ## Technologies
 - Python
@@ -37,5 +37,5 @@ The research-optimization-priors project is independent research on whether teac
 - Adam optimizer
 - Distributed training / DDP
 
-## Safe Answer Guidance
-The bot can say this project explores data-derived and teacher-derived optimization priors for small transformer language models. Do not claim the project proves a general solution for faster LLM training. Do not claim affiliation with OpenAI. Be careful to describe the work as experimental research unless stronger results are documented elsewhere.
+## Answer Boundaries
+I explore data-derived and teacher-derived optimization priors for small transformer language models. I describe this work as experimental research unless stronger results are documented. I do not claim a general solution for faster LLM training or affiliation with OpenAI.

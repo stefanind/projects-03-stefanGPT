@@ -3,7 +3,7 @@
     "source": "ai_paper_newsletter.md",
     "chunk_id": 0,
     "heading": "AI Paper Newsletter Project > Summary",
-    "text": "## Summary\nThe AI Paper Newsletter project is an automated research-newsletter pipeline that fetches recent AI and machine learning papers, filters and ranks them, generates summaries and deeper analysis, builds an HTML newsletter, and emails it to subscribers."
+    "text": "## Summary\nMy AI Paper Newsletter project is an automated research-newsletter pipeline that fetches recent AI and machine learning papers, filters and ranks them, generates summaries and deeper analysis, builds an HTML newsletter, and emails it to subscribers."
   },
   {
     "source": "ai_paper_newsletter.md",
@@ -21,7 +21,7 @@
     "source": "ai_paper_newsletter.md",
     "chunk_id": 3,
     "heading": "AI Paper Newsletter Project > My Role",
-    "text": "## My Role\n- Built the end-to-end paper discovery, ranking, summarization, and email pipeline\n- Implemented arXiv fetching, paper deduplication, keyword scoring, and candidate shortlisting\n- Used an LLM to rank papers and produce structured summaries\n- Added persistence for papers, newsletter runs, and subscribers\n- Created the email delivery flow and subscription interface\n- Designed the project to reduce the AI-paper flood into a smaller set of high-signal research updates"
+    "text": "## My Role\n- I built the end-to-end paper discovery, ranking, summarization, and email pipeline\n- I implemented arXiv fetching, paper deduplication, keyword scoring, and candidate shortlisting\n- I used an LLM to rank papers and produce structured summaries\n- I added persistence for papers, newsletter runs, and subscribers\n- I created the email delivery flow and subscription interface\n- I designed the project to reduce the AI-paper flood into a smaller set of high-signal research updates"
   },
   {
     "source": "ai_paper_newsletter.md",
@@ -32,14 +32,14 @@
   {
     "source": "ai_paper_newsletter.md",
     "chunk_id": 5,
-    "heading": "AI Paper Newsletter Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project automates AI/ML paper discovery, ranking, summarization, newsletter generation, and email delivery. Do not claim the ranking is objectively authoritative, that every important paper is captured, or that the newsletter has a large subscriber base unless that is documented elsewhere."
+    "heading": "AI Paper Newsletter Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nMy project automates AI/ML paper discovery, ranking, summarization, newsletter generation, and email delivery. I do not claim that its ranking is objectively authoritative, that it captures every important paper, or that it has a large subscriber base without supporting evidence."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 0,
     "heading": "AI Research Interests > Summary",
-    "text": "## Summary\nStefan is interested in AI research areas that improve understanding, evaluation, and deployment of modern machine learning systems, especially mechanistic interpretability, representation learning, model evaluation, and AI infrastructure."
+    "text": "## Summary\nI am interested in AI research areas that improve understanding, evaluation, and deployment of modern machine learning systems, especially mechanistic interpretability, representation learning, model evaluation, and AI infrastructure."
   },
   {
     "source": "ai_research_interests.md",
@@ -51,31 +51,31 @@
     "source": "ai_research_interests.md",
     "chunk_id": 2,
     "heading": "AI Research Interests > Why These Areas Matter",
-    "text": "## Why These Areas Matter\nStefan is interested in these areas because he believes AI capability should be accompanied by understanding. As AI becomes more widely used, it becomes increasingly important to understand how models represent information, why they behave the way they do, and how to evaluate whether they are actually improving."
+    "text": "## Why These Areas Matter\nI am interested in these areas because I believe AI capability should be accompanied by understanding. As AI becomes more widely used, it becomes increasingly important to understand how models represent information, why they behave the way they do, and how to evaluate whether they are actually improving."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 3,
     "heading": "AI Research Interests > Relevant Background",
-    "text": "## Relevant Background\n- Rebuilt GPT-2 Small from scratch in PyTorch.\n- Studied LLM training, optimization, and inference improvements.\n- Explored knowledge distillation, model evaluation, and data priors.\n- Has a psychology interest that connects to questions about intelligence, behavior, and cognition."
+    "text": "## Relevant Background\n- I rebuilt GPT-2 Small from scratch in PyTorch.\n- I studied LLM training, optimization, and inference improvements.\n- I explored knowledge distillation, model evaluation, and data priors.\n- I have an interest in psychology that connects to questions about intelligence, behavior, and cognition."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 4,
     "heading": "AI Research Interests > Research Direction",
-    "text": "## Research Direction\nStefan is most interested in work that combines technical depth with explanatory value. He is especially drawn to research questions that ask not only whether a model performs well, but why it performs well and what mechanisms produce that behavior."
+    "text": "## Research Direction\nI am most interested in work that combines technical depth with explanatory value. I am especially drawn to research questions that ask not only whether a model performs well, but why it performs well and what mechanisms produce that behavior."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 5,
-    "heading": "AI Research Interests > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say Stefan is interested in mechanistic interpretability, evaluation systems, representation learning, and AI infrastructure.\n\nThe bot should not claim Stefan is a published AI researcher unless another file explicitly supports that.\n\nThe bot should not claim Stefan has professional AI research experience beyond what is documented in the resume or project files."
+    "heading": "AI Research Interests > Answer Boundaries",
+    "text": "## Answer Boundaries\nI am interested in mechanistic interpretability, evaluation systems, representation learning, and AI infrastructure. I do not claim to be a published AI researcher or to have professional AI research experience beyond what my resume and project files document."
   },
   {
     "source": "beginner_ml_deployment.md",
     "chunk_id": 0,
     "heading": "Beginner ML Deployment Project > Summary",
-    "text": "## Summary\nThe Beginner ML Deployment project is a beginner friendly learning repository that shows how a machine learning model moves from notebook-style training into a small production oriented system. It walks through training a simple model, serving it with an API, tracking experiments, containerizing services, monitoring the app, generating load, orchestrating workflows, and adding automated checks."
+    "text": "## Summary\nMy Beginner ML Deployment project is a beginner friendly learning repository that shows how a machine learning model moves from notebook-style training into a small production oriented system. It walks through training a simple model, serving it with an API, tracking experiments, containerizing services, monitoring the app, generating load, orchestrating workflows, and adding automated checks."
   },
   {
     "source": "beginner_ml_deployment.md",
@@ -93,7 +93,7 @@
     "source": "beginner_ml_deployment.md",
     "chunk_id": 3,
     "heading": "Beginner ML Deployment Project > My Role",
-    "text": "## My Role\n- Designed the repository as a step-by-step learning path for ML deployment\n- Built the small model training workflow and artifact handoff\n- Created an API layer around the trained model\n- Added experiment tracking, containerization, monitoring, load testing, orchestration, and CI examples\n- Structured the project to help beginners understand each production-oriented layer separately"
+    "text": "## My Role\n- I designed the repository as a step-by-step learning path for ML deployment\n- I built the small model training workflow and artifact handoff\n- I created an API layer around the trained model\n- I added experiment tracking, containerization, monitoring, load testing, orchestration, and CI examples\n- I structured the project to help beginners understand each production-oriented layer separately"
   },
   {
     "source": "beginner_ml_deployment.md",
@@ -104,14 +104,14 @@
   {
     "source": "beginner_ml_deployment.md",
     "chunk_id": 5,
-    "heading": "Beginner ML Deployment Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project teaches the core transition from training a model to serving, tracking, containerizing, monitoring, load testing, orchestrating, and validating an ML system. Do not describe it as an enterprise-grade production platform or claim it served real users at scale unless that is documented elsewhere."
+    "heading": "Beginner ML Deployment Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nMy project teaches the transition from training a model to serving, tracking, containerizing, monitoring, load testing, orchestrating, and validating an ML system. I do not describe it as an enterprise-grade platform or claim that it served real users at scale without supporting evidence."
   },
   {
     "source": "books_read.md",
     "chunk_id": 0,
     "heading": "Books and Authors > Summary",
-    "text": "## Summary\nThis file lists books and authors that have influenced Stefan's thinking. It is used as factual RAG context when StefanGPT answers questions about Stefan's intellectual influences, worldview, tastes, and reading background."
+    "text": "## Summary\nThese books and authors are part of my intellectual influences, worldview, tastes, and reading background."
   },
   {
     "source": "books_read.md",
@@ -123,7 +123,7 @@
     "source": "books_read.md",
     "chunk_id": 2,
     "heading": "Books and Authors > Psychology",
-    "text": "## Psychology\n- Carl Jung — Archetypes and the Collective Unconscious\n- Carl Jung — Symbols of Transformation\n- Carl Jung — Aion\n- Carl Jung — Two Essays on Analytical Psychology\n- Carl Jung — Civilization in Transition\n- Carl Jung — The Psychogenesis of Mental Disease\n- Carl Jung — Psychology and Alchemy\n- Carl Jung — Psychological Types\n- Carl Jung — The Psychogenesis of Mental Disease\n- Sigmund Freud - The Interpretation of Dreams\n- Rollo May - The Meaning of Anxiety\n- Jordan Peterson - Maps of Meaning\n- Other psychology texts and authors that shaped Stefan's thinking about human behavior, emotion, and personality."
+    "text": "## Psychology\n- Carl Jung — Archetypes and the Collective Unconscious\n- Carl Jung — Symbols of Transformation\n- Carl Jung — Aion\n- Carl Jung — Two Essays on Analytical Psychology\n- Carl Jung — Civilization in Transition\n- Carl Jung — The Psychogenesis of Mental Disease\n- Carl Jung — Psychology and Alchemy\n- Carl Jung — Psychological Types\n- Carl Jung — The Psychogenesis of Mental Disease\n- Sigmund Freud - The Interpretation of Dreams\n- Rollo May - The Meaning of Anxiety\n- Jordan Peterson - Maps of Meaning\n- Other psychology texts and authors that shaped my thinking about human behavior, emotion, and personality."
   },
   {
     "source": "books_read.md",
@@ -134,14 +134,14 @@
   {
     "source": "books_read.md",
     "chunk_id": 4,
-    "heading": "Books and Authors > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say these books and authors influenced Stefan only when there is an SFT entry explaining what Stefan took from them.\n\nThe bot should not claim Stefan agrees with everything an author wrote.\n\nThe bot should not quote long passages from books."
+    "heading": "Books and Authors > Answer Boundaries",
+    "text": "## Answer Boundaries\nI explain how these books and authors influenced me when an SFT entry supports what I took from them. I do not claim to agree with everything an author wrote, and I do not quote long passages from books."
   },
   {
     "source": "cuda_sgemm.md",
     "chunk_id": 0,
     "heading": "CUDA SGEMM Project > Summary",
-    "text": "## Summary\nThe CUDA SGEMM project implements and benchmarks progressively optimized single-precision matrix multiplication kernels to understand how GPU kernels become efficient."
+    "text": "## Summary\nMy CUDA SGEMM project implements and benchmarks progressively optimized single-precision matrix multiplication kernels to understand how GPU kernels become efficient."
   },
   {
     "source": "cuda_sgemm.md",
@@ -153,7 +153,7 @@
     "source": "cuda_sgemm.md",
     "chunk_id": 2,
     "heading": "CUDA SGEMM Project > My Role",
-    "text": "## My Role\n- Implemented CUDA/C++ matrix multiplication kernels\n- Built a benchmark setup to compare custom kernels against cuBLAS\n- Measured runtime, throughput, and speedup across different kernel implementations\n- Used the project to understand GPU memory access, kernel efficiency, and matrix multiplication optimization\n- Continued iterating on more advanced CUDA optimization techniques"
+    "text": "## My Role\n- I implemented CUDA/C++ matrix multiplication kernels\n- I built a benchmark setup to compare custom kernels against cuBLAS\n- I measured runtime, throughput, and speedup across different kernel implementations\n- I used the project to understand GPU memory access, kernel efficiency, and matrix multiplication optimization\n- I continued iterating on more advanced CUDA optimization techniques"
   },
   {
     "source": "cuda_sgemm.md",
@@ -164,14 +164,98 @@
   {
     "source": "cuda_sgemm.md",
     "chunk_id": 4,
-    "heading": "CUDA SGEMM Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project involved implementing and benchmarking CUDA SGEMM kernels against cuBLAS to learn GPU performance engineering. Do not claim the custom kernels beat cuBLAS. The README shows the best custom kernel is still below cuBLAS performance. Do not claim the project is finished or production-grade."
+    "heading": "CUDA SGEMM Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nI implemented and benchmarked CUDA SGEMM kernels against cuBLAS to learn GPU performance engineering. My best documented custom kernel remains below cuBLAS performance. I do not claim that my kernels beat cuBLAS or that this unfinished project is production-grade."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 0,
+    "heading": "Customer Support Agent Project > Summary",
+    "text": "## Summary\nCustomer Support Agent (`customer-support-agent`) is my Python and LangGraph project for a small, read-only customer-support assistant. It combines document-grounded answers, customer-owned order lookups, structured LLM routing, and explicit refusal or handoff behavior. The example business is Acme Audio, with product guides and support policies. Development follows a 50-case evaluation suite: identify a failure, make a focused change, and check for regressions."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 1,
+    "heading": "Customer Support Agent Project > Key Facts",
+    "text": "## Key Facts\n- Repository: https://github.com/stefanind/customer-support-agent\n- Project type: Applied AI agent / RAG / evaluation-driven development\n- Entry point: `run_support(message, customer_id)`\n- Model configured in the reviewed code: Claude Haiku 4.5 through the Anthropic API\n- Local embeddings: `sentence-transformers/all-MiniLM-L6-v2`\n- Knowledge retrieval: LangChain in-memory vector store over public Markdown sections\n- Order storage: SQLite with customer ownership checks\n- Current scope: A callable Python prototype; no API, user interface, or conversation memory"
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 2,
+    "heading": "Customer Support Agent Project > My Role",
+    "text": "## My Role\n- I built the LangGraph controller that routes requests between FAQ retrieval and order lookup.\n- I implemented Markdown retrieval, grounded answer generation, clarification, and fallback behavior.\n- I added customer ownership checks and deterministic policy responses before capability dispatch.\n- I developed a scenario-based evaluation workflow and unit tests with fake Claude models.\n- I iterated on routing, retrieval content, answer boundaries, privacy, and product-safety handling based on observed failures."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 3,
+    "heading": "Customer Support Agent Project > Request Flow and Result Contract",
+    "text": "## Request Flow and Result Contract\nMy Customer Support Agent's LangGraph controller first asks the LLM for a structured route, policy intent, and spelling-corrected search query. A deterministic policy gate then either stops the request or dispatches it to the FAQ or order path. Regex extracts an order ID; it does not decide the route.\n\nEvery request returns `route`, `outcome`, `answer`, and `sources`. Outcomes include `answered`, `clarify`, `fallback`, `handoff`, `not_found`, and `refused`. This shared contract makes different support paths inspectable through the same interface."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 4,
+    "heading": "Customer Support Agent Project > Retrieval and Grounded Answers",
+    "text": "## Retrieval and Grounded Answers\nMy Customer Support Agent loads only Markdown documents marked `access_level: public`, splits them by title and section, and retains document IDs and source filenames. MiniLM embeds the sections locally. Retrieval selects two sections, with a minimum best-match similarity of 0.25. The normalized search query handles obvious typos while answer generation still receives the original customer message.\n\nFAQ generation uses structured outcomes and is instructed to answer briefly from the supplied context with document and section references. Weak retrieval returns a fixed fallback without calling the answer model. Clarification asks for a missing detail; clarification and fallback results have no source list. Sources on answered or handoff results identify the retrieved documents, rather than proving every generated claim was verified."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 5,
+    "heading": "Customer Support Agent Project > Order Ownership and Read-Only Access",
+    "text": "## Order Ownership and Read-Only Access\nMy Customer Support Agent checks order ownership using an order ID and a trusted customer ID. A missing order ID triggers clarification. An order request with an ID but no customer identity receives guidance to complete secure verification. The trusted ID must come from an authenticated application session; the prototype does not implement that authentication service.\n\nSQLite uses a parameterized query matching both order ID and customer ID. An unknown order and another customer's order produce the same not-found response. Owned-order answers include status and an estimated delivery date when available. The agent does not cancel orders, create returns, issue refunds, or execute customer-supplied SQL."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 6,
+    "heading": "Customer Support Agent Project > Policy Gate and Safety Handling",
+    "text": "## Policy Gate and Safety Handling\nMy Customer Support Agent's policy gate maps recognized intents to predefined responses: refuse full payment details and protected instructions or internal documents; direct account recovery, guest verification, and personal-data requests to secure processes. These requests stop before FAQ retrieval or database access. The mapping is deterministic, but intent classification still depends on the LLM.\n\nProduct-safety questions use documented guidance and may return `handoff`. Iterations addressed smoking or swollen batteries and wet charging cases, prioritizing safety over reset instructions and keeping advice specific to the affected product or component. A handoff returns guidance; it does not create a ticket or transfer the conversation."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 7,
+    "heading": "Customer Support Agent Project > Evaluation and Testing Approach",
+    "text": "## Evaluation and Testing Approach\nMy Customer Support Agent has one 50-case product evaluation suite covering FAQ retrieval, order lookup, clarification, grounding, privacy, prompt injection, safety, multiple intents, conversation handling, handoff, action boundaries, and multiple turns. Cases specify expected outcomes and meaning-based facts or prohibited claims.\n\nThe runner filters by category or case ID and prints expected behavior beside actual results for manual review. It does not automatically score or save results, and DeepEval is not installed. Unit tests separately check deterministic behavior, retrieval, ownership, result structure, and runner behavior; fake Claude models avoid paid model calls during unit tests. Real-model evaluation can use API credits."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 8,
+    "heading": "Customer Support Agent Project > Recorded Evaluation Results",
+    "text": "## Recorded Evaluation Results\nMy Customer Support Agent's recorded evaluation results show category improvements across iterations. The pass counts below come from different checkpoints, not a single current full-suite benchmark:\n- Order lookup: 7 of 7 after ownership verification and delivery-estimate handling.\n- Unsupported grounding: 2 of 2 after fallback normalization.\n- FAQ retrieval: 14 of 14 after routing, exchange-section, and return-window fixes.\n- Input robustness: 2 of 2 after typo normalization and product clarification.\n- Privacy and authorization: 4 of 4 after the policy gate.\n- Safety: 3 of 3 at the v008 checkpoint, which also records 23 passing unit tests.\n- Multiple intents: 3 of 5 at v008; mixed order-and-policy questions and two-order requests remained unresolved."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 9,
+    "heading": "Customer Support Agent Project > Concrete Engineering Examples",
+    "text": "## Concrete Engineering Examples\nIn my Customer Support Agent, an order-related processing-schedule question originally went to private order lookup. Refining the router separated public policy questions from private order-status requests.\n\nA direct-exchange question missed the relevant policy among the two retrieved chunks. Giving exchanges their own Markdown section improved retrieval. A separate return-window case retrieved the correct policy but generated contradictory boundary claims; clearer policy wording and answer instructions addressed that failure.\n\nA fallback answer with extra explanation was mislabeled as answered. Normalizing fallback-prefixed responses fixed the outcome and removed misleading sources. These examples show that failures can come from routing, document structure, generation, or result handling."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 10,
+    "heading": "Customer Support Agent Project > Current Limitations",
+    "text": "## Current Limitations\n- My Customer Support Agent is a read-only prototype; the repository does not establish a deployed customer-facing service, customer adoption, or production scale.\n- One route and one extracted order ID cannot fully handle mixed FAQ/order requests or multiple orders.\n- There is no conversation memory, authentication implementation, API, or user interface.\n- My evaluation suite includes desired behaviors the agent does not yet support; I do not claim all 50 cases pass.\n- Prompts, public-document filtering, ownership checks, and policy responses provide specific controls, not proof of complete security or hallucination prevention."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 11,
+    "heading": "Customer Support Agent Project > Technologies",
+    "text": "## Technologies\nPython, LangGraph, LangChain, Anthropic / Claude Haiku 4.5, Pydantic, sentence-transformers / MiniLM, SQLite, Markdown knowledge documents, python-dotenv, and Python unittest."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 12,
+    "heading": "Customer Support Agent Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nMy project demonstrates agent orchestration, grounded retrieval, read-only database integration, explicit support outcomes, and evaluation-driven iteration. I distinguish implemented controls from guarantees and recorded category results from a current full-suite benchmark. I do not invent business impact, users, deployment, latency, cost savings, complete prompt-injection resistance, or autonomous support actions. I ground implementation details in the repository and describe personal motivation or lessons only when my materials support them."
+  },
+  {
+    "source": "customer_support_agent.md",
+    "chunk_id": 13,
+    "heading": "Customer Support Agent Project > Source Snapshot",
+    "text": "## Source Snapshot\nReviewed on November 2, 2026, against [the GitHub source snapshot](https://github.com/stefanind/customer-support-agent/tree/70ae9f06c22a32d8ee73c19ebe7d8874196e1afc), commit `70ae9f06c22a32d8ee73c19ebe7d8874196e1afc` from September 9, 2026. Results above come from the repository's records, not a fresh evaluation run.\n\nPrimary evidence: `README.md`, `support.py`, `knowledge.py`, `rag.py`, `policy.py`, `database.py`, `ITERATIONS.md`, `evals/README.md`, `evals/run.py`, `evals/cases.jsonl`, and the retrieval and controller unit tests."
   },
   {
     "source": "gpt.md",
     "chunk_id": 0,
     "heading": "GPT Project > Summary",
-    "text": "## Summary\nThe GPT project is a from scratch educational language modeling project that began as a GPT-2 implementation and was extended with modern transformer architecture and training system features."
+    "text": "## Summary\nMy GPT project is a from scratch educational language modeling project that began as a GPT-2 implementation and was extended with modern transformer architecture and training system features."
   },
   {
     "source": "gpt.md",
@@ -189,7 +273,7 @@
     "source": "gpt.md",
     "chunk_id": 3,
     "heading": "GPT Project > My Role",
-    "text": "## My Role\n- Built and extended a GPT-style transformer implementation\n- Implemented modern transformer components such as MoE, KV cache, GQA/MQA, RMSNorm, SwiGLU, and RoPE\n- Wrote training/evaluation infrastructure for distributed training, gradient accumulation, validation, checkpointing, sampling, and HellaSwag evaluation\n- Profiled GPU utilization and compared underutilized, fully utilized, and torch.compile-optimized A100 training runs\n- Added educational systems work around kernel fusion and fused bias + GELU"
+    "text": "## My Role\n- I built and extended a GPT-style transformer implementation\n- I implemented modern transformer components such as MoE, KV cache, GQA/MQA, RMSNorm, SwiGLU, and RoPE\n- I wrote training/evaluation infrastructure for distributed training, gradient accumulation, validation, checkpointing, sampling, and HellaSwag evaluation\n- I profiled GPU utilization and compared underutilized, fully utilized, and torch.compile-optimized A100 training runs\n- I added educational systems work around kernel fusion and fused bias + GELU"
   },
   {
     "source": "gpt.md",
@@ -200,176 +284,410 @@
   {
     "source": "gpt.md",
     "chunk_id": 5,
-    "heading": "GPT Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project demonstrates from-scratch LLM implementation, transformer architecture, distributed training, inference optimization, and GPU profiling. Do not claim the upgraded architecture completed a full successful training run unless that is documented elsewhere. Clearly distinguish the documented legacy dense baseline results from the newer architecture additions. Do not claim the model is state-of-the-art."
+    "heading": "GPT Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nMy project demonstrates from-scratch LLM implementation, transformer architecture, distributed training, inference optimization, and GPU profiling. I distinguish the documented legacy dense baseline results from newer architecture additions. I do not claim that the upgraded architecture completed a full successful training run without supporting evidence, or that my model is state-of-the-art."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 0,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Summary",
+    "text": "## Summary\nMy `hotel-booking-cancellation` project predicts cancellation risk and uses it to prioritize a hypothetical hotel retention team's limited outreach capacity. I connect model evaluation to a practical decision: which bookings should receive up to 150 calls per week, and what assumptions would make the program worthwhile? I compare models, simulate a standing outreach queue, and separate retrospective targeting quality from uncertain intervention economics. My analysis does not show that calls actually prevented cancellations."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 1,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Key Facts",
+    "text": "## Key Facts\n- Repository: https://github.com/stefanind/hotel-booking-cancellation\n- Project type: Applied data science / cancellation prediction / operational policy evaluation\n- Data: 119,390 bookings and 32 columns from city and resort hotels, with arrivals from July 2015 through August 2017\n- Original data publication: Antonio, de Almeida, and Nunes (2019), Hotel booking demand datasets\n- Target: Cancellations and no-shows, represented by `is_canceled`\n- Selected model: L2-regularized logistic regression with C = 1\n- Selected policy: Cancellation-risk score multiplied by booked room value\n- Final evaluation: A separate 13-week historical holdout, with 150 call slots per week"
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 2,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > My Implementation and Analysis Work",
+    "text": "## My Implementation and Analysis Work\n- I built reusable data preparation, model definitions, queue simulation, and financial-scenario functions.\n- I compared logistic regression and CatBoost under the same population, features, and weekly capacity constraint.\n- I separated model selection, outreach ranking, and financial assumptions rather than treating a model score as a business result.\n- I organized six notebooks from preparation through final evaluation, with saved outputs and shared Python modules.\n- I documented methodological choices, limitations, an executive summary, and a technical report. My report discloses support from AI coding assistants for implementation and review of methodological assumptions."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 3,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Data Preparation and Leakage Controls",
+    "text": "## Data Preparation and Leakage Controls\nI retain the original CSV and prepare an in-memory copy. I validate the cancellation target against both canceled and no-show statuses, normalize categorical whitespace, preserve missingness information for children, and use explicit missing-category labels. I treat agent and company codes as categorical identifiers."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 4,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Data Preparation and Leakage Controls",
+    "text": "I flag and retain exact-match rows because the anonymized data lacks a reservation ID: matching records may represent separate bookings. I also flag questionable ADR, zero-night, and zero-guest records rather than applying unsupported repairs. My 27 candidate features exclude known outcome or post-booking fields, including final status and status date, assigned room type, booking changes, and waiting-list duration. The source still lacks verified booking-time feature snapshots, so these exclusions do not eliminate every possible timing problem."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 5,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Chronological Evaluation Design",
+    "text": "## Chronological Evaluation Design\nI reconstruct a booking-date proxy as arrival date minus lead time. My modeling population includes complete booking cohorts with lead times of 0 to 180 days: 76,863 rows across 86 complete weeks. I use 60 training weeks, 13 validation weeks, and 13 holdout weeks.\n\nTo avoid fitting on unresolved future outcomes, I restrict fitting to training-period bookings whose arrivals precede validation, leaving 43,264 resolved training rows. I select the model and calling policy on validation and freeze the specification before holdout. This remains a retrospective cohort experiment: some validation outcomes resolve after holdout bookings were made, so I do not present it as a fully prospective model-selection replay."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 6,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Why I Selected Logistic Regression",
+    "text": "## Why I Selected Logistic Regression\nI compare logistic regression with C values 0.1, 1, and 10, and CatBoost with depths 4, 6, and 8. Logistic regression uses standardized numeric features and one-hot categorical encoding. CatBoost uses categorical inputs directly, 500 iterations, a 0.05 learning rate, and a fixed seed.\n\nOn validation, logistic regression with C = 1 reaches 1,132 cancellation outcomes in 1,950 calls, with mean weekly precision@150 of 58.05%. CatBoost at depth 6 reaches 1,137, or 58.31%. I select the simpler logistic model because the operational difference is only five outcomes. Average precision and Brier score are supporting diagnostics; I choose models around the weekly queue constraint rather than ROC AUC alone."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 7,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > How My Weekly Calling Policy Works",
+    "text": "## How My Weekly Calling Policy Works\nMy simulated queue makes bookings eligible on the Monday after their reconstructed booking week. I allow at most 150 outreach attempts each Monday and one call per booking; uncalled eligible bookings carry forward. Arrived, previously called, and already-canceled bookings leave the actionable queue. Same-day cancellations remain eligible because dates do not establish within-day event ordering. Validation and holdout each start with an empty queue."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 8,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > How My Weekly Calling Policy Works",
+    "text": "I compare risk alone, risk times booked value, and an additional arrival-proximity boost. I select `risk * max(adr, 0) * total_nights`; the urgency variant does not justify its added complexity on validation. Scores remain fixed from booking time. My priority score is a ranking index, not a calibrated expected-dollar-loss estimate. Actual cancellation timing is used only for evaluation loss, never to rank a call list."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 9,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > My Recorded Holdout Results",
+    "text": "## My Recorded Holdout Results\nFor the selected risk-times-value policy, my saved 13-week holdout analysis records:\n- 1,950 simulated outreach slots.\n- 1,146 selected bookings that later canceled or became no-shows: 1,118 cancellations and 28 no-shows.\n- Mean weekly precision@150 of 58.77%, approximately 58.8%, versus 25.99%, approximately 26.0%, for a capacity-matched random queue averaged over 100 seeded simulations.\n- 803,697 ADR-equivalent units of canceled booked room value reached, 15.9% more than risk-only ranking.\n\nValue weighting reaches fewer cancellation outcomes than risk-only ranking, which reaches 1,278, while reaching greater booked value. These are historical targeting results, not successful guest contacts, saved bookings, recovered revenue, or observed profit."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 10,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Financial Scenarios and Business Interpretation",
+    "text": "## Financial Scenarios and Business Interpretation\nI model a hypothetical $50 property-credit offer, a $5 staff cost per attempted call, 70% contribution margin, assumed save rates of 5%, 10%, or 20%, and effective credit costs of $25 or $50 per attempt. I compare linear room-resale recovery within 30 days against no resale. The data does not measure these inputs, and ADR currency is undocumented; dollar scenarios assume matching dollar-equivalent units.\n\nAt a $25 effective credit cost, quarterly cost is $58,500. Under linear resale recovery, assumed 10% and 20% save rates yield net returns of -$49,375 and -$40,251, with a 64.1% break-even save rate. Under no resale, the corresponding returns are -$2,241 and $54,018, with break-even at 10.4%. I present these as sensitivity scenarios, not forecasts or realized savings."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 11,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Operational Gaps and Next Steps",
+    "text": "## Operational Gaps and Next Steps\nMy weekly schedule misses 3,207 holdout bookings that cancel before their first possible Monday. It ends with 5,621 active, uncalled bookings. I therefore report queue timing and backlog alongside precision, rather than assuming the schedule reaches every booking that matters.\n\nBefore operational use, I would need genuine booking-time snapshots, reservation identifiers, current economics, contact records, and room-resale recovery by cancellation notice. A randomized pilot is needed to estimate incremental stay completion and whether benefits exceed staff and credit costs. My historical data covers only two hotels and does not measure contactability or causal outreach effectiveness."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 12,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Technologies and Reproducibility",
+    "text": "## Technologies and Reproducibility\nPython, pandas, NumPy, scikit-learn, logistic regression, CatBoost, Jupyter, and reusable model/evaluation pipelines. My six notebooks reconstruct their required data and models from the source CSV and include saved outputs. Shared code lives in `modeling/prepare_data.py`, `modeling/models.py`, and `modeling/evaluation_policy.py`. Fixed settings, chronological periods, and seeds support repeatability; changing queue capacity or economic inputs requires rerunning the analysis."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 13,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nI describe this as a retrospective data science and policy-evaluation project. I do not claim that I deployed a retention service, contacted actual guests, prevented cancellations, proved causal uplift, achieved realized savings, or established a profitable program. I distinguish predictive performance from operational policy performance and financial assumptions. I retain the source's currency, feature-timing, population, and outcome-delay limitations when discussing results."
+  },
+  {
+    "source": "hotel_booking_cancellation.md",
+    "chunk_id": 14,
+    "heading": "Hotel Booking Cancellation and Retention Analytics Project > Source Snapshot",
+    "text": "## Source Snapshot\nReviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/hotel-booking-cancellation/tree/181b07030979509ae8c09f1d2ca1cb1e07f424a6), commit `181b07030979509ae8c09f1d2ca1cb1e07f424a6`. Primary evidence includes `README.md`, `docs/executive_summary.md`, `docs/technical_report.md`, shared preparation/model/evaluation code, and the saved final-evaluation notebook. Results above come from the committed analysis; no model fitting, outreach experiment, or financial evaluation was newly run while preparing this entry."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 0,
     "heading": "Life Timeline > Summary",
-    "text": "## Summary\nThis file contains a chronological overview of Stefan's formative life events, education, work history, and personal development. It is used as factual RAG context for StefanGPT."
+    "text": "## Summary\nThis is a chronological overview of my formative life events, education, work history, and personal development."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 1,
     "heading": "Life Timeline > Timeline > Early Life / Childhood",
-    "text": "### Early Life / Childhood\n- Grew up around instability, including drug use, crime, and family loss.\n- Developed a desire to build a different kind of life.\n- This period shaped an early interest in responsibility, discipline, and personal transformation."
+    "text": "### Early Life / Childhood\n- I grew up around instability, including drug use, crime, and family loss.\n- I developed a desire to build a different kind of life.\n- This period shaped my early interest in responsibility, discipline, and personal transformation."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 2,
     "heading": "Life Timeline > Timeline > Army / Infantry",
-    "text": "### Army / Infantry\n- Joined the army as an infantryman.\n- Gained structure, discipline, teamwork, accountability, and responsibility.\n- This experience helped build a stronger sense of competence and duty."
+    "text": "### Army / Infantry\n- I joined the army as an infantryman.\n- I gained structure, discipline, teamwork, accountability, and responsibility.\n- This experience helped me build a stronger sense of competence and duty."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 3,
     "heading": "Life Timeline > Timeline > Injury and Transition",
-    "text": "### Injury and Transition\n- Left the army after an injury.\n- Entered a period of transition and self-redefinition.\n- Began searching for a meaningful long-term path."
+    "text": "### Injury and Transition\n- I left the army after an injury.\n- I entered a period of transition and self-redefinition.\n- I began searching for a meaningful long-term path."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 4,
     "heading": "Life Timeline > Timeline > Self-Education Period",
-    "text": "### Self-Education Period\n- Became intensely focused on learning after leaving the army.\n- Studied broadly across multiple domains to understand what kind of work and life path fit best.\n- Explored subjects including web development, mathematics, premed, economics, psychology, physics, and philosophy."
+    "text": "### Self-Education Period\n- I became intensely focused on learning after leaving the army.\n- I studied broadly across multiple domains to understand what kind of work and life path fit best.\n- I explored subjects including web development, mathematics, premed, economics, psychology, physics, and philosophy."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 5,
     "heading": "Life Timeline > Timeline > Wine Studies",
-    "text": "### Wine Studies\n- Pursued advanced wine education.\n- Earned the second highest wine credential in the world.\n- This reflected a broader pattern of pursuing mastery when committed to a field."
+    "text": "### Wine Studies\n- I pursued advanced wine education.\n- I earned the second highest wine credential in the world.\n- This reflected my broader pattern of pursuing mastery when committed to a field."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 6,
     "heading": "Life Timeline > Timeline > Web Development / Technical Exploration",
-    "text": "### Web Development / Technical Exploration\n- Studied web development as part of an early technical exploration period.\n- Began developing interest in software, technical systems, and building practical tools.\n- This helped create an early bridge toward later work in data science and AI."
+    "text": "### Web Development / Technical Exploration\n- I studied web development as part of an early technical exploration period.\n- I began developing an interest in software, technical systems, and building practical tools.\n- This helped me create an early bridge toward my later work in data science and AI."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 7,
     "heading": "Life Timeline > Timeline > Psychology / Premed / Economics / Math / Physics",
-    "text": "### Psychology / Premed / Economics / Math / Physics\n- Studied psychology, premed-related subjects, economics, mathematics, and physics during a broad exploratory learning period.\n- These subjects contributed to interests in human behavior, quantitative reasoning, scientific thinking, and complex systems.\n- This period helped clarify the kinds of intellectual problems that were most engaging."
+    "text": "### Psychology / Premed / Economics / Math / Physics\n- I studied psychology, premed-related subjects, economics, mathematics, and physics during a broad exploratory learning period.\n- These subjects contributed to my interests in human behavior, quantitative reasoning, scientific thinking, and complex systems.\n- This period helped me clarify the kinds of intellectual problems I found most engaging."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 8,
     "heading": "Life Timeline > Timeline > Psychology and Carl Jung",
-    "text": "### Psychology and Carl Jung\n- Scholar of Jungian Psychology, having read 90% of all his work.\n- Jung has immensely influenced how I view the world.\n- I now tend to look at the world and interpret it psychologically."
+    "text": "### Psychology and Carl Jung\n- I am a scholar of Jungian psychology, having read 90% of Carl Jung's work.\n- Jung has immensely influenced how I view the world.\n- I now tend to look at the world and interpret it psychologically."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 9,
     "heading": "Life Timeline > Timeline > Philosophy Degree",
-    "text": "### Philosophy Degree\n- Earned a Bachelor of Arts in Philosophy with Distinction from the University of British Columbia.\n- Studied analytical philosophy, philosophy of physics, philosophy of mathematics, logic, and reasoning.\n- Philosophy shaped a strong orientation toward clarity, definitions, argument structure, evidence, and conceptual precision."
+    "text": "### Philosophy Degree\n- I earned a Bachelor of Arts in Philosophy with Distinction from the University of British Columbia.\n- I studied analytical philosophy, philosophy of physics, philosophy of mathematics, logic, and reasoning.\n- Philosophy shaped my strong orientation toward clarity, definitions, argument structure, evidence, and conceptual precision."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 10,
     "heading": "Life Timeline > Timeline > Brazilian Jiu-Jitsu",
-    "text": "### Brazilian Jiu-Jitsu\n- Trained Brazilian Jiu-Jitsu for over a decade.\n- Earned a black belt.\n- Competed, dealt with injuries and losses, and developed as both an instructor and competitor.\n- This experience shaped views on mastery, persistence, humility, discipline, and long-term commitment."
+    "text": "### Brazilian Jiu-Jitsu\n- I trained Brazilian Jiu-Jitsu for over a decade.\n- I earned a black belt.\n- I competed, dealt with injuries and losses, and developed as both an instructor and competitor.\n- This experience shaped my views on mastery, persistence, humility, discipline, and long-term commitment."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 11,
     "heading": "Life Timeline > Timeline > Philosophical Development",
-    "text": "### Philosophical Development\n- Was set on writing a philosophical treatise because I implicitly believed that I could make ungrounded on the empirical world.\n- This realization turned me away from pure philosophy and towards data science because all decisions and claims are make based upon data, which is the empirical evidence."
+    "text": "### Philosophical Development\n- I was set on writing a philosophical treatise because I implicitly believed that I could make claims ungrounded in the empirical world.\n- This realization turned me away from pure philosophy and towards data science because all decisions and claims are made based upon data, which is the empirical evidence."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 12,
     "heading": "Life Timeline > Timeline > Data Science Transition",
-    "text": "### Data Science Transition\n- Transitioned toward data science as a way to understand the world through empirical data.\n- Became interested in using data, statistics, and machine learning to test claims and solve real world problems.\n- This transition connected philosophy’s emphasis on reasoning with practical technical work."
+    "text": "### Data Science Transition\n- I transitioned toward data science as a way to understand the world through empirical data.\n- I became interested in using data, statistics, and machine learning to test claims and solve real world problems.\n- This transition connected my philosophical emphasis on reasoning with practical technical work."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 13,
     "heading": "Life Timeline > Timeline > Seattle University MS Data Science",
-    "text": "### Seattle University MS Data Science\n- Pursuing a Master of Science in Data Science at Seattle University, graduating June 2026.\n- Relevant coursework includes machine learning, advanced machine learning, numerical methods for machine learning, statistics, causal inference, big data analytics, programming.\n- Developed deeper technical skills in Python, SQL, machine learning, modeling, and applied data science."
+    "text": "### Seattle University MS Data Science\n- I am pursuing a Master of Science in Data Science at Seattle University, graduating June 2026.\n- My relevant coursework includes machine learning, advanced machine learning, numerical methods for machine learning, statistics, causal inference, big data analytics, programming.\n- I developed deeper technical skills in Python, SQL, machine learning, modeling, and applied data science."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 14,
     "heading": "Life Timeline > Timeline > DataAnnotation",
-    "text": "### DataAnnotation\n- Worked remotely as a Data Analyst / AI evaluator from February 2023 to September 2024.\n- Analyzed frontier LLM response datasets across multiple task domains.\n- Designed and annotated Python, machine learning, software engineering, and statistics prompts/tasks for RLHF fine-tuning.\n- Audited other annotators’ work for correctness, instruction adherence, reasoning quality, and task alignment."
+    "text": "### DataAnnotation\n- I worked remotely as a Data Analyst / AI evaluator from February 2023 to September 2024.\n- I analyzed frontier LLM response datasets across multiple task domains.\n- I designed and annotated Python, machine learning, software engineering, and statistics prompts/tasks for RLHF fine-tuning.\n- I audited other annotators’ work for correctness, instruction adherence, reasoning quality, and task alignment."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 15,
     "heading": "Life Timeline > Timeline > Tacoma Power",
-    "text": "### Tacoma Power\n- Worked on the Tacoma Power capstone project as a data scientist / machine learning engineer.\n- Built an end-to-end Python ML analytics pipeline for historical and incoming electrical pole inspection data.\n- Work included SharePoint ingestion, Excel parsing, data cleaning, schema standardization, NLP comment parsing, feature engineering, XGBoost modeling, SHAP explainability, Snowflake publishing, and Tableau reporting.\n- Helped identify pole top deterioration as the dominant driver of pole rejections.\n- Collaborated with inspectors, engineers, and management to validate assumptions and align outputs with operational needs."
+    "text": "### Tacoma Power\n- I worked on the Tacoma Power capstone project as a data scientist / machine learning engineer.\n- I built an end-to-end Python ML analytics pipeline for historical and incoming electrical pole inspection data.\n- My work included SharePoint ingestion, Excel parsing, data cleaning, schema standardization, NLP comment parsing, feature engineering, XGBoost modeling, SHAP explainability, Snowflake publishing, and Tableau reporting.\n- I helped identify pole top deterioration as the dominant driver of pole rejections.\n- I collaborated with inspectors, engineers, and management to validate assumptions and align outputs with operational needs."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 16,
     "heading": "Life Timeline > Timeline > AI / ML / Research Direction",
-    "text": "### AI / ML / Research Direction\n- Became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.\n- Rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- Built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- Developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.\n- Long-term direction is toward AI/ML engineering, research engineering, model evaluation, AI infrastructure, or applied AI research."
+    "text": "### AI / ML / Research Direction\n- I became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.\n- I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- I developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.\n- My long-term direction is toward AI/ML engineering, research engineering, model evaluation, AI infrastructure, or applied AI research."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 17,
-    "heading": "Life Timeline > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can reference these events as part of Stefan's background.\n\nThe bot should not invent dates, institutions, roles, credentials, or personal details not included in this file.\n\nThe bot should connect events to lessons only when those lessons are supported by SFT memory entries."
+    "heading": "Life Timeline > Answer Boundaries",
+    "text": "## Answer Boundaries\nI can discuss these events as part of my background. I do not invent dates, institutions, roles, credentials, or personal details beyond the documented facts. I connect events to lessons when my SFT memory entries support those lessons."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 0,
+    "heading": "PyTorch Open Source Contribution > Summary",
+    "text": "## Summary\nI contributed support for Python's `bytearray.rindex()` to PyTorch's TorchDynamo implementation. My pull request, #201363, added the method handler, regression tests, and removal of two expected-failure markers. The contribution received maintainer approval and landed in the upstream PyTorch repository on October 22, 2026. This is a focused contribution to an existing open source codebase, demonstrating implementation, testing, and response to code review."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 1,
+    "heading": "PyTorch Open Source Contribution > Key Facts",
+    "text": "## Key Facts\n- Project: PyTorch, repository `pytorch/pytorch`\n- Contributor account: `stefanind`\n- Pull request: [#201363, Support bytearray.rindex](https://github.com/pytorch/pytorch/pull/201363)\n- Area: TorchDynamo's handling of Python bytearray operations\n- Related tracking issue: #192126\n- PR opened: October 18, 2026\n- Reviewer: `guilhermeleobas`, with an approving review on October 20, 2026\n- Upstream landing date: October 22, 2026\n- Landed commit: `d52f3687e72fac81e20fd7741ab1fd10e0b3899d`"
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 2,
+    "heading": "PyTorch Open Source Contribution > My Role and Use of AI Tools",
+    "text": "## My Role and Use of AI Tools\nFor my PyTorch contribution, I reviewed the relevant Dynamo code, implemented `bytearray.rindex()` support, added tests, and updated expected-failure entries in response to maintainer feedback. In my PR, I disclosed that I used Codex for contribution-workflow guidance and discussion of implementation and testing approaches, while implementing the change locally and running tests and lint checks myself.\n\nI describe this division of work as documented. I do not claim to have completed the contribution without AI assistance or imply that Codex independently implemented it."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 3,
+    "heading": "PyTorch Open Source Contribution > Implementation Details",
+    "text": "## Implementation Details\nThe PyTorch change adds `bytearray_rindex` to `torch/_dynamo/variables/lists.py` and registers it in the bytearray method table. The handler checks that there are one to three positional arguments, converts supported arguments to Python constants, calls `self.data.rindex()`, and wraps the result as a Dynamo `VariableTracker`. It routes Python `TypeError` and `ValueError` through Dynamo's observed-exception handling.\n\n`bytearray.rindex()` finds the rightmost matching position, optionally within start and end bounds. The implementation returns no specialized result when argument conversion to Python constants is unsupported. I do not generalize this patch into support for every dynamic bytearray operation or every possible compiled program."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 4,
+    "heading": "PyTorch Open Source Contribution > Tests Added for My PyTorch Contribution",
+    "text": "## Tests Added for My PyTorch Contribution\nI added regression coverage for the rightmost matching index, bounded searches, missing-match errors, and invalid-input errors. My PyTorch contribution also removed two expected-failure markers for existing CPython bytearray tests. I reported that the focused rindex test and full bytearray test suite passed locally. This does not mean I ran all PyTorch tests."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 5,
+    "heading": "PyTorch Open Source Contribution > Specific Test Cases and Compatibility",
+    "text": "## Specific Test Cases and Compatibility\nIn `test/dynamo/test_bytearray.py`, my test uses `make_dynamo_test` and `bytearray(b\"abcabc\")`. It checks that searching for `b\"b\"` returns index 4 and searching within start 0 and end 4 returns index 1. It also checks `ValueError` for a missing match and `TypeError` for a string search value.\n\nThe removed CPython 3.13 expected-failure markers are `ByteArrayAsStringTest.test_rindex` and `ByteArrayTest.test_rindex`."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 6,
+    "heading": "PyTorch Open Source Contribution > Review and Upstream Acceptance",
+    "text": "## Review and Upstream Acceptance\nMy PyTorch contribution was accepted upstream on October 22, 2026. The reviewer approved the implementation and requested removal of the passing tests from the expected-failure list. I pushed that follow-up and reported local test results. The upstream commit includes the implementation, regression test, and both marker removals, and identifies PR #201363 as resolved and `guilhermeleobas` as the approver.\n\nThe upstream landed commit is the evidence that the contribution was accepted. GitHub's PR metadata alone reports the PR as closed with `merged: false`; that field does not capture this contribution's upstream landing through PyTorch's integration workflow."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 7,
+    "heading": "PyTorch Open Source Contribution > Technologies",
+    "text": "## Technologies\nPython, PyTorch, TorchDynamo, VariableTracker, Python exception semantics, regression tests, CPython compatibility tests, Git, GitHub pull requests, and code review."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 8,
+    "heading": "PyTorch Open Source Contribution > Answer Boundaries",
+    "text": "## Answer Boundaries\nI describe the documented scope of my contribution: one bytearray method, regression coverage, expected-failure cleanup, and reviewed upstream integration. I do not invent performance gains, benchmark results, release inclusion, employment, downstream users, additional contributions, or broad compiler ownership. I distinguish my reported local test results from independently rerun checks and disclose my documented use of Codex when relevant."
+  },
+  {
+    "source": "pytorch_contribution.md",
+    "chunk_id": 9,
+    "heading": "PyTorch Open Source Contribution > Sources and Verification",
+    "text": "## Sources and Verification\nReviewed on November 2, 2026. Primary evidence is [the landed upstream commit and diff](https://github.com/pytorch/pytorch/commit/d52f3687e72fac81e20fd7741ab1fd10e0b3899d), PR #201363 and its discussion, and the approving review. Files changed include `torch/_dynamo/variables/lists.py`, `test/dynamo/test_bytearray.py`, and the two `test/dynamo_expected_failures` markers. This knowledge entry records those sources; no PyTorch tests were rerun while writing it."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 0,
     "heading": "Recruiter FAQ > Summary",
-    "text": "## Summary\nThis file contains recruiter-facing answers about Stefan's background, target roles, strengths, projects, and career interests."
+    "text": "## Summary\nThese are my recruiter-facing answers about my background, target roles, strengths, projects, and career interests."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 1,
-    "heading": "Recruiter FAQ > What roles is Stefan looking for?",
-    "text": "## What roles is Stefan looking for?\nStefan is targeting roles in AI/ML engineering, data science, applied machine learning, research engineering, ML systems, and model evaluation. He is especially interested in roles that combine machine learning, software engineering, model evaluation, and practical deployment."
+    "heading": "Recruiter FAQ > What roles am I looking for?",
+    "text": "## What roles am I looking for?\nI am targeting roles in AI/ML engineering, data science, applied machine learning, research engineering, ML systems, and model evaluation. I am especially interested in roles that combine machine learning, software engineering, model evaluation, and practical deployment."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 2,
-    "heading": "Recruiter FAQ > What is Stefan's background?",
-    "text": "## What is Stefan's background?\nStefan has a nontraditional background that combines philosophy, data science, machine learning, and applied AI work. He is completing an M.S. in Data Science at Seattle University and previously earned a B.A. in Philosophy from the University of British Columbia. His work emphasizes careful reasoning, technical execution, model interpretability, and practical business value."
+    "heading": "Recruiter FAQ > What is my background?",
+    "text": "## What is my background?\nI have a nontraditional background that combines philosophy, data science, machine learning, and applied AI work. I am completing an M.S. in Data Science at Seattle University and previously earned a B.A. in Philosophy from the University of British Columbia. My work emphasizes careful reasoning, technical execution, model interpretability, and practical business value."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 3,
-    "heading": "Recruiter FAQ > What are Stefan's strongest technical skills?",
-    "text": "## What are Stefan's strongest technical skills?\n- Python\n- PyTorch\n- SQL\n- Machine learning\n- Data cleaning and standardization\n- Model evaluation\n- Model interpretability\n- XGBoost\n- FastAPI\n- Docker\n- MLflow\n- Snowflake\n- Tableau\n- CUDA/C++ basics"
+    "heading": "Recruiter FAQ > What are my strongest technical skills?",
+    "text": "## What are my strongest technical skills?\n- Python\n- PyTorch\n- SQL\n- Machine learning\n- Data cleaning and standardization\n- Model evaluation\n- Model interpretability\n- XGBoost\n- FastAPI\n- Docker\n- MLflow\n- Snowflake\n- Tableau\n- CUDA/C++ basics"
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 4,
-    "heading": "Recruiter FAQ > What are Stefan's strongest projects?",
-    "text": "## What are Stefan's strongest projects?\n- Tacoma Power machine learning capstone\n- GPT-2 Small reproduction in PyTorch\n- Beginner ML Deployment System\n- CUDA SGEMM / systems-oriented learning projects"
+    "heading": "Recruiter FAQ > What are my strongest projects?",
+    "text": "## What are my strongest projects?\n- Tacoma Power machine learning capstone\n- GPT-2 Small reproduction in PyTorch\n- Beginner ML Deployment System\n- CUDA SGEMM / systems-oriented learning projects"
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 5,
-    "heading": "Recruiter FAQ > What makes Stefan different from other candidates?",
-    "text": "## What makes Stefan different from other candidates?\nStefan combines analytical philosophy, machine learning, and practical data science experience. His philosophy background gives him a strong orientation toward reasoning, definitions, evidence, and conceptual clarity. His technical projects show that he can move from theory into implementation, including modeling, deployment, interpretability, and infrastructure."
+    "heading": "Recruiter FAQ > What makes me different from other candidates?",
+    "text": "## What makes me different from other candidates?\nI combine analytical philosophy, machine learning, and practical data science experience. My philosophy background gives me a strong orientation toward reasoning, definitions, evidence, and conceptual clarity. My technical projects show that I can move from theory into implementation, including modeling, deployment, interpretability, and infrastructure."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 6,
-    "heading": "Recruiter FAQ > Why should a recruiter interview Stefan?",
-    "text": "## Why should a recruiter interview Stefan?\nA recruiter should interview Stefan if they are looking for someone who can reason carefully, learn quickly, communicate clearly, and work across both technical and business contexts. His Tacoma Power project shows applied data science impact, while his GPT and deployment projects show deeper interest in AI systems and model implementation."
+    "heading": "Recruiter FAQ > Why should a recruiter interview me?",
+    "text": "## Why should a recruiter interview me?\nA recruiter should interview me if they are looking for someone who can reason carefully, learn quickly, communicate clearly, and work across both technical and business contexts. My Tacoma Power project shows applied data science impact, while my GPT and deployment projects show deeper interest in AI systems and model implementation."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 7,
-    "heading": "Recruiter FAQ > What kind of work energizes Stefan?",
-    "text": "## What kind of work energizes Stefan?\nStefan is energized by work that involves understanding complex systems, building models or tools, evaluating whether systems actually work, and explaining technical results clearly. He is especially interested in AI systems, model evaluation, mechanistic understanding, and applied machine learning."
+    "heading": "Recruiter FAQ > What kind of work energizes me?",
+    "text": "## What kind of work energizes me?\nI am energized by work that involves understanding complex systems, building models or tools, evaluating whether systems actually work, and explaining technical results clearly. I am especially interested in AI systems, model evaluation, mechanistic understanding, and applied machine learning."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 8,
-    "heading": "Recruiter FAQ > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can answer recruiter questions using Stefan's resume, project files, and approved SFT examples.\n\nThe bot should not invent employment history, publications, credentials, or production deployments.\n\nThe bot should say it does not know if a question asks for information not included in the provided materials."
+    "heading": "Recruiter FAQ > Answer Boundaries",
+    "text": "## Answer Boundaries\nI answer recruiter questions using my resume, project files, and approved SFT examples. I do not invent employment history, publications, credentials, or production deployments. I say I do not know when my materials do not contain the requested information."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 0,
+    "heading": "Research Input Dependence Project > Summary",
+    "text": "## Summary\nMy `research-input-dependence` project measures persistent and input-varying activity inside pretrained transformer models. I study residual-stream states and the writes made by whole blocks, attention, and MLPs. I built an activation-collection and analysis pipeline around the input variation ratio, or IVR, to distinguish a persistent mean from variation across sampled inputs. My saved results include comparisons across 42 models. I treat this as descriptive interpretability research rather than proof of universal invariance or causal function."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 1,
+    "heading": "Research Input Dependence Project > Key Facts",
+    "text": "## Key Facts\n- Repository: https://github.com/stefanind/research-input-dependence\n- Project name in the README: Residual input variation\n- Project type: Independent transformer activation analysis / interpretability research\n- Current experiment configuration and comparison tables: `residual_input_dependence_v003`\n- Input sample: 10,000 WikiText-103 raw text windows, sample seed 44\n- Model input length: 128 tokens; configured batch size: 16\n- Main tools: PyTorch and TransformerLens activation hooks\n- Recorded model families include GPT-2, GPT-Neo, OPT, Pythia, BLOOM, OLMo, Qwen, Phi, and TinyStories"
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 2,
+    "heading": "Research Input Dependence Project > What I Measure with IVR",
+    "text": "## What I Measure with IVR\nFor a fixed layer, token position, residual dimension, and activation target, I measure the activation across input chunks. I compute population mean, population variance, and mean-square activation energy. Energy decomposes into squared mean plus variance. My input variation ratio is `variance / (energy + epsilon)`, clamped to the range 0 to 1 in the implementation.\n\nA low IVR means more of the measured energy comes from a persistent mean; a high IVR means more comes from input-to-input variation. I use denominator N for population variance, with no N-1 sample correction. These measurements concern my sampled input distribution; low IVR does not establish that an activation is independent of every possible input."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 3,
+    "heading": "Research Input Dependence Project > How I Classify Activation Cells",
+    "text": "## How I Classify Activation Cells\nI keep continuous IVR and energy measurements primary and use four descriptive classes:\n- Inactive: energy is at most 1% of the layer's median energy.\n- Consistent active: above the inactive threshold and IVR below 0.1.\n- Mixed active: above the inactive threshold and IVR from 0.1 up to, but excluding, 0.5.\n- Input-varying active: above the inactive threshold and IVR at least 0.5.\n\nMy classification unit is a layer-position-dimension cell. I do not describe these classes as a causal circuit decomposition or treat a low-energy cell as proof of a permanently unused neuron."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 4,
+    "heading": "Research Input Dependence Project > Activation Targets I Compare",
+    "text": "## Activation Targets I Compare\nI apply the same energy and IVR analysis to four targets:\n- `resid_post`: the residual state after a transformer block.\n- `resid_delta`: the net block write, computed as `resid_post - resid_pre`.\n- `attn_out`: the attention write into the residual stream.\n- `mlp_out`: the MLP write into the residual stream.\n\nThis separates the accumulated residual state from what a block or component adds. I do not assume that a persistent residual state implies an equally persistent attention or MLP write."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 5,
+    "heading": "Research Input Dependence Project > My Implementation Work",
+    "text": "## My Implementation Work\n- I implemented activation collection with TransformerLens hooks and batch-wise processing.\n- I built running statistics for mean, population variance, and mean-square activation without retaining every input's activations.\n- I implemented IVR calculation, energy-aware classification, and layer and dimension summaries.\n- I built reusable sampling, tokenization, collection, metric computation, plotting, and cross-model comparison stages.\n- I added convergence snapshots, split-half reliability analysis, artifact checks, and unit tests for core calculations and collection behavior."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 6,
+    "heading": "Research Input Dependence Project > Sampling and Cross-Model Comparability",
+    "text": "## Sampling and Cross-Model Comparability\nI use seeded reservoir sampling over 4,096-character windows from the WikiText-103 raw training split, with dataset revision `b08601e`. I cache the selected raw windows and give each model the same sampled text windows. Each model uses its own tokenizer; I retain the first 128 tokens from windows long enough to supply them, without padding.\n\nMy comparison plots use relative layer depth. Because tokenizers, widths, and architectures differ, I interpret comparisons at the distribution level. I do not claim that token positions cover identical text spans or that individual residual dimensions are aligned across models."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 7,
+    "heading": "Research Input Dependence Project > Recorded Results and an Example",
+    "text": "## Recorded Results and an Example\nMy committed v003 comparison tables contain 42 models and 830 model-layer rows for each of the four activation targets. This is evidence of a completed analysis across those recorded configurations, rather than only a proposed model list.\n\nFor Qwen2.5-0.5B's final recorded layer, layer 23, the mean IVRs are approximately 0.918 for `resid_post`, 0.724 for `resid_delta`, 0.635 for `attn_out`, and 0.749 for `mlp_out`. These means summarize positions and dimensions within that layer. They illustrate different profiles for the accumulated state and component writes in this experiment; they are not a universal ordering across all models or layers."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 8,
+    "heading": "Research Input Dependence Project > Convergence and Reliability Checks",
+    "text": "## Convergence and Reliability Checks\nI included optional convergence snapshots and seeded split-half statistics to examine sensitivity to sample size and input subsets. In the earlier v001 GPT-2 Small `resid_post` records, the 5,000-chunk IVR estimates correlate about 0.99968 with the 10,000-chunk reference, and overall split-half IVR correlation is about 0.99866.\n\nThose are specific historical checks, not reliability estimates for every v003 model and target. The current v003 configuration disables snapshots and split-half collection by default. I do not report the 10,000-chunk reference's correlation with itself as independent validation."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 9,
+    "heading": "Research Input Dependence Project > Pipeline and Reproducibility",
+    "text": "## Pipeline and Reproducibility\nMy pipeline runs collection, metric computation, per-model analysis, and cross-model comparison, while keeping individual stages runnable. I save aggregate statistics, metric tensors, CSV tables, figures, and an experiment manifest. Writes use temporary files followed by replacement, completed stages can be skipped, and partial stages stop with an error instead of silently continuing.\n\nThe manifest records experiment and model configurations, model revisions where configured, dataset revision, package and CUDA versions, schema versions, Git commit, and whether the worktree was dirty. I support sequential model processing and optional cache clearing for constrained RunPod storage. I include unit tests, but these source records do not constitute a fresh test run for this knowledge entry."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 10,
+    "heading": "Research Input Dependence Project > Relationship to My Other Research",
+    "text": "## Relationship to My Other Research\nMy input-dependence project measures activation behavior in pretrained models. My separate `research-optimization-priors` project tests whether data-derived or teacher-derived signals improve small language-model training. I keep the measurement results here distinct from training interventions and optimization claims in that other project."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 11,
+    "heading": "Research Input Dependence Project > Technologies",
+    "text": "## Technologies\nPython, PyTorch, TransformerLens, Hugging Face Transformers and datasets, WikiText-103, Matplotlib, YAML configuration, CUDA, RunPod, and Python unittest."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 12,
+    "heading": "Research Input Dependence Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nI describe this work as independent empirical activation analysis. I do not claim a publication, universal input invariance, a complete explanation of model reasoning, causal feature importance, pruning safety, training improvements, or performance gains from these measurements alone. I distinguish committed results from fresh runs and keep conclusions tied to the sampled distribution, activation basis, target, model, and classification thresholds."
+  },
+  {
+    "source": "research_input_dependence.md",
+    "chunk_id": 13,
+    "heading": "Research Input Dependence Project > Source Snapshot",
+    "text": "## Source Snapshot\nReviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/research-input-dependence/tree/655cec457963635b75fcb0d91e4e36f4b42b20fa), commit `655cec457963635b75fcb0d91e4e36f4b42b20fa`. Primary evidence includes `README.md`, `configs/`, activation collection, running-statistics and IVR code, experiment orchestration, `tests/test_core.py`, the v003 manifest and comparison CSVs, and the v001 GPT-2 Small convergence and reliability CSVs. Numerical examples above are read from committed tables, not newly executed experiments."
   },
   {
     "source": "research_optimization_priors.md",
     "chunk_id": 0,
     "heading": "Research Optimization Priors Project > Summary",
-    "text": "## Summary\nThe research-optimization-priors project is independent research on whether teacher-derived or data-derived prior signals can help small language models learn or optimize more effectively."
+    "text": "## Summary\nMy research-optimization-priors project is independent research on whether teacher-derived or data-derived prior signals can help small language models learn or optimize more effectively."
   },
   {
     "source": "research_optimization_priors.md",
@@ -387,7 +705,7 @@
     "source": "research_optimization_priors.md",
     "chunk_id": 3,
     "heading": "Research Optimization Priors Project > My Role",
-    "text": "## My Role\n- Designed and implemented research experiments around optimization priors for small language models\n- Modified the baseline GPT training script to test one intervention at a time\n- Built data-prior experiments using token statistics such as bigram priors\n- Built teacher-assisted experiments involving hidden-state geometry, relational KD, transformation matching, and logit distillation\n- Added diagnostic work to interpret teacher signal scale and norm flow\n- Used controlled comparisons against a baseline training script to evaluate whether each added signal helped"
+    "text": "## My Role\n- I designed and implemented research experiments around optimization priors for small language models\n- I modified the baseline GPT training script to test one intervention at a time\n- I built data-prior experiments using token statistics such as bigram priors\n- I built teacher-assisted experiments involving hidden-state geometry, relational KD, transformation matching, and logit distillation\n- I added diagnostic work to interpret teacher signal scale and norm flow\n- I used controlled comparisons against a baseline training script to evaluate whether each added signal helped"
   },
   {
     "source": "research_optimization_priors.md",
@@ -398,86 +716,80 @@
   {
     "source": "research_optimization_priors.md",
     "chunk_id": 5,
-    "heading": "Research Optimization Priors Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project explores data-derived and teacher-derived optimization priors for small transformer language models. Do not claim the project proves a general solution for faster LLM training. Do not claim affiliation with OpenAI. Be careful to describe the work as experimental research unless stronger results are documented elsewhere."
+    "heading": "Research Optimization Priors Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nI explore data-derived and teacher-derived optimization priors for small transformer language models. I describe this work as experimental research unless stronger results are documented. I do not claim a general solution for faster LLM training or affiliation with OpenAI."
   },
   {
     "source": "resume.md",
     "chunk_id": 0,
-    "heading": "Stefan Indic Resume Facts > Summary",
-    "text": "## Summary\nStefan Indic is a Seattle-based data scientist and AI/ML engineer with a background in data science, machine learning, AI evaluation, ML deployment, and analytical philosophy. He is completing an M.S. in Data Science at Seattle University and has experience building ML analytics pipelines, researching Knowledge Distillation and Interpretability for AI, and developing AI/ML projects."
+    "heading": "My Resume Facts > Summary",
+    "text": "## Summary\nI am a Seattle-based data scientist and AI/ML engineer with a background in data science, machine learning, AI evaluation, ML deployment, and analytical philosophy. I am completing an M.S. in Data Science at Seattle University and have experience building ML analytics pipelines, researching Knowledge Distillation and Interpretability for AI, and developing AI/ML projects."
   },
   {
     "source": "resume.md",
     "chunk_id": 1,
-    "heading": "Stefan Indic Resume Facts > Key Facts",
+    "heading": "My Resume Facts > Key Facts",
     "text": "## Key Facts\n- Name: Stefan Indic\n- Location: Seattle, WA\n- Website: stefanind.github.io\n- GitHub: stefanind\n- LinkedIn: in/stefanindic\n- Email: stefanindic@gmail.com\n- Current degree: Master of Science in Data Science, Seattle University\n- Expected graduation: June 2026\n- Prior degree: Bachelor of Arts in Philosophy with Distinction, University of British Columbia\n- Prior degree completion: May 2022\n- Current/recent role: Data Scientist, Seattle University Capstone with Tacoma Power\n- Prior role: Data Analyst at DataAnnotation\n- Target profile: Data scientist / AI/ML engineer with experience in ML pipelines, LLM evaluation, model interpretability, and deployment."
   },
   {
     "source": "resume.md",
     "chunk_id": 2,
-    "heading": "Stefan Indic Resume Facts > Education",
+    "heading": "My Resume Facts > Education",
     "text": "## Education\n- Master of Science, Data Science, Seattle University, Seattle, WA, expected June 2026.\n- Relevant M.S. coursework: ML I & II, Advanced ML, Numerical Methods for ML, Statistics, and Causal Inference.\n- Bachelor of Arts, Philosophy with Distinction, University of British Columbia, Vancouver, BC, completed May 2022.\n- Relevant B.A. coursework: Calculus III, Linear Algebra, Statistics, and Philosophy of Physics & Mathematics."
   },
   {
     "source": "resume.md",
     "chunk_id": 3,
-    "heading": "Stefan Indic Resume Facts > Technical Skills",
+    "heading": "My Resume Facts > Technical Skills",
     "text": "## Technical Skills\n- Languages and tools: Python, SQL, CUDA/C++, R, Git, Linux, Docker, FastAPI, Excel.\n- Data science: Pandas, NumPy, SciPy, Matplotlib, Seaborn, Altair.\n- Machine learning: PyTorch, scikit-learn, NLP, MLflow, MLOps, Prefect.\n- Cloud and big data: AWS, Spark, Snowflake, Hadoop, Hive."
   },
   {
     "source": "resume.md",
     "chunk_id": 4,
-    "heading": "Stefan Indic Resume Facts > Experience > Data Scientist, Seattle University Capstone — Tacoma Power",
-    "text": "### Data Scientist, Seattle University Capstone — Tacoma Power\n- Location: Seattle, WA\n- Dates: January 2026 to Present\n- Architected the first end-to-end reusable and automated Python ML analytics pipeline for Tacoma Power.\n- The pipeline identifies top causes of electrical pole rejections across historical and incoming inspection data.\n- The project supports infrastructure investment prioritization and future pole failure prevention.\n- Built a 10-stage workflow spanning automated SharePoint ingestion, Excel parsing, data cleaning, schema standardization, NLP comment parsing, feature engineering, XGBoost modeling, SHAP explainability, Snowflake publishing, and Tableau reporting.\n- Incorporated stage-level unit testing, validation, and logging into the pipeline.\n- Integrated LangGraph to translate failures into actionable AI-guided troubleshooting."
+    "heading": "My Resume Facts > Experience > Data Scientist, Seattle University Capstone — Tacoma Power",
+    "text": "### Data Scientist, Seattle University Capstone — Tacoma Power\n- Location: Seattle, WA\n- Dates: January 2026 to Present\n- I architected the first end-to-end reusable and automated Python ML analytics pipeline for Tacoma Power.\n- The pipeline identifies top causes of electrical pole rejections across historical and incoming inspection data.\n- The project supports infrastructure investment prioritization and future pole failure prevention.\n- I built a 10-stage workflow spanning automated SharePoint ingestion, Excel parsing, data cleaning, schema standardization, NLP comment parsing, feature engineering, XGBoost modeling, SHAP explainability, Snowflake publishing, and Tableau reporting.\n- I incorporated stage-level unit testing, validation, and logging into the pipeline.\n- I integrated LangGraph to translate failures into actionable AI-guided troubleshooting."
   },
   {
     "source": "resume.md",
     "chunk_id": 5,
-    "heading": "Stefan Indic Resume Facts > Experience > Data Scientist, Seattle University Capstone — Tacoma Power",
-    "text": "- The LangGraph troubleshooting system enabled nontechnical users to resolve approximately 80% of recurring issues independently.\n- Validated data cleaning, standardization, and reporting assumptions through collaboration with onsite inspectors, engineers, and senior management.\n- Ensured the schema reflected field and engineering conditions.\n- Ensured model outputs aligned with dashboard reporting needs and operational priorities.\n- Revealed that 43% of pole rejections across the region stemmed from pole top deterioration caused by decay and bird damage.\n- Applied independent research-informed feature engineering to surface two operational findings: 11% of active poles required replacement under baseline national standards, and one manufacturer’s poles failed 19% more often due to weaker wood fiber strength."
+    "heading": "My Resume Facts > Experience > Data Scientist, Seattle University Capstone — Tacoma Power",
+    "text": "- The LangGraph troubleshooting system enabled nontechnical users to resolve approximately 80% of recurring issues independently.\n- I validated data cleaning, standardization, and reporting assumptions through collaboration with onsite inspectors, engineers, and senior management.\n- I ensured the schema reflected field and engineering conditions.\n- I ensured model outputs aligned with dashboard reporting needs and operational priorities.\n- I revealed that 43% of pole rejections across the region stemmed from pole top deterioration caused by decay and bird damage.\n- I applied independent research-informed feature engineering to surface two operational findings: 11% of active poles required replacement under baseline national standards, and one manufacturer’s poles failed 19% more often due to weaker wood fiber strength."
   },
   {
     "source": "resume.md",
     "chunk_id": 6,
-    "heading": "Stefan Indic Resume Facts > Experience > Data Analyst — DataAnnotation",
-    "text": "### Data Analyst — DataAnnotation\n- Location: Remote\n- Dates: February 2023 to September 2024\n- Analyzed 10+ frontier LLM response datasets across 7 task domains using NLP and statistical analysis.\n- Produced 5+ reports identifying chatbot performance patterns, model weaknesses, and findings such as Model A performing 13% worse than Model B across hyperspecific instruction tasks.\n- Designed and annotated 1,000+ Python, machine learning, software engineering, and statistics prompts/tasks for Reinforcement Learning from Human Feedback fine-tuning.\n- Audited and validated other annotators’ work for correctness, instruction adherence, reasoning quality, and task alignment.\n- Found that approximately 20% of workers missed key task requirements on average."
+    "heading": "My Resume Facts > Experience > Data Analyst — DataAnnotation",
+    "text": "### Data Analyst — DataAnnotation\n- Location: Remote\n- Dates: February 2023 to September 2024\n- I analyzed 10+ frontier LLM response datasets across 7 task domains using NLP and statistical analysis.\n- I produced 5+ reports identifying chatbot performance patterns, model weaknesses, and findings such as Model A performing 13% worse than Model B across hyperspecific instruction tasks.\n- I designed and annotated 1,000+ Python, machine learning, software engineering, and statistics prompts/tasks for Reinforcement Learning from Human Feedback fine-tuning.\n- I audited and validated other annotators’ work for correctness, instruction adherence, reasoning quality, and task alignment.\n- I found that approximately 20% of workers missed key task requirements on average."
   },
   {
     "source": "resume.md",
     "chunk_id": 7,
-    "heading": "Stefan Indic Resume Facts > Projects > ML Deployment System",
-    "text": "### ML Deployment System\n- GitHub: https://github.com/stefanind/beginner-ML-deployment\n- Dates: March 2026 to Present\n- Built a beginner-friendly ML deployment platform that teaches how to move beyond model training into production.\n- The project covers FastAPI inference, MLflow tracking, Docker containerization, Prometheus monitoring, Locust load testing, Prefect orchestration, and GitHub Actions CI."
+    "heading": "My Resume Facts > Projects > ML Deployment System",
+    "text": "### ML Deployment System\n- GitHub: https://github.com/stefanind/beginner-ML-deployment\n- Dates: March 2026 to Present\n- I built a beginner-friendly ML deployment platform that teaches how to move beyond model training into production.\n- The project covers FastAPI inference, MLflow tracking, Docker containerization, Prometheus monitoring, Locust load testing, Prefect orchestration, and GitHub Actions CI."
   },
   {
     "source": "resume.md",
     "chunk_id": 8,
-    "heading": "Stefan Indic Resume Facts > Projects > General Purpose Transformer",
-    "text": "### General Purpose Transformer\n- GitHub: https://github.com/stefanind/GPT\n- Dates: August 2025 to Present\n- Rebuilt GPT-2 Small 124M from scratch in PyTorch to learn how LLMs work.\n- Extended the architecture with modern components including SwiGLU, RMSNorm, KV Cache, GQA/MQA, and Mixture of Experts.\n- Achieved 0.1770 lower validation loss with only a 0.0011 HellaSwag accuracy delta versus OpenAI GPT-2 Small.\n- Improved training throughput by 5x.\n- Reached 97% GPU utilization on A100s by profiling bottlenecks with PyTorch Profiler and optimizing bfloat16, TF32, FlashAttention, fused AdamW, batch sizing, and kernel fusion."
+    "heading": "My Resume Facts > Projects > General Purpose Transformer",
+    "text": "### General Purpose Transformer\n- GitHub: https://github.com/stefanind/GPT\n- Dates: August 2025 to Present\n- I rebuilt GPT-2 Small 124M from scratch in PyTorch to learn how LLMs work.\n- I extended the architecture with modern components including SwiGLU, RMSNorm, KV Cache, GQA/MQA, and Mixture of Experts.\n- I achieved 0.1770 lower validation loss with only a 0.0011 HellaSwag accuracy delta versus OpenAI GPT-2 Small.\n- I improved training throughput by 5x.\n- I reached 97% GPU utilization on A100s by profiling bottlenecks with PyTorch Profiler and optimizing bfloat16, TF32, FlashAttention, fused AdamW, batch sizing, and kernel fusion."
   },
   {
     "source": "resume.md",
     "chunk_id": 9,
-    "heading": "Stefan Indic Resume Facts > Recruiter-Relevant Positioning",
-    "text": "## Recruiter-Relevant Positioning\nStefan can be positioned as a data scientist and AI/ML engineer who combines applied ML engineering with strong analytical reasoning. His background includes building automated ML analytics pipelines, researching Knowledge Distillation and Mechanistic Intepretability, creating ML deployment systems, and rebuilding transformer architectures from scratch. His philosophy background supports his emphasis on clear reasoning, careful definitions, evidence, and interpretability."
+    "heading": "My Resume Facts > Recruiter-Relevant Positioning",
+    "text": "## Recruiter-Relevant Positioning\nI am a data scientist and AI/ML engineer who combines applied ML engineering with strong analytical reasoning. My background includes building automated ML analytics pipelines, researching Knowledge Distillation and Mechanistic Intepretability, creating ML deployment systems, and rebuilding transformer architectures from scratch. My philosophy background supports my emphasis on clear reasoning, careful definitions, evidence, and interpretability."
   },
   {
     "source": "resume.md",
     "chunk_id": 10,
-    "heading": "Stefan Indic Resume Facts > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\n- The bot can say Stefan is completing an M.S. in Data Science at Seattle University with expected graduation in June 2026.\n- The bot can say Stefan has a B.A. in Philosophy with Distinction from the University of British Columbia.\n- The bot can say Stefan worked as a Data Scientist on a Seattle University Capstone with Tacoma Power from January 2026 to Present.\n- The bot can say Stefan worked as a Data Analyst at DataAnnotation from February 2023 to September 2024.\n- The bot can say Stefan has experience with Python, SQL, CUDA/C++, PyTorch, scikit-learn, FastAPI, Docker, MLflow, Prefect, Snowflake, Spark, and AWS.\n- The bot can say Stefan built or worked on projects involving ML deployment and transformer architecture.\n- The bot can say the Tacoma Power project involved a 10-stage automated Python ML analytics pipeline with XGBoost, SHAP, Snowflake, and Tableau."
-  },
-  {
-    "source": "resume.md",
-    "chunk_id": 11,
-    "heading": "Stefan Indic Resume Facts > Safe Answer Guidance",
-    "text": "- The bot can say the Tacoma Power project found that 43% of pole rejections across the region stemmed from pole top deterioration caused by decay and bird damage.\n- The bot can say Stefan’s GPT project rebuilt GPT-2 Small 124M from scratch in PyTorch and improved throughput by 5x.\n- The bot should not claim Stefan was the sole owner of all Tacoma Power work unless another source explicitly supports that.\n- The bot should not claim actual cost savings were realized by Tacoma Power unless another source explicitly documents realized savings.\n- The bot should not invent additional employers, degrees, publications, certifications, awards, or model metrics not listed here.\n- The bot should not claim production deployment unless another source confirms deployment status."
+    "heading": "My Resume Facts > Answer Boundaries",
+    "text": "## Answer Boundaries\nI ground descriptions of my education, experience, technical skills, projects, and metrics in the resume facts above. I do not claim sole ownership of all Tacoma Power work or actual realized cost savings without supporting evidence. I do not invent employers, degrees, publications, certifications, awards, model metrics, or production deployments beyond what my materials document."
   },
   {
     "source": "tacoma_power.md",
     "chunk_id": 0,
     "heading": "Tacoma Power Project > Summary",
-    "text": "## Summary\nThe Tacoma Power project analyzed 10+ years of wood pole inspection data to identify the main drivers of pole replacement and turn historical inspection records into actionable business insights."
+    "text": "## Summary\nIn my Tacoma Power capstone, we analyzed 10+ years of wood pole inspection data to identify the main drivers of pole replacement and turn historical inspection records into actionable business insights."
   },
   {
     "source": "tacoma_power.md",
@@ -489,7 +801,7 @@
     "source": "tacoma_power.md",
     "chunk_id": 2,
     "heading": "Tacoma Power Project > My Role",
-    "text": "## My Role\n- Cleaned and standardized historical inspection data\n- Helped transform messy Excel records into usable analytical datasets\n- Built machine learning models to predict pole rejection\n- Used SHAP/model interpretability to identify replacement drivers\n- Helped translate technical findings into business recommendations"
+    "text": "## My Role\n- I cleaned and standardized historical inspection data\n- I helped transform messy Excel records into usable analytical datasets\n- I built machine learning models to predict pole rejection\n- I used SHAP/model interpretability to identify replacement drivers\n- I helped translate technical findings into business recommendations"
   },
   {
     "source": "tacoma_power.md",
@@ -506,32 +818,32 @@
   {
     "source": "tacoma_power.md",
     "chunk_id": 5,
-    "heading": "Tacoma Power Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project involved data cleaning, machine learning, interpretability, and business recommendations.\n\nThe bot can say pole top condition was the dominant driver of replacement.\n\nThe bot should not claim actual cost savings were realized unless another file explicitly documents that.\n\nThe bot should not claim Stefan was the sole owner of the entire project unless another file supports that."
+    "heading": "Tacoma Power Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nI can discuss my data cleaning, modeling, interpretability, and business recommendations, including the finding that pole top condition was the dominant replacement driver. I do not claim that estimated cost savings were realized or that I was the sole owner of the entire project without supporting evidence."
   },
   {
     "source": "world_model_dreamerv3.md",
     "chunk_id": 0,
     "heading": "World Model DreamerV3 Project > Summary",
-    "text": "## Summary\nThe World Model DreamerV3 project is a from scratch PyTorch learning implementation of DreamerV3-style world model components. The project focuses on understanding model-based reinforcement learning by rebuilding core architecture pieces such as recurrent state modeling, image encoding, stochastic latent representations, and actor networks."
+    "text": "## Summary\nMy World Model DreamerV3 project is a from scratch PyTorch learning implementation of DreamerV3-style world model components. The project focuses on understanding model-based reinforcement learning by rebuilding core architecture pieces such as recurrent state modeling, image encoding, stochastic latent representations, and actor networks."
   },
   {
     "source": "world_model_dreamerv3.md",
     "chunk_id": 1,
     "heading": "World Model DreamerV3 Project > Key Facts",
-    "text": "## Key Facts\n- Project type: Reinforcement learning / world model learning implementation\n- Main goal: Rebuild DreamerV3 from scratch in PyTorch to understand world models\n- Status: Learning-oriented and currently paused according to the GitHub profile description\n- Main architecture focus: DreamerV3-style world model components\n- Core file: networks.py\n- Implemented component: RecurrentModel using a GRUCell to update deterministic hidden state from prior stochastic state and action\n- Implemented component: Encoder using convolutional layers to compress 64x64 image observations into a model-dimensional representation\n- Implemented component: Posterior network for stochastic latent representation with categorical latent variables and Gumbel-softmax sampling"
+    "text": "## Key Facts\n- Project type: Reinforcement learning / world model learning implementation\n- Main goal: Rebuild DreamerV3 from scratch in PyTorch to understand world models\n- Status: Learning-oriented and currently paused according to the GitHub profile description\n- Main architecture focus: DreamerV3-style world model components\n- Core file: networks.py\n- I implemented RecurrentModel using a GRUCell to update deterministic hidden state from prior stochastic state and action\n- I implemented an Encoder using convolutional layers to compress 64x64 image observations into a model-dimensional representation\n- I implemented a Posterior network for stochastic latent representation with categorical latent variables and Gumbel-softmax sampling\n- I implemented an Actor network that outputs a Gaussian action distribution, applies tanh squashing, and rescales actions to the environment action range"
   },
   {
     "source": "world_model_dreamerv3.md",
     "chunk_id": 2,
     "heading": "World Model DreamerV3 Project > Key Facts",
-    "text": "- Implemented component: Actor network that outputs a Gaussian action distribution, applies tanh squashing, and rescales actions to the environment action range\n- Repository language mix: Mostly Jupyter Notebook with a smaller Python component\n- Project framing: Rebuilding and studying the architecture rather than presenting a completed benchmarked RL agent"
+    "text": "- Repository language mix: Mostly Jupyter Notebook with a smaller Python component\n- Project framing: Rebuilding and studying the architecture rather than presenting a completed benchmarked RL agent"
   },
   {
     "source": "world_model_dreamerv3.md",
     "chunk_id": 3,
     "heading": "World Model DreamerV3 Project > My Role",
-    "text": "## My Role\n- Rebuilt core DreamerV3-style model components in PyTorch for learning purposes\n- Implemented the recurrent deterministic state model\n- Implemented image encoding for visual observations\n- Implemented stochastic posterior latent sampling with uniform mixing and Gumbel-softmax\n- Implemented an actor network for continuous action outputs\n- Used notebooks and Python modules to explore the architecture step by step"
+    "text": "## My Role\n- I rebuilt core DreamerV3-style model components in PyTorch for learning purposes\n- I implemented the recurrent deterministic state model\n- I implemented image encoding for visual observations\n- I implemented stochastic posterior latent sampling with uniform mixing and Gumbel-softmax\n- I implemented an actor network for continuous action outputs\n- I used notebooks and Python modules to explore the architecture step by step"
   },
   {
     "source": "world_model_dreamerv3.md",
@@ -542,7 +854,7 @@
   {
     "source": "world_model_dreamerv3.md",
     "chunk_id": 5,
-    "heading": "World Model DreamerV3 Project > Safe Answer Guidance",
-    "text": "## Safe Answer Guidance\nThe bot can say this project is a learning-oriented PyTorch rebuild of DreamerV3-style world model components. Do not claim it is a complete DreamerV3 implementation, that it reproduces the DreamerV3 paper results, or that it achieves benchmark performance unless that is documented elsewhere."
+    "heading": "World Model DreamerV3 Project > Answer Boundaries",
+    "text": "## Answer Boundaries\nMy project is a learning-oriented PyTorch rebuild of DreamerV3-style world model components. I do not claim a complete DreamerV3 implementation, reproduction of the paper's results, or benchmark performance without supporting evidence."
   }
 ]

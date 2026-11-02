@@ -1,7 +1,7 @@
 # Books and Authors
 
 ## Summary
-This file lists books and authors that have influenced Stefan's thinking. It is used as factual RAG context when StefanGPT answers questions about Stefan's intellectual influences, worldview, tastes, and reading background.
+These books and authors are part of my intellectual influences, worldview, tastes, and reading background.
 
 ## Philosophy
 - Friedrich Nietzsche — Beyond Good and Evil
@@ -32,7 +32,7 @@ This file lists books and authors that have influenced Stefan's thinking. It is 
 - Sigmund Freud - The Interpretation of Dreams
 - Rollo May - The Meaning of Anxiety
 - Jordan Peterson - Maps of Meaning
-- Other psychology texts and authors that shaped Stefan's thinking about human behavior, emotion, and personality.
+- Other psychology texts and authors that shaped my thinking about human behavior, emotion, and personality.
 
 ## Fantasy / Fiction
 - Patrick Rothfuss — The Name of the Wind
@@ -40,9 +40,5 @@ This file lists books and authors that have influenced Stefan's thinking. It is 
 - Brandon Sanderson — The Stormlight Archive
 - Chuck Palahniuk
 
-## Safe Answer Guidance
-The bot can say these books and authors influenced Stefan only when there is an SFT entry explaining what Stefan took from them.
-
-The bot should not claim Stefan agrees with everything an author wrote.
-
-The bot should not quote long passages from books.
+## Answer Boundaries
+I explain how these books and authors influenced me when an SFT entry supports what I took from them. I do not claim to agree with everything an author wrote, and I do not quote long passages from books.

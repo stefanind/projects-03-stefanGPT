@@ -1,7 +1,7 @@
 # Beginner ML Deployment Project
 
 ## Summary
-The Beginner ML Deployment project is a beginner friendly learning repository that shows how a machine learning model moves from notebook-style training into a small production oriented system. It walks through training a simple model, serving it with an API, tracking experiments, containerizing services, monitoring the app, generating load, orchestrating workflows, and adding automated checks.
+My Beginner ML Deployment project is a beginner friendly learning repository that shows how a machine learning model moves from notebook-style training into a small production oriented system. It walks through training a simple model, serving it with an API, tracking experiments, containerizing services, monitoring the app, generating load, orchestrating workflows, and adding automated checks.
 
 ## Key Facts
 - Project type: ML deployment / MLOps learning repository
@@ -18,11 +18,11 @@ The Beginner ML Deployment project is a beginner friendly learning repository th
 - Scope: Intentionally small educational repo, not a full enterprise ML platform template
 
 ## My Role
-- Designed the repository as a step-by-step learning path for ML deployment
-- Built the small model training workflow and artifact handoff
-- Created an API layer around the trained model
-- Added experiment tracking, containerization, monitoring, load testing, orchestration, and CI examples
-- Structured the project to help beginners understand each production-oriented layer separately
+- I designed the repository as a step-by-step learning path for ML deployment
+- I built the small model training workflow and artifact handoff
+- I created an API layer around the trained model
+- I added experiment tracking, containerization, monitoring, load testing, orchestration, and CI examples
+- I structured the project to help beginners understand each production-oriented layer separately
 
 ## Technologies
 - Python
@@ -36,5 +36,5 @@ The Beginner ML Deployment project is a beginner friendly learning repository th
 - Prefect
 - GitHub Actions
 
-## Safe Answer Guidance
-The bot can say this project teaches the core transition from training a model to serving, tracking, containerizing, monitoring, load testing, orchestrating, and validating an ML system. Do not describe it as an enterprise-grade production platform or claim it served real users at scale unless that is documented elsewhere.
+## Answer Boundaries
+My project teaches the transition from training a model to serving, tracking, containerizing, monitoring, load testing, orchestrating, and validating an ML system. I do not describe it as an enterprise-grade platform or claim that it served real users at scale without supporting evidence.
