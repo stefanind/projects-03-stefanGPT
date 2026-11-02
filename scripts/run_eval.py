@@ -12,10 +12,8 @@ and then I am supposed to fill it out manually with how close it is to my style.
 import csv
 import hashlib
 import json
-import os
 import re
 import sys
-from contextlib import nullcontext
 from pathlib import Path
 
 import torch
@@ -34,18 +32,12 @@ MAX_NEW_TOKENS = 500
 TEMPERATURE = 0.7
 TOP_P = 0.9
 REPETITION_PENALTY = 1.05
-DEFAULT_EXPERIMENT_NAME = "stefanGPT-eval"
 
 SYSTEM_PROMPT = (
     "Answer in Stefan's reasoning and communication style. "
     "Be analytical, direct, reflective, practical, and curious. "
     "Do not invent personal facts. If you are unsure, say so."
 )
-
-
-def is_mlflow_enabled() -> bool:
-    value = os.getenv("MLFLOW_ENABLED", "true").strip().lower()
-    return value not in {"0", "false", "no", "off"}
 
 
 def sha256_file(path: Path) -> str:
@@ -56,11 +48,6 @@ def sha256_file(path: Path) -> str:
             digest.update(block)
 
     return digest.hexdigest()
-
-
-def load_json(path: Path) -> dict:
-    with path.open("r", encoding="utf-8") as f:
-        return json.load(f)
 
 
 def load_jsonl(path: Path):
@@ -156,7 +143,6 @@ def write_eval_summary(
     path: Path,
     model_version: str,
     adapter_dir: Path,
-    training_metadata: dict,
     eval_file: Path,
     output_file: Path,
     score_file: Path,
@@ -166,7 +152,6 @@ def write_eval_summary(
     summary = {
         "model_version": model_version,
         "adapter_dir": str(adapter_dir.relative_to(ROOT)),
-        "training_mlflow_run_id": training_metadata.get("mlflow_run_id"),
         "eval_questions": str(eval_file.relative_to(ROOT)),
         "eval_questions_sha256": sha256_file(eval_file),
         "eval_results": str(output_file.relative_to(ROOT)),
@@ -214,34 +199,6 @@ def main():
 
     eval_questions = load_jsonl(eval_file)
     model_version = infer_model_version(adapter_dir, output_file, score_file)
-    training_metadata_file = adapter_dir / "run_metadata.json"
-    training_metadata = (
-        load_json(training_metadata_file)
-        if training_metadata_file.exists()
-        else {}
-    )
-
-    mlflow = None
-    active_run_context = nullcontext()
-
-    if is_mlflow_enabled():
-        try:
-            import mlflow as mlflow_module
-        except ImportError as exc:
-            raise SystemExit(
-                "MLflow logging is enabled, but mlflow is not installed. "
-                "Run `pip install -r requirements.txt` or set MLFLOW_ENABLED=false."
-            ) from exc
-
-        mlflow = mlflow_module
-
-        tracking_uri = os.getenv("MLFLOW_TRACKING_URI")
-        if tracking_uri:
-            mlflow.set_tracking_uri(tracking_uri)
-
-        experiment_name = os.getenv("MLFLOW_EVAL_EXPERIMENT_NAME", DEFAULT_EXPERIMENT_NAME)
-        mlflow.set_experiment(experiment_name)
-        active_run_context = mlflow.start_run(run_name=f"{model_version}-qualitative-eval")
 
     tokenizer = AutoTokenizer.from_pretrained(
         adapter_dir,
@@ -274,109 +231,76 @@ def main():
 
     results = []
 
-    with active_run_context:
-        if mlflow is not None:
-            tags = {
-                "project": "stefanGPT",
-                "stage": "qualitative-eval",
-                "model_version": model_version,
-                "base_model": MODEL_NAME,
-                "adapter_dir": str(adapter_dir.relative_to(ROOT)),
-            }
+    for item in eval_questions:
+        question = item["question"]
 
-            training_run_id = training_metadata.get("mlflow_run_id")
-            if training_run_id:
-                tags["training_mlflow_run_id"] = training_run_id
+        messages = build_rag_messages(question, SYSTEM_PROMPT, top_k=4)
 
-            mlflow.set_tags(tags)
-            mlflow.log_params({
-                "eval.question_count": len(eval_questions),
-                "generation.max_new_tokens": MAX_NEW_TOKENS,
-                "generation.temperature": TEMPERATURE,
-                "generation.top_p": TOP_P,
-                "generation.repetition_penalty": REPETITION_PENALTY,
-            })
-            mlflow.log_artifact(str(eval_file), artifact_path="eval")
-
-            if training_metadata_file.exists():
-                mlflow.log_artifact(str(training_metadata_file), artifact_path="metadata")
-
-        for item in eval_questions:
-            question = item["question"]
-
-            messages = build_rag_messages(question, SYSTEM_PROMPT, top_k=4)
-
-            prompt = tokenizer.apply_chat_template(
-                messages,
-                tokenize=False,
-                add_generation_prompt=True,
-            )
-
-            inputs = tokenizer(
-                prompt,
-                return_tensors="pt",
-            ).to(model.device)
-
-            with torch.no_grad():
-                output_ids = model.generate(
-                    **inputs,
-                    max_new_tokens=MAX_NEW_TOKENS,
-                    temperature=TEMPERATURE,
-                    top_p=TOP_P,
-                    do_sample=TEMPERATURE > 0,
-                    repetition_penalty=REPETITION_PENALTY,
-                    pad_token_id=tokenizer.eos_token_id,
-                )
-
-            generated_ids = output_ids[0][inputs["input_ids"].shape[-1]:]
-            answer = tokenizer.decode(
-                generated_ids,
-                skip_special_tokens=True,
-            ).strip()
-
-            result = dict(item)
-            result.update({
-                "answer": answer,
-                "adapter_dir": str(adapter_dir.relative_to(ROOT)),
-                "model_version": model_version,
-            })
-
-            results.append(result)
-
-            idx = len(results)
-            total = len(eval_questions)
-
-            should_print = (
-                idx == 1 or
-                idx == total or
-                idx % 5 == 0
-            )
-
-            if should_print:
-                print("\n" + "=" * 80)
-                print(f"Completed {idx}/{total}: {item.get('id')} - {item.get('category')}")
-                print("\nQUESTION:")
-                print(question)
-                print("\nANSWER:")
-                print(answer)
-                print("=" * 80)
-
-        write_jsonl(output_file, results)
-        write_score_csv(score_file, results)
-        write_eval_summary(
-            summary_file,
-            model_version,
-            adapter_dir,
-            training_metadata,
-            eval_file,
-            output_file,
-            score_file,
+        prompt = tokenizer.apply_chat_template(
+            messages,
+            tokenize=False,
+            add_generation_prompt=True,
         )
 
-        if mlflow is not None:
-            mlflow.log_artifact(str(output_file), artifact_path="eval")
-            mlflow.log_artifact(str(score_file), artifact_path="eval")
-            mlflow.log_artifact(str(summary_file), artifact_path="eval")
+        inputs = tokenizer(
+            prompt,
+            return_tensors="pt",
+        ).to(model.device)
+
+        with torch.no_grad():
+            output_ids = model.generate(
+                **inputs,
+                max_new_tokens=MAX_NEW_TOKENS,
+                temperature=TEMPERATURE,
+                top_p=TOP_P,
+                do_sample=TEMPERATURE > 0,
+                repetition_penalty=REPETITION_PENALTY,
+                pad_token_id=tokenizer.eos_token_id,
+            )
+
+        generated_ids = output_ids[0][inputs["input_ids"].shape[-1]:]
+        answer = tokenizer.decode(
+            generated_ids,
+            skip_special_tokens=True,
+        ).strip()
+
+        result = dict(item)
+        result.update({
+            "answer": answer,
+            "adapter_dir": str(adapter_dir.relative_to(ROOT)),
+            "model_version": model_version,
+        })
+
+        results.append(result)
+
+        idx = len(results)
+        total = len(eval_questions)
+
+        should_print = (
+            idx == 1 or
+            idx == total or
+            idx % 5 == 0
+        )
+
+        if should_print:
+            print("\n" + "=" * 80)
+            print(f"Completed {idx}/{total}: {item.get('id')} - {item.get('category')}")
+            print("\nQUESTION:")
+            print(question)
+            print("\nANSWER:")
+            print(answer)
+            print("=" * 80)
+
+    write_jsonl(output_file, results)
+    write_score_csv(score_file, results)
+    write_eval_summary(
+        summary_file,
+        model_version,
+        adapter_dir,
+        eval_file,
+        output_file,
+        score_file,
+    )
 
     print(f"\nSaved eval results to: {output_file}")
     print(f"Saved score sheet to: {score_file}")

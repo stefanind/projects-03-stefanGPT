@@ -16,8 +16,6 @@ This writes:
 - `evals/scores_v002.csv`: manual score sheet to fill in
 - `evals/summary_v002.json`: qualitative review template
 
-If MLflow is enabled, the eval run also logs the eval questions, generated answers, score sheet, summary template, generation settings, and linked training run ID when `run_metadata.json` exists in the adapter folder.
-
 ## Review
 
 Fill in `scores_v002.csv`, then update `summary_v002.json`:

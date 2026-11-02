@@ -7,13 +7,7 @@ My hope is that recruiters and collaborators can interact with the system direct
 
 ## Where this project is at  
 
-v001 is currently deployed and operational on my github pages. Try it out: https://stefanind.github.io/
-
-For v002:  
-Will concurrently add new data to improve where it lacks.  
-I have to add more recruiter-facing data, such as info about my projects, my takes on them, and behavioral-style interview questions and answers.  
-
-Also, incorporating staging vs production, versioning with MLFlow, and CI/CD.  
+v002 is currently deployed and operational on my github pages. Try it out: https://stefanind.github.io/
 
 Later on I will add more robust evaluation.
 
@@ -35,8 +29,6 @@ Eval set: improved questions to target the new data. Added required points and f
 RAG: Chunks include headings now and by markdown sections. New retrieval gets more candidates and applies a small lexical boost to keywords to ensure short factual questions get the right content. Now is called during run_eval.py.
 
 Added CI/CD via Github Actions for CI and RunPod Serverless for CD.
-
-MLFlow: Logs training and eval.  
 
 Changed from 0.2 val set to 0.1 because training data is precious and hard to make.
 
@@ -60,7 +52,7 @@ python scripts/validate_jsonl.py (put version here)
 training:  
 python scripts/train_qlora.py configs/qwen_lora_v002.json  
 
-training runs are tracked with MLflow; see docs/mlflow_training.md  
+training writes metrics and run metadata locally in the adapter output folder
 
 evaluation:  
 python scripts/run_eval.py outputs/v002-qwen-stefan-lora evals/results_v002.jsonl evals/scores_v002.csv  
