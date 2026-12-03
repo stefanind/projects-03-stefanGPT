@@ -7,22 +7,17 @@ My hope is that recruiters and collaborators can interact with the system direct
 
 ## Where this project is at  
 
-v002 is currently deployed and operational on my github pages. Try it out: https://stefanind.github.io/
-
-Later on I will add more robust evaluation.
+v003 is currently deployed and operational on my github pages. Try it out: https://stefanind.github.io/
 
 The chat core now routes between RAG and direct answers. RunPod, FastAPI, and
 evaluation share one workflow and model loader. An unrecognized routing label
 uses RAG. See [the chat-core contract and checks](docs/chat_core.md).
 
+## v003 specs
 
-## v001 specs
+Updated data, more SFT examples, and more RAG knowledge.  
 
-150 sft examples:  worldview, personal, scenario, ai, career, books  
-
-eval set: 50 samples focused on targetting the sft data  
-
-RAG: Super basic. Split files by char count. Chunks only have source + chunk_id + text. Retrieval is pure embedding similarity over top_k. Not aligned w/ eval and production.  
+Added agentic routing to intelligently decide when to use RAG vs no RAG. 
 
 ## v002 specs  
 
@@ -36,29 +31,10 @@ Added CI/CD via Github Actions for CI and RunPod Serverless for CD.
 
 Changed from 0.2 val set to 0.1 because training data is precious and hard to make.
 
-## v003 training and evaluation on a RunPod GPU pod
+## v001 specs
 
-Use a CUDA pod with BF16 support and a checkout that includes `data/v003`,
-`configs/qwen_lora_v003.json`, the routed backend, and the rebuilt `rag_index`.
-Install the pinned dependencies into the pod's Python environment.
+150 sft examples:  worldview, personal, scenario, ai, career, books  
 
-```bash
-python -m pip install -r requirements.txt 'httpx>=0.27,<1'
-python -m unittest discover -s tests -v
-python scripts/validate_jsonl.py v003
-python scripts/check_token_lengths.py v003
-python scripts/train_qlora.py configs/qwen_lora_v003.json
-```
+eval set: 50 samples focused on targetting the sft data  
 
-Training saves the adapter and tokenizer under `outputs/v003-qwen-stefan-lora`.
-Evaluate that directory on the same pod using fresh result filenames.
-
-```bash
-python scripts/run_eval.py outputs/v003-qwen-stefan-lora evals/results_v003_routing.jsonl evals/scores_v003_routing.csv --questions evals/routing_questions.jsonl
-python scripts/run_eval.py outputs/v003-qwen-stefan-lora evals/results_v003_routed.jsonl evals/scores_v003_routed.csv
-```
-
-These pod evaluations load the local adapter directory. A separate RunPod
-Serverless staging test uses a worker image containing the routed backend and
-RAG index, with `DEPLOYMENT_ENV=staging` selecting a manifest that points at
-the published v003 adapter. The production manifest currently selects v002.
+RAG: Super basic. Split files by char count. Chunks only have source + chunk_id + text. Retrieval is pure embedding similarity over top_k. Not aligned w/ eval and production.  

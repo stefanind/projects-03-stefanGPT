@@ -158,7 +158,6 @@ def main():
         "output_dir": str(out_dir),
         "logging_steps": config["logging_steps"],
         "eval_steps": config["eval_steps"],
-        "save_steps": config["save_steps"],
         "per_device_train_batch_size": config["per_device_train_batch_size"],
         "per_device_eval_batch_size": config["per_device_eval_batch_size"],
         "gradient_accumulation_steps": config["gradient_accumulation_steps"],
@@ -169,10 +168,13 @@ def main():
         "dataset_text_field": "text",
         "packing": config["packing"],
         "eval_strategy": "steps",
-        "save_strategy": "steps",
+        "save_strategy": config.get("save_strategy", "steps"),
         "report_to": "none",
         "run_name": run_name,
     }
+
+    if "save_steps" in config:
+        sft_kwargs["save_steps"] = config["save_steps"]
 
     if config["max_steps"] is not None:
         sft_kwargs["max_steps"] = config["max_steps"]

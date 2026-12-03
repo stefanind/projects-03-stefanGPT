@@ -1,8 +1,10 @@
 transformers==4.46.3
 datasets==2.21.0
+# Use a PyArrow wheel compatible with NumPy 1.26.
+pyarrow==20.0.0
 peft==0.13.2
 trl==0.11.4
-bitsandbytes==0.43.3
+bitsandbytes==0.47.0
 accelerate==0.34.2
 
 scikit-learn>=1.5.0,<1.6

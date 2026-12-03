@@ -1,0 +1,10 @@
+{
+  "run_name": "v003-qwen-stefan-lora",
+  "git_sha": "49762ea6dc68fbe568883851f22dc7a9587192e0",
+  "git_branch": "main",
+  "git_dirty": true,
+  "dataset_version": "v003",
+  "dataset_manifest": "data/v003/dataset_manifest.json",
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "adapter_output_dir": "outputs/v003-qwen-stefan-lora"
+}
