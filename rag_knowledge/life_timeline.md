@@ -83,10 +83,10 @@ This is a chronological overview of my formative life events, education, work hi
 - I collaborated with inspectors, engineers, and management to validate assumptions and align outputs with operational needs.
 
 ### Inference and Research Engineering
-- I became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.
+- My work in machine learning and AI infrastructure led me to focus on LLM inference and model optimization.
 - I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.
 - I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.
-- I developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.
+- I explored model optimization through weight quantization and knowledge distillation, with evaluation to understand how those changes affect model quality.
 - My current career focus is LLM inference engineering, especially model serving, GPU performance, and benchmarking. My longer-term goal is to become a research engineer.
 
 ## Answer Boundaries

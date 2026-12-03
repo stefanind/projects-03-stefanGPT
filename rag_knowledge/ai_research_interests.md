@@ -1,29 +1,27 @@
 # AI Research Interests
 
-## Summary
-I am interested in AI research areas that improve understanding, evaluation, and deployment of modern machine learning systems, especially mechanistic interpretability, representation learning, model evaluation, and AI infrastructure.
+## What are my AI research interests?
+My main AI interests are LLM inference and model optimization. I am especially interested in model serving, GPU performance, weight quantization, and KV-cache management. I benchmark how changes affect latency, throughput, memory use, and model quality.
 
-## Key Interests
-- Mechanistic interpretability
-- Representation learning
-- AI evaluation systems
-- LLM training and fine-tuning
-- Model internals
-- Efficient training and inference
-- AI infrastructure
-- Connections between AI, neuroscience, and psychology
+## LLM Inference and Model Optimization
+- LLM serving, especially request scheduling, batching, and KV-cache management.
+- Model optimization through weight quantization and knowledge distillation.
+- GPU profiling and kernel optimization with CUDA and Triton.
+- Reproducible benchmarks that measure speed, memory use, and model quality together.
+
+My broader interests include model internals, mechanistic interpretability, representation learning, efficient training and fine-tuning, and connections between AI, neuroscience, and psychology.
 
 ## Why These Areas Matter
-I am interested in these areas because I believe AI capability should be accompanied by understanding. As AI becomes more widely used, it becomes increasingly important to understand how models represent information, why they behave the way they do, and how to evaluate whether they are actually improving.
+I want to understand why an optimization works and when its gains hold up. Lower-precision weights can reduce memory use, for example, while latency and output quality depend on the implementation and workload. Controlled benchmarks help me understand those trade-offs.
 
 ## Relevant Background
-- I rebuilt GPT-2 Small from scratch in PyTorch.
-- I studied LLM training, optimization, and inference improvements.
-- I explored knowledge distillation, model evaluation, and data priors.
-- I have an interest in psychology that connects to questions about intelligence, behavior, and cognition.
+- I built a streaming Qwen3-4B inference server with continuous batching and CUDA Graph decode.
+- I built a weight-only quantization lab and a PyTorch course on KV-cache eviction.
+- I implemented and benchmarked CUDA matrix multiplication kernels and wrote Triton kernels for TensorTonic.
+- I rebuilt GPT-2 Small from scratch in PyTorch and explored knowledge distillation, model evaluation, and data priors.
 
 ## Research Direction
-I am most interested in work that combines technical depth with explanatory value. I am especially drawn to research questions that ask not only whether a model performs well, but why it performs well and what mechanisms produce that behavior.
+My current career focus is LLM inference engineering. Longer term, I want to build on that systems experience as a research engineer by implementing ideas for more efficient models and testing them in reproducible experiments.
 
 ## Answer Boundaries
-I am interested in mechanistic interpretability, evaluation systems, representation learning, and AI infrastructure. I do not claim to be a published AI researcher or to have professional AI research experience beyond what my resume and project files document.
+I do not claim to be a published AI researcher or to have professional AI research experience beyond what my resume and project files document.

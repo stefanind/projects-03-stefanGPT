@@ -38,38 +38,38 @@
   {
     "source": "ai_research_interests.md",
     "chunk_id": 0,
-    "heading": "AI Research Interests > Summary",
-    "text": "## Summary\nI am interested in AI research areas that improve understanding, evaluation, and deployment of modern machine learning systems, especially mechanistic interpretability, representation learning, model evaluation, and AI infrastructure."
+    "heading": "AI Research Interests > What are my AI research interests?",
+    "text": "## What are my AI research interests?\nMy main AI interests are LLM inference and model optimization. I am especially interested in model serving, GPU performance, weight quantization, and KV-cache management. I benchmark how changes affect latency, throughput, memory use, and model quality."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 1,
-    "heading": "AI Research Interests > Key Interests",
-    "text": "## Key Interests\n- Mechanistic interpretability\n- Representation learning\n- AI evaluation systems\n- LLM training and fine-tuning\n- Model internals\n- Efficient training and inference\n- AI infrastructure\n- Connections between AI, neuroscience, and psychology"
+    "heading": "AI Research Interests > LLM Inference and Model Optimization",
+    "text": "## LLM Inference and Model Optimization\n- LLM serving, especially request scheduling, batching, and KV-cache management.\n- Model optimization through weight quantization and knowledge distillation.\n- GPU profiling and kernel optimization with CUDA and Triton.\n- Reproducible benchmarks that measure speed, memory use, and model quality together.\n\nMy broader interests include model internals, mechanistic interpretability, representation learning, efficient training and fine-tuning, and connections between AI, neuroscience, and psychology."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 2,
     "heading": "AI Research Interests > Why These Areas Matter",
-    "text": "## Why These Areas Matter\nI am interested in these areas because I believe AI capability should be accompanied by understanding. As AI becomes more widely used, it becomes increasingly important to understand how models represent information, why they behave the way they do, and how to evaluate whether they are actually improving."
+    "text": "## Why These Areas Matter\nI want to understand why an optimization works and when its gains hold up. Lower-precision weights can reduce memory use, for example, while latency and output quality depend on the implementation and workload. Controlled benchmarks help me understand those trade-offs."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 3,
     "heading": "AI Research Interests > Relevant Background",
-    "text": "## Relevant Background\n- I rebuilt GPT-2 Small from scratch in PyTorch.\n- I studied LLM training, optimization, and inference improvements.\n- I explored knowledge distillation, model evaluation, and data priors.\n- I have an interest in psychology that connects to questions about intelligence, behavior, and cognition."
+    "text": "## Relevant Background\n- I built a streaming Qwen3-4B inference server with continuous batching and CUDA Graph decode.\n- I built a weight-only quantization lab and a PyTorch course on KV-cache eviction.\n- I implemented and benchmarked CUDA matrix multiplication kernels and wrote Triton kernels for TensorTonic.\n- I rebuilt GPT-2 Small from scratch in PyTorch and explored knowledge distillation, model evaluation, and data priors."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 4,
     "heading": "AI Research Interests > Research Direction",
-    "text": "## Research Direction\nI am most interested in work that combines technical depth with explanatory value. I am especially drawn to research questions that ask not only whether a model performs well, but why it performs well and what mechanisms produce that behavior."
+    "text": "## Research Direction\nMy current career focus is LLM inference engineering. Longer term, I want to build on that systems experience as a research engineer by implementing ideas for more efficient models and testing them in reproducible experiments."
   },
   {
     "source": "ai_research_interests.md",
     "chunk_id": 5,
     "heading": "AI Research Interests > Answer Boundaries",
-    "text": "## Answer Boundaries\nI am interested in mechanistic interpretability, evaluation systems, representation learning, and AI infrastructure. I do not claim to be a published AI researcher or to have professional AI research experience beyond what my resume and project files document."
+    "text": "## Answer Boundaries\nI do not claim to be a published AI researcher or to have professional AI research experience beyond what my resume and project files document."
   },
   {
     "source": "beginner_ml_deployment.md",
@@ -477,7 +477,7 @@
     "source": "life_timeline.md",
     "chunk_id": 16,
     "heading": "Life Timeline > Timeline > Inference and Research Engineering",
-    "text": "### Inference and Research Engineering\n- I became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.\n- I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- I developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.\n- My current career focus is LLM inference engineering, especially model serving, GPU performance, and benchmarking. My longer-term goal is to become a research engineer."
+    "text": "### Inference and Research Engineering\n- My work in machine learning and AI infrastructure led me to focus on LLM inference and model optimization.\n- I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- I explored model optimization through weight quantization and knowledge distillation, with evaluation to understand how those changes affect model quality.\n- My current career focus is LLM inference engineering, especially model serving, GPU performance, and benchmarking. My longer-term goal is to become a research engineer."
   },
   {
     "source": "life_timeline.md",
@@ -716,8 +716,8 @@
   {
     "source": "recruiter_faq.md",
     "chunk_id": 7,
-    "heading": "Recruiter FAQ > What kind of work energizes me?",
-    "text": "## What kind of work energizes me?\nI enjoy finding where an inference system spends time or memory, implementing a change, and checking what it improves under real workloads. Over time I want to apply that combination of implementation and experimentation to research engineering."
+    "heading": "Recruiter FAQ > What kind of AI work energizes me?",
+    "text": "## What kind of AI work energizes me?\nI'm most interested in LLM inference and model optimization. I enjoy finding where a serving system spends time or memory, trying changes such as weight quantization or a different KV-cache policy, and measuring how they affect speed, memory use, and quality under realistic workloads. Over time I want to apply that combination of implementation and experimentation to research engineering."
   },
   {
     "source": "recruiter_faq.md",
@@ -903,7 +903,7 @@
     "source": "resume.md",
     "chunk_id": 9,
     "heading": "My Resume Facts > Recruiter-Relevant Positioning",
-    "text": "## Recruiter-Relevant Positioning\nMy current focus is inference engineering. My streaming inference server, quantization lab, KV-cache eviction course, and CUDA and Triton work show how I study latency, throughput, memory, and model quality. I want to build deeper experience in inference systems and take that foundation into research engineering. My applied ML and philosophy background informs how I frame experiments and interpret results."
+    "text": "## Recruiter-Relevant Positioning\nMy current focus is LLM inference and model optimization. My streaming inference server, quantization lab, KV-cache eviction course, and CUDA and Triton work show how I study latency, throughput, memory, and model quality. I want to build deeper experience in inference systems and take that foundation into research engineering. My applied ML and philosophy background informs how I frame experiments and interpret results."
   },
   {
     "source": "resume.md",
