@@ -48,10 +48,10 @@ I use seeded reservoir sampling over 4,096-character windows from the WikiText-1
 
 My comparison plots use relative layer depth. Because tokenizers, widths, and architectures differ, I interpret comparisons at the distribution level. I do not claim that token positions cover identical text spans or that individual residual dimensions are aligned across models.
 
-## Recorded Results and an Example
-My committed v003 comparison tables contain 42 models and 830 model-layer rows for each of the four activation targets. This is evidence of a completed analysis across those recorded configurations, rather than only a proposed model list.
+## IVR Findings Across 42 Models
+I measured the input variation ratio (IVR) across 42 transformer models in my v003 input-dependence study. The committed results contain 830 model-layer rows for each of the four activation targets.
 
-For Qwen2.5-0.5B's final recorded layer, layer 23, the mean IVRs are approximately 0.918 for `resid_post`, 0.724 for `resid_delta`, 0.635 for `attn_out`, and 0.749 for `mlp_out`. These means summarize positions and dimensions within that layer. They illustrate different profiles for the accumulated state and component writes in this experiment; they are not a universal ordering across all models or layers.
+At Qwen2.5-0.5B's final recorded layer (layer 23), mean IVR across positions and dimensions was 0.918 for the residual state (`resid_post`), 0.724 for the net block write (`resid_delta`), 0.635 for the attention write (`attn_out`), and 0.749 for the MLP write (`mlp_out`). These rounded values describe that model and layer on the sampled WikiText-103 inputs.
 
 ## Convergence and Reliability Checks
 I included optional convergence snapshots and seeded split-half statistics to examine sensitivity to sample size and input subsets. In the earlier v001 GPT-2 Small `resid_post` records, the 5,000-chunk IVR estimates correlate about 0.99968 with the 10,000-chunk reference, and overall split-half IVR correlation is about 0.99866.
@@ -73,4 +73,4 @@ Python, PyTorch, TransformerLens, Hugging Face Transformers and datasets, WikiTe
 I describe this work as independent empirical activation analysis. I do not claim a publication, universal input invariance, a complete explanation of model reasoning, causal feature importance, pruning safety, training improvements, or performance gains from these measurements alone. I distinguish committed results from fresh runs and keep conclusions tied to the sampled distribution, activation basis, target, model, and classification thresholds.
 
 ## Source Snapshot
-Reviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/research-input-dependence/tree/655cec457963635b75fcb0d91e4e36f4b42b20fa), commit `655cec457963635b75fcb0d91e4e36f4b42b20fa`. Primary evidence includes `README.md`, `configs/`, activation collection, running-statistics and IVR code, experiment orchestration, `tests/test_core.py`, the v003 manifest and comparison CSVs, and the v001 GPT-2 Small convergence and reliability CSVs. Numerical examples above are read from committed tables, not newly executed experiments.
+Reviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/research-input-dependence/tree/655cec457963635b75fcb0d91e4e36f4b42b20fa), commit `655cec457963635b75fcb0d91e4e36f4b42b20fa`. Primary evidence includes `README.md`, `configs/`, activation collection, running-statistics and IVR code, experiment orchestration, `tests/test_core.py`, the v003 manifest and comparison CSVs, and the v001 GPT-2 Small convergence and reliability CSVs.

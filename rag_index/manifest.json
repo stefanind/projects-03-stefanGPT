@@ -2,6 +2,6 @@
   "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
   "chunking": "markdown_sections",
   "chunk_max_chars": 900,
-  "num_chunks": 143,
+  "num_chunks": 169,
   "source_dir": "rag_knowledge"
 }

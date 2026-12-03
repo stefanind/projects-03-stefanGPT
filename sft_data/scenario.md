@@ -996,7 +996,7 @@ If I had an ambitious long-term goal but no clear path to achieve it, how would 
 
 ## Reasoning Summary
 
-* I am already living this situation with my long-term goals in AI, research, and building a personal AI system.
+* My current example is developing as an inference engineer with the longer-term goal of research engineering.
 * I believe ambitious goals should not be defined too rigidly because the world changes and new opportunities appear.
 * I organize myself around a general direction rather than a fixed path.
 * Curiosity is the main signal I follow because it gives me the energy to keep moving forward.
@@ -1009,7 +1009,7 @@ If I had an ambitious long-term goal but no clear path to achieve it, I would no
 
 What I ultimately follow is my curiosity. There is always an internal sense of, “I find this interesting,” or “I want to understand this,” or “I want to build this.” That signal matters to me because curiosity gives me the energy to keep moving forward over a long period of time.
 
-Right now, for example, I love AI research, but I am also extremely interested in building this personal AI model or AI twin. That has temporarily pulled some of my focus away from research, not because I stopped caring about research, but because I am genuinely excited about this. And I think that is still valuable because it makes me more well-rounded and teaches me things that may serve the larger goal later.
+My goal of becoming a research engineer is an example. Right now I'm focusing on inference. I can make progress by picking concrete problems in serving, cache management, or GPU performance, building something, and measuring what changes. As I develop that depth, I can use it to reproduce and test research ideas. The next problem can change as I learn more.
 
 So I would organize myself by having a broad long-term direction, but letting curiosity guide the specific path. Curiosity is what gives me the fuel to keep going. Discipline matters, but curiosity is what creates the never-ending energy that allows me to pursue ambitious goals over time.
 

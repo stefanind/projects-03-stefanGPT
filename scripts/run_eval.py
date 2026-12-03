@@ -9,6 +9,7 @@ and then I am supposed to fill it out manually with how close it is to my style.
 
 """
 
+import argparse
 import csv
 import hashlib
 import json
@@ -16,30 +17,17 @@ import re
 import sys
 from pathlib import Path
 
-import torch
-from peft import PeftModel
-from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
-
-
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.append(str(ROOT))
 
-from backend.rag import build_rag_messages
+from backend.chat import ChatRequest, ROUTER_PROMPT, answer_chat
+from backend.config import SYSTEM_PROMPT
+from backend.inference import REPETITION_PENALTY
 
-MODEL_NAME = "Qwen/Qwen2.5-7B-Instruct"
 MAX_NEW_TOKENS = 500
 TEMPERATURE = 0.7
 TOP_P = 0.9
-REPETITION_PENALTY = 1.05
-
-SYSTEM_PROMPT = (
-    "Answer in the first person as Stefan. "
-    "Use I, me, and my when describing your own background, work, views, and experiences. "
-    "When asked about Stefan, answer from that same first-person perspective. "
-    "Be analytical, direct, reflective, practical, and curious. "
-    "Do not invent personal facts. If you are unsure, say so."
-)
 
 
 def sha256_file(path: Path) -> str:
@@ -58,6 +46,10 @@ def load_jsonl(path: Path):
         for line in f:
             if line.strip():
                 rows.append(json.loads(line))
+    assert rows, f"No evaluation questions in {path}"
+    assert len({row['id'] for row in rows}) == len(rows), "Evaluation IDs must be unique."
+    assert all("expected_route" not in row or row["expected_route"] in ("RAG", "DIRECT")
+               for row in rows), "Expected routes must be RAG or DIRECT."
     return rows
 
 
@@ -90,6 +82,8 @@ def write_score_csv(path: Path, rows):
         "required_points",
         "failure_modes",
         "answer",
+        "route",
+        "expected_route",
         "sounds_like_me",
         "reasoning_style",
         "usefulness",
@@ -113,6 +107,8 @@ def write_score_csv(path: Path, rows):
                 "required_points": metadata_cell(row.get("required_points")),
                 "failure_modes": metadata_cell(row.get("failure_modes")),
                 "answer": row.get("answer", ""),
+                "route": row["route"],
+                "expected_route": row.get("expected_route", ""),
                 "sounds_like_me": "",
                 "reasoning_style": "",
                 "usefulness": "",
@@ -129,7 +125,7 @@ def infer_model_version(*paths: Path) -> str:
         if match:
             return match.group(0)
 
-    return "unknown"
+    raise AssertionError("Adapter or evaluation filename must contain a vNNN version.")
 
 
 def default_summary_file(score_file: Path) -> Path:
@@ -148,6 +144,7 @@ def write_eval_summary(
     eval_file: Path,
     output_file: Path,
     score_file: Path,
+    results: list[dict],
 ) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -159,6 +156,14 @@ def write_eval_summary(
         "eval_results": str(output_file.relative_to(ROOT)),
         "eval_results_sha256": sha256_file(output_file),
         "score_sheet": str(score_file.relative_to(ROOT)),
+        "system_prompt": SYSTEM_PROMPT,
+        "router_prompt": ROUTER_PROMPT,
+        "routing": {
+            "counts": {route: sum(row["route"] == route for row in results)
+                       for route in ("RAG", "DIRECT")},
+            "labeled": sum("expected_route" in row for row in results),
+            "correct": sum(row["route"] == row.get("expected_route") for row in results),
+        },
         "generation": {
             "max_new_tokens": MAX_NEW_TOKENS,
             "temperature": TEMPERATURE,
@@ -178,20 +183,23 @@ def write_eval_summary(
 
 
 def main():
-    if len(sys.argv) != 4:
-        raise SystemExit(
-            "Usage: python scripts/run_eval.py "
-            "outputs/v001-qwen-stefan-lora-full "
-            "evals/results_v001_full.jsonl "
-            "evals/scores_v001_full.csv"
-        )
-
-    adapter_dir = ROOT / sys.argv[1]
-    output_file = ROOT / sys.argv[2]
-    score_file = ROOT / sys.argv[3]
+    parser = argparse.ArgumentParser(description="Evaluate the shared routed chat workflow.")
+    parser.add_argument("adapter_dir", type=Path)
+    parser.add_argument("output_file", type=Path)
+    parser.add_argument("score_file", type=Path)
+    parser.add_argument("--questions", type=Path, default=Path("evals/eval_questions.jsonl"))
+    args = parser.parse_args()
+    adapter_dir = ROOT / args.adapter_dir
+    output_file = ROOT / args.output_file
+    score_file = ROOT / args.score_file
     summary_file = default_summary_file(score_file)
-
-    eval_file = ROOT / "evals" / "eval_questions.jsonl"
+    eval_file = ROOT / args.questions
+    assert len({path.resolve() for path in (output_file, score_file, summary_file)}) == 3, (
+        "Evaluation output paths must be distinct."
+    )
+    assert not any(path.exists() for path in (output_file, score_file, summary_file)), (
+        "Evaluation artifacts already exist; choose fresh output filenames."
+    )
 
     if not adapter_dir.exists():
         raise FileNotFoundError(f"Missing adapter dir: {adapter_dir}")
@@ -202,73 +210,23 @@ def main():
     eval_questions = load_jsonl(eval_file)
     model_version = infer_model_version(adapter_dir, output_file, score_file)
 
-    tokenizer = AutoTokenizer.from_pretrained(
-        adapter_dir,
-        trust_remote_code=True,
-    )
-
-    if tokenizer.pad_token is None:
-        tokenizer.pad_token = tokenizer.eos_token
-
-    bnb_config = BitsAndBytesConfig(
-        load_in_4bit=True,
-        bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.bfloat16,
-        bnb_4bit_use_double_quant=True,
-    )
-
-    base_model = AutoModelForCausalLM.from_pretrained(
-        MODEL_NAME,
-        quantization_config=bnb_config,
-        device_map="auto",
-        trust_remote_code=True,
-    )
-
-    model = PeftModel.from_pretrained(
-        base_model,
-        adapter_dir,
-    )
-
-    model.eval()
-
     results = []
 
     for item in eval_questions:
         question = item["question"]
 
-        messages = build_rag_messages(question, SYSTEM_PROMPT, top_k=4)
-
-        prompt = tokenizer.apply_chat_template(
-            messages,
-            tokenize=False,
-            add_generation_prompt=True,
-        )
-
-        inputs = tokenizer(
-            prompt,
-            return_tensors="pt",
-        ).to(model.device)
-
-        with torch.no_grad():
-            output_ids = model.generate(
-                **inputs,
+        response = answer_chat(
+            ChatRequest(
+                message=question,
                 max_new_tokens=MAX_NEW_TOKENS,
                 temperature=TEMPERATURE,
                 top_p=TOP_P,
-                do_sample=TEMPERATURE > 0,
-                repetition_penalty=REPETITION_PENALTY,
-                pad_token_id=tokenizer.eos_token_id,
-            )
-
-        generated_ids = output_ids[0][inputs["input_ids"].shape[-1]:]
-        answer = tokenizer.decode(
-            generated_ids,
-            skip_special_tokens=True,
-        ).strip()
-
+            ),
+            adapter_dir=str(adapter_dir),
+        )
         result = dict(item)
+        result.update(response.model_dump())
         result.update({
-            "answer": answer,
             "adapter_dir": str(adapter_dir.relative_to(ROOT)),
             "model_version": model_version,
         })
@@ -290,7 +248,8 @@ def main():
             print("\nQUESTION:")
             print(question)
             print("\nANSWER:")
-            print(answer)
+            print(response.answer)
+            print("ROUTE:", response.route)
             print("=" * 80)
 
     write_jsonl(output_file, results)
@@ -302,6 +261,7 @@ def main():
         eval_file,
         output_file,
         score_file,
+        results,
     )
 
     print(f"\nSaved eval results to: {output_file}")

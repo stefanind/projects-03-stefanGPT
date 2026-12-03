@@ -476,14 +476,140 @@
   {
     "source": "life_timeline.md",
     "chunk_id": 16,
-    "heading": "Life Timeline > Timeline > AI / ML / Research Direction",
-    "text": "### AI / ML / Research Direction\n- I became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.\n- I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- I developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.\n- My long-term direction is toward AI/ML engineering, research engineering, model evaluation, AI infrastructure, or applied AI research."
+    "heading": "Life Timeline > Timeline > Inference and Research Engineering",
+    "text": "### Inference and Research Engineering\n- I became increasingly focused on AI, machine learning, LLMs, evaluation, infrastructure, and AI research.\n- I rebuilt GPT-2 Small from scratch in PyTorch to understand how LLMs work internally.\n- I built ML deployment and infrastructure-oriented projects involving FastAPI, Docker, MLflow, Prometheus, Locust, Prefect, and GitHub Actions.\n- I developed strong interest in mechanistic interpretability, knowledge distillation, model evaluation, efficient training/inference, and AI systems.\n- My current career focus is LLM inference engineering, especially model serving, GPU performance, and benchmarking. My longer-term goal is to become a research engineer."
   },
   {
     "source": "life_timeline.md",
     "chunk_id": 17,
     "heading": "Life Timeline > Answer Boundaries",
     "text": "## Answer Boundaries\nI can discuss these events as part of my background. I do not invent dates, institutions, roles, credentials, or personal details beyond the documented facts. I connect events to lessons when my SFT memory entries support those lessons."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 0,
+    "heading": "LLM Inference 02: Streaming Inference Server > Summary",
+    "text": "## Summary\n\nI built a Python GPU inference server to learn how LLM serving works. It runs Qwen3-4B in BF16 and streams generated text over a FastAPI `/generate` endpoint. I implemented continuous batching, chunked prefill, fixed KV-cache slots, and an opt-in CUDA Graph decode path. I built a workload runner to measure throughput, latency, and overload behavior and to compare the server with vLLM."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 1,
+    "heading": "LLM Inference 02: Streaming Inference Server > Continuous Batching and Request Admission",
+    "text": "## Continuous Batching and Request Admission\n\nThe inference server admits up to four active requests and keeps up to 20 waiting in a FIFO queue. A full waiting queue returns HTTP 429. Each scheduling iteration gives every decoding request one token and spends the remaining 512-token budget on prompt chunks. A long prompt can resume prefill in a later iteration while other requests keep decoding. Admission reserves the formatted prompt length plus the requested output limit against an 8,192-token cache budget, with a 4,096-token context limit per request."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 2,
+    "heading": "LLM Inference 02: Streaming Inference Server > Fixed KV-Cache Slots",
+    "text": "## Fixed KV-Cache Slots\n\nThe original server packed each request's KV history into a batch before a forward pass and copied it back afterward. I replaced that with four preallocated 4,096-token slots. Each forward writes new keys and values in place, and attention reads a view of the stored history. Completion or cancellation releases the slot for reuse. In profiled W2 runs, decode batch setup plus cache saving fell from 3.50 s to 0.08 s, while preallocation raised baseline tensor memory by about 2.23 GiB. These runs used different physical RTX 3090s."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 3,
+    "heading": "LLM Inference 02: Streaming Inference Server > Workloads and vLLM Baseline",
+    "text": "## Workloads and vLLM Baseline\n\nThe workload suite covers a single request (W1), 20 simultaneous short requests (W2), randomized arrivals (W3), mixed prompt and output lengths (W4), a 400-request burst (W5), and steady offered rates from 1 to 20 requests/s (W6). In Run 01, the original-cache server and vLLM 0.11.2 ran the same Qwen3-4B BF16 revision on the same RTX 3090. Both completed all 20 W2 requests. The original server delivered 64.3 output tokens/s and vLLM delivered 303.9. In W5, the server completed 24 of 400 requests and returned HTTP 429 for the rest, while vLLM completed 400. Reported latencies cover completed requests, so completion counts matter under overload."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 4,
+    "heading": "LLM Inference 02: Streaming Inference Server > CUDA Graph Decode Results",
+    "text": "## CUDA Graph Decode Results\n\nI added an opt-in CUDA Graph that replays four-request decode batches that fit a fixed 64-position KV view. Other batches run eagerly. In Run 08, on the same RTX 3090 with Qwen3-4B BF16, three measured W2 trials per mode all completed 20 requests and generated 640 tokens. Median end-to-end throughput rose from 58.05 to 164.99 output tokens/s (2.84×), and median P95 time to first text fell from 8.93 to 3.27 s. Replay handled 150 of 160 decode forwards per trial. Exact response text matched for 17, 17, and 18 of the 20 requests in the three eager/replay trial pairs."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 5,
+    "heading": "LLM Inference 02: Streaming Inference Server > CUDA Graph Correctness and Benchmark Scope",
+    "text": "## CUDA Graph Correctness and Benchmark Scope\n\nRun 07 was a separate decode-only diagnostic with the same fixed attention shape for eager and CUDA Graph execution. Median decode time was 43.22 ms per step in eager execution and 15.78 ms with replay. The next token matched in all 124 checks, with a maximum absolute logit difference of 0.0. Run 08 measured the HTTP path, used different attention widths between modes, and recorded some response-text differences. The direct vLLM comparison was Run 01 on the original-cache server. The 2.84× result compares two modes of my own server on W2."
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 6,
+    "heading": "LLM Inference 02: Streaming Inference Server > Technologies and Sources",
+    "text": "## Technologies and Sources\n\nPython, asyncio, FastAPI, PyTorch, Hugging Face Transformers, Qwen3-4B, BF16, CUDA Graphs, RTX 3090, Runpod, HTTP streaming, and vLLM. CPU unit and smoke tests use a tiny local model. [GitHub repository](https://github.com/stefanind/llm-inference-02-inference-server)"
+  },
+  {
+    "source": "llm_inference_02_inference_server.md",
+    "chunk_id": 7,
+    "heading": "LLM Inference 02: Streaming Inference Server > Technologies and Sources",
+    "text": "- [Experiment guide and workloads](https://github.com/stefanind/llm-inference-02-inference-server/blob/main/docs/experiments.md)\n- [Run 01 vLLM comparison](https://github.com/stefanind/llm-inference-02-inference-server/blob/main/experiment_logbook/run-01-vllm-baseline.md)\n- [Run 03 fixed KV-slot profiling](https://github.com/stefanind/llm-inference-02-inference-server/blob/main/experiment_logbook/run-03-profile-fixed-kv-slots.md)\n- [Run 07 decode-only diagnostic](https://github.com/stefanind/llm-inference-02-inference-server/blob/main/experiment_logbook/run-07-cuda-graph-decode.md)\n- [Run 08 end-to-end graph benchmark](https://github.com/stefanind/llm-inference-02-inference-server/blob/main/experiment_logbook/run-08-cuda-graph-throughput.md)"
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 0,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > Summary",
+    "text": "## Summary\n\nI built a PyTorch lab to test how weight precision, scale granularity, calibration, and kernel choice affect LLM inference. I compared a BF16 Qwen2.5-0.5B baseline with manual INT8 and INT4 quantizers, calibrated GPTQ, and TorchAO's packed INT4 kernel on an NVIDIA RTX 3090. I measured WikiText-2 perplexity, persistent model storage, prefill latency, decode throughput, and peak GPU allocation."
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 1,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > Quantization Methods",
+    "text": "## Quantization Methods\n\nI implemented per-tensor and per-output-channel INT8, per-channel INT4, group-128 INT4 with and without packing, and a GPTQ group-128 INT4 variant. Packing stores two INT4 codes in one byte. Manual packed INT4 and GPTQ unpack codes and reconstruct BF16 weights during the forward pass. The TorchAO path uses its own tiled packed INT4 format and weight-only kernel with BF16 activations. The lab quantizes 168 linear projections in the transformer blocks and keeps the original embeddings, normalization layers, tied output head, and biases."
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 2,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > BF16 and INT8 Benchmark Results",
+    "text": "## BF16 and INT8 Benchmark Results\n\nQwen2.5-0.5B on an RTX 3090. Perplexity uses 65,535 scored WikiText-2 test tokens. Decode throughput is for batch 1 with a 128-token prompt and 32 generated tokens.\n\n| Weights | Perplexity | Persistent MiB | Decode tokens/s |\n| --- | ---: | ---: | ---: |\n| BF16 baseline | 14.097 | 942.29 | 52.45 |\n| Per-tensor INT8 | 14.699 | 601.04 | 38.82 |\n| Per-channel INT8 | 14.129 | 602.20 | 38.95 |"
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 3,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > INT4 Benchmark Results",
+    "text": "## INT4 Benchmark Results\n\nQwen2.5-0.5B on an RTX 3090. Perplexity uses 65,535 scored WikiText-2 test tokens. Decode throughput is for batch 1 with a 128-token prompt and 32 generated tokens.\n\n| Weights | Perplexity | Persistent MiB | Decode tokens/s |\n| --- | ---: | ---: | ---: |\n| Per-channel INT4, unpacked | 30.719 | 602.20 | 38.71 |\n| Group-128 INT4, unpacked | 19.207 | 611.71 | 35.41 |\n| Group-128 INT4, packed | 19.207 | 441.08 | 20.34 |\n| TorchAO group-128 INT4 | 18.593 | 462.20 | 28.41 |\n| GPTQ group-128 INT4 | 15.609 | 441.08 | 19.00 |"
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 4,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > Storage, Quality, and Speed Tradeoffs",
+    "text": "## Storage, Quality, and Speed Tradeoffs\n\nPer-channel INT8 cut persistent storage about 36% with perplexity changing from 14.097 to 14.129. Packing the same rounded group-128 INT4 codes reduced storage from 611.71 to 441.08 MiB and preserved 19.207 perplexity. GPTQ used WikiText-2 training activations for calibration and brought packed INT4 perplexity to 15.609 at the same 441.08 MiB. BF16 was fastest for prefill and decode across all four workloads. TorchAO decoded 27–40% faster than manual packed INT4 across the workloads. Manual packed INT4 had the lowest peak GPU allocation, including 491.69 MiB versus 998.11 MiB for BF16 at batch 1 with a 128-token prompt."
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 5,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > Measurement and Reproducibility",
+    "text": "## Measurement and Reproducibility\n\nThe comparison crossed batches of 1 and 4 with prompt lengths of 128 and 512 tokens. Each batch starts with a fresh KV cache and generates 32 tokens greedily. Prefill timing includes the first token, and decode throughput counts the remaining 31 steps. Persistent storage counts unique parameter and buffer storage and excludes KV cache. Peak PyTorch GPU allocation also includes inputs, KV cache, and temporary tensors. The eight-variant table combines runs from November 9 and 10, 2026. The November 9 model revision went unrecorded, so cross-date comparisons carry checkpoint uncertainty."
+  },
+  {
+    "source": "llm_inference_03_quantization.md",
+    "chunk_id": 6,
+    "heading": "LLM Inference 03: Weight-Only Quantization Lab > Technologies and Sources",
+    "text": "## Technologies and Sources\n\nPython, PyTorch SDPA, Hugging Face Transformers and Datasets, CUDA, TorchAO, GPTQ, and WikiText-2. The repository includes a CPU matrix demo and tests, GPU benchmark presets, CSV exports, and plots. [GitHub repository](https://github.com/stefanind/llm-inference-03-quantization)\n\n- [Experimental logbook and eight-variant comparison](https://github.com/stefanind/llm-inference-03-quantization/blob/main/experimental_logbook/README.md)\n- [Measurement methods and provenance](https://github.com/stefanind/llm-inference-03-quantization/blob/main/experimental_logbook/methods.md)\n- [TorchAO packed-kernel experiment](https://github.com/stefanind/llm-inference-03-quantization/blob/main/experimental_logbook/07-torchao-int4.md)\n- [GPTQ calibration experiment](https://github.com/stefanind/llm-inference-03-quantization/blob/main/experimental_logbook/08-gptq-int4.md)"
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 0,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > Summary",
+    "text": "## Summary\n\nI built a GitHub course on token-level key-value cache eviction with PyTorch. The 14 Jupyter notebooks teach how to keep an LLM attention cache within a budget by choosing which past tokens remain directly attendable. The course runs offline on CPU after installation and uses synthetic tensors. Each notebook includes a worked example, a visualization, a PyTorch warm-up, an implementation exercise, tests, an integration lab, hints, and interview questions. Optional reference implementations live separately from the notebooks."
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 1,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > Which KV Entries to Keep",
+    "text": "## Which KV Entries to Keep\n\nThe KV-cache eviction course starts with FIFO and a fixed-storage sliding window, then adds protected attention sinks and a combined sink-plus-window policy. Heavy-hitter eviction ranks entries by cumulative or decayed attention. The heavy-hitter-plus-recency exercise assigns separate quotas to important and recent tokens. The attention-score lesson introduces stable softmax, reduction across heads, and a value-aware proxy. These lessons cover admission, budget enforcement, ties, reservations, and restoring chronological order after selection."
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 2,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > When to Evict and How to Allocate Capacity",
+    "text": "## When to Evict and How to Allocate Capacity\n\nThe KV-cache course distinguishes static selection after prefill, online dynamic eviction during generation, and periodic eviction with an overflow rule between ranking events. It covers per-KV-head selection and grouped-query attention (GQA), different budgets across transformer layers, and adaptive allocation from diminishing marginal gains. The final learned-eviction notebook trains a logistic scorer from scratch and covers feature leakage and distribution shift. Selection, timing, grouping, and capacity allocation can be combined within one policy."
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 3,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > KV Cache Invariants and Memory Accounting",
+    "text": "## KV Cache Invariants and Memory Accounting\n\nDuring prefill and decode, each layer stores key and value vectors for its tokens. Eviction removes a token's stored vectors from later attention while preserving the original conversation text. Absolute sequence positions stay stable as array offsets change during compaction. Keys, values, scores, and IDs must stay aligned. The course compares slicing, cloning, `index_select`, and head-specific `gather`. Its exercises distinguish retained entries, temporary candidate and scratch memory, and allocated storage. Masking entries in a fully allocated cache leaves its storage allocated."
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 4,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > Validation and Capstone",
+    "text": "## Validation and Capstone\n\nI included exercise tests, an optional reference implementation, and a validator that can run the course with Jupyter kernels. The capstone combines an online cache with sink and newest-token reservations, periodic score-based ranking, and adaptive budgets shared across layers and heads. Its proposed synthetic evaluation compares policies at the same payload budget using future attention mass and single-step attention-output error as offline diagnostics. The exercises validate cache mechanics on synthetic data. The capstone describes a separate real-model evaluation for quality, device memory, and serving latency."
+  },
+  {
+    "source": "llm_inference_04_kv_cache_eviction_policies.md",
+    "chunk_id": 5,
+    "heading": "LLM Inference 04: Token-Level KV-Cache Eviction Policies > Technologies and Sources",
+    "text": "## Technologies and Sources\n\nPython, PyTorch, Jupyter, and Matplotlib. The notebooks connect their teaching exercises to research including StreamingLLM, H2O, SnapKV, TOVA, PyramidKV, and Ada-KV. [GitHub repository and notebook map](https://github.com/stefanind/llm-inference-04-kv-cache-eviction-policies)\n\n- [Capstone and evaluation design](https://github.com/stefanind/llm-inference-04-kv-cache-eviction-policies/blob/main/CAPSTONE.md)\n- [Optional reference implementations](https://github.com/stefanind/llm-inference-04-kv-cache-eviction-policies/blob/main/solutions/reference.py)"
   },
   {
     "source": "pytorch_contribution.md",
@@ -555,43 +681,43 @@
     "source": "recruiter_faq.md",
     "chunk_id": 1,
     "heading": "Recruiter FAQ > What roles am I looking for?",
-    "text": "## What roles am I looking for?\nI am targeting roles in AI/ML engineering, data science, applied machine learning, research engineering, ML systems, and model evaluation. I am especially interested in roles that combine machine learning, software engineering, model evaluation, and practical deployment."
+    "text": "## What roles am I looking for?\nMy current target is LLM inference engineering. I want to work on model serving, request scheduling, KV-cache management, and GPU performance. My longer-term goal is to become a research engineer, where I can use that systems experience to implement research ideas and test them in reproducible experiments."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 2,
     "heading": "Recruiter FAQ > What is my background?",
-    "text": "## What is my background?\nI have a nontraditional background that combines philosophy, data science, machine learning, and applied AI work. I am completing an M.S. in Data Science at Seattle University and previously earned a B.A. in Philosophy from the University of British Columbia. My work emphasizes careful reasoning, technical execution, model interpretability, and practical business value."
+    "text": "## What is my background?\nMy background includes graduate study in Data Science at Seattle University, a B.A. in Philosophy from the University of British Columbia, and applied ML work. I now use that background to frame performance questions, design benchmarks, and investigate model behavior."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 3,
     "heading": "Recruiter FAQ > What are my strongest technical skills?",
-    "text": "## What are my strongest technical skills?\n- Python\n- PyTorch\n- SQL\n- Machine learning\n- Data cleaning and standardization\n- Model evaluation\n- Model interpretability\n- XGBoost\n- FastAPI\n- Docker\n- MLflow\n- Snowflake\n- Tableau\n- CUDA/C++ basics"
+    "text": "## What are my strongest technical skills?\n- Python, PyTorch, CUDA/C++, and Triton\n- LLM serving with FastAPI, continuous batching, chunked prefill, and KV caching\n- GPU profiling, CUDA Graphs, and controlled throughput and latency benchmarks\n- Weight-only quantization and evaluation of model quality and memory\n- Research implementation, activation analysis, and reproducible experiments"
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 4,
     "heading": "Recruiter FAQ > What are my strongest projects?",
-    "text": "## What are my strongest projects?\n- Tacoma Power machine learning capstone\n- GPT-2 Small reproduction in PyTorch\n- Beginner ML Deployment System\n- CUDA SGEMM / systems-oriented learning projects"
+    "text": "## What are my strongest projects?\n- Qwen3-4B streaming inference server with continuous batching and CUDA Graph decode\n- Weight-only quantization lab comparing BF16, INT8, INT4, GPTQ, and TorchAO\n- PyTorch KV-cache eviction course and capstone\n- CUDA SGEMM kernel benchmarks and TensorTonic Triton solutions\n- Transformer input-dependence analysis and GPT-2 Small reproduction"
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 5,
     "heading": "Recruiter FAQ > What makes me different from other candidates?",
-    "text": "## What makes me different from other candidates?\nI combine analytical philosophy, machine learning, and practical data science experience. My philosophy background gives me a strong orientation toward reasoning, definitions, evidence, and conceptual clarity. My technical projects show that I can move from theory into implementation, including modeling, deployment, interpretability, and infrastructure."
+    "text": "## What makes me different from other candidates?\nI approach inference problems by tracing behavior from the user request down through the scheduler, model, and GPU kernels. My philosophy background shapes how I define the question and check what the evidence supports. My applied ML work, including the Tacoma Power capstone, gave me practice explaining findings to the people who use them."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 6,
     "heading": "Recruiter FAQ > Why should a recruiter interview me?",
-    "text": "## Why should a recruiter interview me?\nA recruiter should interview me if they are looking for someone who can reason carefully, learn quickly, communicate clearly, and work across both technical and business contexts. My Tacoma Power project shows applied data science impact, while my GPT and deployment projects show deeper interest in AI systems and model implementation."
+    "text": "## Why should a recruiter interview me?\nMy inference server, quantization lab, and GPU projects show how I work. I build an implementation, choose a baseline, and investigate what the measurements say about latency, throughput, memory, and quality. I would bring that approach to a model-serving or inference performance team."
   },
   {
     "source": "recruiter_faq.md",
     "chunk_id": 7,
     "heading": "Recruiter FAQ > What kind of work energizes me?",
-    "text": "## What kind of work energizes me?\nI am energized by work that involves understanding complex systems, building models or tools, evaluating whether systems actually work, and explaining technical results clearly. I am especially interested in AI systems, model evaluation, mechanistic understanding, and applied machine learning."
+    "text": "## What kind of work energizes me?\nI enjoy finding where an inference system spends time or memory, implementing a change, and checking what it improves under real workloads. Over time I want to apply that combination of implementation and experimentation to research engineering."
   },
   {
     "source": "recruiter_faq.md",
@@ -644,8 +770,8 @@
   {
     "source": "research_input_dependence.md",
     "chunk_id": 7,
-    "heading": "Research Input Dependence Project > Recorded Results and an Example",
-    "text": "## Recorded Results and an Example\nMy committed v003 comparison tables contain 42 models and 830 model-layer rows for each of the four activation targets. This is evidence of a completed analysis across those recorded configurations, rather than only a proposed model list.\n\nFor Qwen2.5-0.5B's final recorded layer, layer 23, the mean IVRs are approximately 0.918 for `resid_post`, 0.724 for `resid_delta`, 0.635 for `attn_out`, and 0.749 for `mlp_out`. These means summarize positions and dimensions within that layer. They illustrate different profiles for the accumulated state and component writes in this experiment; they are not a universal ordering across all models or layers."
+    "heading": "Research Input Dependence Project > IVR Findings Across 42 Models",
+    "text": "## IVR Findings Across 42 Models\nI measured the input variation ratio (IVR) across 42 transformer models in my v003 input-dependence study. The committed results contain 830 model-layer rows for each of the four activation targets.\n\nAt Qwen2.5-0.5B's final recorded layer (layer 23), mean IVR across positions and dimensions was 0.918 for the residual state (`resid_post`), 0.724 for the net block write (`resid_delta`), 0.635 for the attention write (`attn_out`), and 0.749 for the MLP write (`mlp_out`). These rounded values describe that model and layer on the sampled WikiText-103 inputs."
   },
   {
     "source": "research_input_dependence.md",
@@ -681,7 +807,7 @@
     "source": "research_input_dependence.md",
     "chunk_id": 13,
     "heading": "Research Input Dependence Project > Source Snapshot",
-    "text": "## Source Snapshot\nReviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/research-input-dependence/tree/655cec457963635b75fcb0d91e4e36f4b42b20fa), commit `655cec457963635b75fcb0d91e4e36f4b42b20fa`. Primary evidence includes `README.md`, `configs/`, activation collection, running-statistics and IVR code, experiment orchestration, `tests/test_core.py`, the v003 manifest and comparison CSVs, and the v001 GPT-2 Small convergence and reliability CSVs. Numerical examples above are read from committed tables, not newly executed experiments."
+    "text": "## Source Snapshot\nReviewed on November 2, 2026, against [the repository snapshot](https://github.com/stefanind/research-input-dependence/tree/655cec457963635b75fcb0d91e4e36f4b42b20fa), commit `655cec457963635b75fcb0d91e4e36f4b42b20fa`. Primary evidence includes `README.md`, `configs/`, activation collection, running-statistics and IVR code, experiment orchestration, `tests/test_core.py`, the v003 manifest and comparison CSVs, and the v001 GPT-2 Small convergence and reliability CSVs."
   },
   {
     "source": "research_optimization_priors.md",
@@ -723,13 +849,13 @@
     "source": "resume.md",
     "chunk_id": 0,
     "heading": "My Resume Facts > Summary",
-    "text": "## Summary\nI am a Seattle-based data scientist and AI/ML engineer with a background in data science, machine learning, AI evaluation, ML deployment, and analytical philosophy. I am completing an M.S. in Data Science at Seattle University and have experience building ML analytics pipelines, researching Knowledge Distillation and Interpretability for AI, and developing AI/ML projects."
+    "text": "## Summary\nI am based in Seattle and am targeting LLM inference engineering, with a longer-term goal of research engineering. My recent projects focus on model serving, weight quantization, KV-cache policies, and GPU performance. My background includes data science at Seattle University, analytical philosophy, applied ML, and LLM evaluation."
   },
   {
     "source": "resume.md",
     "chunk_id": 1,
     "heading": "My Resume Facts > Key Facts",
-    "text": "## Key Facts\n- Name: Stefan Indic\n- Location: Seattle, WA\n- Website: stefanind.github.io\n- GitHub: stefanind\n- LinkedIn: in/stefanindic\n- Email: stefanindic@gmail.com\n- Current degree: Master of Science in Data Science, Seattle University\n- Expected graduation: June 2026\n- Prior degree: Bachelor of Arts in Philosophy with Distinction, University of British Columbia\n- Prior degree completion: May 2022\n- Current/recent role: Data Scientist, Seattle University Capstone with Tacoma Power\n- Prior role: Data Analyst at DataAnnotation\n- Target profile: Data scientist / AI/ML engineer with experience in ML pipelines, LLM evaluation, model interpretability, and deployment."
+    "text": "## Key Facts\n- Name: Stefan Indic\n- Location: Seattle, WA\n- Website: stefanind.github.io\n- GitHub: stefanind\n- LinkedIn: in/stefanindic\n- Email: stefanindic@gmail.com\n- Current degree: Master of Science in Data Science, Seattle University\n- Expected graduation: June 2026\n- Prior degree: Bachelor of Arts in Philosophy with Distinction, University of British Columbia\n- Prior degree completion: May 2022\n- Current/recent role: Data Scientist, Seattle University Capstone with Tacoma Power\n- Prior role: Data Analyst at DataAnnotation\n- Target role: LLM inference engineer, working toward research engineering."
   },
   {
     "source": "resume.md",
@@ -777,7 +903,7 @@
     "source": "resume.md",
     "chunk_id": 9,
     "heading": "My Resume Facts > Recruiter-Relevant Positioning",
-    "text": "## Recruiter-Relevant Positioning\nI am a data scientist and AI/ML engineer who combines applied ML engineering with strong analytical reasoning. My background includes building automated ML analytics pipelines, researching Knowledge Distillation and Mechanistic Intepretability, creating ML deployment systems, and rebuilding transformer architectures from scratch. My philosophy background supports my emphasis on clear reasoning, careful definitions, evidence, and interpretability."
+    "text": "## Recruiter-Relevant Positioning\nMy current focus is inference engineering. My streaming inference server, quantization lab, KV-cache eviction course, and CUDA and Triton work show how I study latency, throughput, memory, and model quality. I want to build deeper experience in inference systems and take that foundation into research engineering. My applied ML and philosophy background informs how I frame experiments and interpret results."
   },
   {
     "source": "resume.md",
@@ -820,6 +946,36 @@
     "chunk_id": 5,
     "heading": "Tacoma Power Project > Answer Boundaries",
     "text": "## Answer Boundaries\nI can discuss my data cleaning, modeling, interpretability, and business recommendations, including the finding that pole top condition was the dominant replacement driver. I do not claim that estimated cost savings were realized or that I was the sole owner of the entire project without supporting evidence."
+  },
+  {
+    "source": "tensortonic_solutions.md",
+    "chunk_id": 0,
+    "heading": "TensorTonic Solutions and Global Top-50 Ranking > Summary",
+    "text": "## Summary\n\nI reached the global top 50 on TensorTonic under the username `stefanindic`. My solutions focus on deep learning, PyTorch, LLM inference, and Triton GPU programming. I use the platform to implement algorithms and kernels from scratch, from backpropagation and attention through LLM serving schedulers and fused GPU kernels. My GitHub repository automatically syncs my verified TensorTonic solutions."
+  },
+  {
+    "source": "tensortonic_solutions.md",
+    "chunk_id": 1,
+    "heading": "TensorTonic Solutions and Global Top-50 Ranking > Deep Learning and PyTorch",
+    "text": "## Deep Learning and PyTorch\n\nMy TensorTonic solutions include a minimal autograd engine, manual backpropagation through a neural network, and PyTorch exercises for gradient updates, training loops, causal attention, and multi-head attention. I also implemented transformer components such as RMSNorm, rotary position embeddings, and SwiGLU. [Autograd problem](https://www.tensortonic.com/problems/dl-autograd) · [PyTorch multi-head attention problem](https://www.tensortonic.com/problems/pytorch-multi-head-attention)"
+  },
+  {
+    "source": "tensortonic_solutions.md",
+    "chunk_id": 2,
+    "heading": "TensorTonic Solutions and Global Top-50 Ranking > LLM Inference and Serving",
+    "text": "## LLM Inference and Serving\n\nMy inference solutions cover autoregressive decoding with a KV cache, grouped-query attention, speculative decoding, and weight quantization. I implemented PagedAttention block allocation and prefix-cache reuse, simulated continuous batching and decode-priority chunked prefill, and computed serving metrics such as time to first token and time per output token. [PagedAttention problem](https://www.tensortonic.com/problems/inference-paged-attention-allocation) · [Chunked prefill problem](https://www.tensortonic.com/problems/inference-chunked-prefill-scheduling)"
+  },
+  {
+    "source": "tensortonic_solutions.md",
+    "chunk_id": 3,
+    "heading": "TensorTonic Solutions and Global Top-50 Ranking > Triton GPU Kernels",
+    "text": "## Triton GPU Kernels\n\nMy Triton solutions include tiled and autotuned matrix multiplication, fused matmul with bias and ReLU, FlashAttention forward with online softmax, RMSNorm, and in-place KV-cache appends. They cover tile selection, masked loads and stores for partial tiles, FP32 accumulation, and stable reductions. [Triton FlashAttention problem](https://www.tensortonic.com/problems/triton-flash-attention-fwd) · [Triton matmul autotuning problem](https://www.tensortonic.com/problems/triton-matmul-autotune)"
+  },
+  {
+    "source": "tensortonic_solutions.md",
+    "chunk_id": 4,
+    "heading": "TensorTonic Solutions and Global Top-50 Ranking > Sources",
+    "text": "## Sources\n\nThe TensorTonic Solutions repository lists the verified exercises and links to their problem statements. The global top-50 placement is self-reported as of December 2, 2026. TensorTonic publishes current standings on its Global leaderboard. [GitHub solutions](https://github.com/stefanind/TensorTonic-Solutions) · [TensorTonic leaderboard](https://www.tensortonic.com/leaderboard)"
   },
   {
     "source": "world_model_dreamerv3.md",

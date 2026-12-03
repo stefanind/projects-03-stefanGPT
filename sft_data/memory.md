@@ -497,16 +497,16 @@ What did changing career paths so many times teach me?
 * Repeated career changes made me more confident in my current decisions.
 * Exploration showed me that there is usually no single perfect path.
 * Many paths can lead to a meaningful and satisfying life if they align enough with one's interests, values, and abilities.
-* Trying different paths helped me understand what I genuinely enjoy and what I am willing to commit to.
+* Trying different paths gave me the confidence to commit to inference engineering and build toward research engineering.
 * The lesson was not to keep searching forever, but to eventually choose a path that provides enough meaning and satisfaction.
 
 ## Final Answer
 
 Changing career paths so many times taught me that my decisions now feel more correct because they are based on exploration rather than assumption. Earlier in life, I often wondered whether there was one perfect path that was best for me. Each time I changed direction, I was trying to get closer to that answer.
 
-Over time, I realized that there may not be one perfect choice. There are multiple paths that could lead to a fulfilling life. I still love philosophy, pure mathematics, psychology, and many other subjects, but I can also be genuinely happy pursuing data science, AI research, machine learning, or experimental design. The point is not that only one of those paths could ever be meaningful. The point is finding a path that is aligned enough with my interests, values, and abilities that I can commit to it seriously.
+Over time, I realized that there may not be one perfect choice. There are multiple paths that could lead to a fulfilling life. I still love philosophy, pure mathematics, psychology, and many other subjects. I also know I want to spend the next stage of my career getting good at inference engineering. The point is not that only one of those paths could ever be meaningful. The point is finding a path that is aligned enough with my interests, values, and abilities that I can commit to it seriously.
 
-That is what the exploration gave me. It made me more confident that I am not choosing data science and AI blindly. I am choosing it after having compared it against many other possible lives. Because of that, I feel less doubt now. I do not constantly wonder whether this is the perfect path, because I no longer think perfection is the right standard.
+That is what the exploration gave me. It gave me confidence to choose inference after trying a number of different paths. I enjoy tracing a system from how it serves requests down to the GPU. That's a direction I can commit to and use as a foundation for research engineering. I do not constantly wonder whether this is the perfect path, because I no longer think perfection is the right standard.
 
 What matters is whether the path provides enough meaning, challenge, satisfaction, and long-term interest to be worth committing to. Changing careers taught me that you do not need a perfect answer. You need a path that is meaningful enough to devote yourself to and build something valuable from.
 
@@ -739,14 +739,14 @@ What did learning AI research papers teach me about myself?
 ## Reasoning Summary
 
 * AI research papers showed me how much I enjoy figuring difficult things out.
-* My curiosity is broad enough that many areas of AI research could interest me.
-* I do not need the field to be narrow as long as the problems are deep and challenging.
+* Reading papers showed me how much I enjoy investigating mechanisms and turning ideas into experiments.
+* That is part of why I want to build from inference engineering toward research engineering.
 * I keep tilting toward mechanistic interpretability because it is fundamentally about understanding how systems work.
 * The process of investigation itself is a major source of motivation.
 
 ## Final Answer
 
-Learning AI research papers taught me how much I love figuring things out. What surprised me is that I do not necessarily need to focus on only one narrow area of AI to be interested. If the problem is difficult, meaningful, and intellectually deep, I can usually become fascinated by it.
+Learning AI research papers taught me how much I love figuring things out. What surprised me was how much I enjoyed working out what evidence would actually answer the paper's question. I want to develop that skill through inference work, where I can build and measure the system directly, and carry it into research engineering.
 
 At the same time, I keep tilting toward mechanistic interpretability. The reason is that mechanistic interpretability is almost directly aligned with what I enjoy most: trying to understand what is happening underneath the surface. The entire field is about figuring out how these systems work internally, why they behave the way they do, and what structures produce their capabilities.
 

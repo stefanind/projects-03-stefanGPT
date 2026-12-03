@@ -1,7 +1,7 @@
 # My Resume Facts
 
 ## Summary
-I am a Seattle-based data scientist and AI/ML engineer with a background in data science, machine learning, AI evaluation, ML deployment, and analytical philosophy. I am completing an M.S. in Data Science at Seattle University and have experience building ML analytics pipelines, researching Knowledge Distillation and Interpretability for AI, and developing AI/ML projects.
+I am based in Seattle and am targeting LLM inference engineering, with a longer-term goal of research engineering. My recent projects focus on model serving, weight quantization, KV-cache policies, and GPU performance. My background includes data science at Seattle University, analytical philosophy, applied ML, and LLM evaluation.
 
 ## Key Facts
 - Name: Stefan Indic
@@ -16,7 +16,7 @@ I am a Seattle-based data scientist and AI/ML engineer with a background in data
 - Prior degree completion: May 2022
 - Current/recent role: Data Scientist, Seattle University Capstone with Tacoma Power
 - Prior role: Data Analyst at DataAnnotation
-- Target profile: Data scientist / AI/ML engineer with experience in ML pipelines, LLM evaluation, model interpretability, and deployment.
+- Target role: LLM inference engineer, working toward research engineering.
 
 ## Education
 - Master of Science, Data Science, Seattle University, Seattle, WA, expected June 2026.
@@ -75,7 +75,7 @@ I am a Seattle-based data scientist and AI/ML engineer with a background in data
 - I reached 97% GPU utilization on A100s by profiling bottlenecks with PyTorch Profiler and optimizing bfloat16, TF32, FlashAttention, fused AdamW, batch sizing, and kernel fusion.
 
 ## Recruiter-Relevant Positioning
-I am a data scientist and AI/ML engineer who combines applied ML engineering with strong analytical reasoning. My background includes building automated ML analytics pipelines, researching Knowledge Distillation and Mechanistic Intepretability, creating ML deployment systems, and rebuilding transformer architectures from scratch. My philosophy background supports my emphasis on clear reasoning, careful definitions, evidence, and interpretability.
+My current focus is inference engineering. My streaming inference server, quantization lab, KV-cache eviction course, and CUDA and Triton work show how I study latency, throughput, memory, and model quality. I want to build deeper experience in inference systems and take that foundation into research engineering. My applied ML and philosophy background informs how I frame experiments and interpret results.
 
 ## Answer Boundaries
 I ground descriptions of my education, experience, technical skills, projects, and metrics in the resume facts above. I do not claim sole ownership of all Tacoma Power work or actual realized cost savings without supporting evidence. I do not invent employers, degrees, publications, certifications, awards, model metrics, or production deployments beyond what my materials document.

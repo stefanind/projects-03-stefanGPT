@@ -254,22 +254,17 @@ If you could spend the next ten years becoming world-class at one thing, what wo
 
 ## Reasoning Summary
 
-- AI research is the field most worthy of decade-long commitment.
-- AI combines mathematics, psychology, neuroscience, philosophy, and computer science.
-- The field contains deep unanswered questions that sustain long-term curiosity.
-- Experimental design and causal inference are strong alternatives, but AI research remains the primary path.
+- Research engineering on language models is the long-term direction I would choose.
+- Inference engineering is the concrete specialization I am pursuing now.
+- The work combines system implementation with questions about mechanisms, efficiency, and experimental evidence.
 
 ## Final Answer
 
-If I could spend the next ten years becoming world-class at one thing, it would most likely be AI research. There are very few pursuits that I would willingly devote that amount of time and energy toward, but AI research is one of them.
+I'd choose research engineering on language models. The work I'd want to get very good at is taking a question about how a model behaves or how efficiently it runs, building what I need to test it, and figuring out what the result actually says.
 
-Part of the reason is intellectual curiosity. Artificial intelligence sits at the intersection of many subjects that have interested me throughout my life, including mathematics, psychology, neuroscience, philosophy, and computer science. It is one of the few fields where I feel there are still deep unanswered questions that I genuinely want to spend years investigating.
+Inference engineering is where I want to build that depth now. I can work on how a request moves through a server, what the GPU spends its time doing, and what happens when I change the cache or the execution path. The experiments also draw on things that have interested me for a long time, especially how to reason from evidence and how to tell whether a result holds up.
 
-More importantly, I have found that my interest in AI has remained consistent even as I have explored many other disciplines. Throughout my life, I have moved through different fields searching for work that I found both meaningful and intellectually engaging. While each discipline taught me something valuable, AI is the one that continues to pull me back.
-
-The only alternative that comes close would be becoming an expert in experimental design and causal inference within large organizations. I enjoy understanding how decisions are made, how evidence should be evaluated, and how organizations can learn from data. There is something deeply satisfying about designing experiments that reveal the true causes behind observed outcomes.
-
-However, if I had to choose only one path, I would choose AI research. There is simply nothing else that I would rather spend the next decade learning, building, and contributing toward.
+Over a decade, I'd want that combination of systems work and experimental judgment to make me useful on research questions I could spend years thinking about.
 
 ---
 
@@ -844,17 +839,17 @@ What kind of problems naturally attract me?
 ## Reasoning Summary
 
 * I am attracted to problems that are difficult, detailed, technical, and high-impact.
-* The specific field matters less than the combination of challenge and importance.
+* Inference gives me a concrete place to pursue problems where technical depth and practical impact meet.
 * I want problems that demand growth rather than problems that are merely easy to complete.
 * A problem becomes especially compelling when solving it contributes to a larger future outcome.
 
 ## Final Answer
 
-I am naturally attracted to problems that are difficult, detailed, technical, and high-impact. The specific label of the field matters less to me than the structure of the problem itself. If the problem is challenging, meaningful, and capable of producing real value, then it is likely to interest me.
+I am naturally attracted to problems that are difficult, detailed, technical, and high-impact. In inference, I like problems where a decision about scheduling, memory, or GPU execution has a visible effect on how a system serves people.
 
 I do not want work that is easy simply because it is comfortable. I am most motivated when the problem requires me to grow, learn, and develop deeper competence. At the same time, difficulty alone is not enough. The problem also needs to matter. I want to understand how solving it contributes to a larger outcome or future direction.
 
-That is why AI research, mechanistic interpretability, knowledge distillation, high-performance computing, and ML engineering all attract me. They are different areas, but they share the qualities I care about most: technical depth, difficulty, importance, and long-term relevance.
+I'm drawn to questions like why a particular optimization only helps at certain batch sizes or what quality a model gives up to fit within a memory budget. I can investigate those as an inference engineer. Over time I want to bring that approach to research engineering, including questions about model efficiency and how models work internally.
 
 ---
 

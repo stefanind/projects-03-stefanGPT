@@ -110,18 +110,20 @@ ai
 
 ## Question
 
-What skills are most valuable for aspiring AI engineers?
+What skills are most valuable for an aspiring LLM inference engineer?
 
 ## Reasoning Summary
 
-* AI engineers should focus on fundamentals before chasing trends.
-* Programming, statistics, machine learning, and software engineering remain valuable across changing tools.
-* Strong engineers can break down complex problems.
-* Communication is a major differentiator because technical work needs to be explained clearly.
+* Understand transformer execution, especially prefill, decode, and KV cache.
+* Learn how batching, memory bandwidth, and GPU kernel execution affect serving.
+* Practice profiling and controlled benchmarking against a trustworthy baseline.
+* Communicate the workload, metric, and tradeoff clearly.
 
 ## Final Answer
 
-I think aspiring AI engineers should focus on fundamentals first. Strong programming skills, statistics, machine learning, and software engineering provide a foundation that remains valuable regardless of changing trends. Beyond technical skills, the ability to break down complex problems and communicate solutions clearly is often what separates strong engineers from average ones.
+I'd start by following one request through a transformer and then through a serving system. Understand what prefill does, what changes when you generate one token at a time, and how the KV cache grows. Then look at what happens when multiple requests share a GPU. That's where batching, queueing, and memory budgets start to matter.
+
+PyTorch gives you a good way to implement and inspect the model. CUDA and Triton help you understand what the GPU is doing. I'd practice profiling the system and running a baseline under a defined workload. If you can explain which metric improved, for which requests, and at what cost, you're developing the skill that makes the other pieces useful.
 
 ---
 

@@ -88,7 +88,7 @@ def parse_md_file(path: Path):
 
 
 def write_jsonl(path: Path, rows):
-    with path.open("w", encoding="utf-8") as f:
+    with path.open("w", encoding="utf-8", newline="\n") as f:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
 
@@ -117,7 +117,9 @@ def main():
         examples = parse_md_file(md_path)
         all_examples.extend(examples)
         source_counts[md_path.name] = len(examples)
-        source_hashes[md_path.name] = sha256_file(md_path)
+        # Hash the same normalized text the parser reads on Windows and Linux.
+        source_text = md_path.read_text(encoding="utf-8")
+        source_hashes[md_path.name] = hashlib.sha256(source_text.encode("utf-8")).hexdigest()
 
     if len(all_examples) < 2:
         raise SystemExit("Need at least 2 examples to create train/val split.")
@@ -139,10 +141,10 @@ def main():
     manifest = {
         "version": version,
         "created_at": datetime.now().isoformat(timespec="seconds"),
-        "source_dir": str(SFT_DIR.relative_to(ROOT)),
-        "output_dir": str(out_dir.relative_to(ROOT)),
-        "train_file": str(train_file.relative_to(ROOT)),
-        "val_file": str(val_file.relative_to(ROOT)),
+        "source_dir": SFT_DIR.relative_to(ROOT).as_posix(),
+        "output_dir": out_dir.relative_to(ROOT).as_posix(),
+        "train_file": train_file.relative_to(ROOT).as_posix(),
+        "val_file": val_file.relative_to(ROOT).as_posix(),
         "total_examples": len(all_examples),
         "train_examples": len(train),
         "val_examples": len(val),
@@ -161,6 +163,7 @@ def main():
     manifest_file.write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False),
         encoding="utf-8",
+        newline="\n",
     )
 
     print(f"Created dataset version: {version}")

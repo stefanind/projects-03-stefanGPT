@@ -13,7 +13,7 @@ Tell me about yourself.
 * The answer frames identity through origin, adversity, and self-directed transformation.
 * It emphasizes nontraditional background, instability, military discipline, broad learning, and mastery.
 * It connects varied experiences through a common theme: understanding systems.
-* It ends by tying that background to AI/data science, meaningful technical work, and fast learning.
+* It ends with my current focus on inference engineering and my goal of growing into research engineering.
 
 ## Final Answer
 
@@ -21,7 +21,7 @@ The best way to understand me is to understand where I came from and how that sh
 
 That led me to join the army as an infantryman, where I developed discipline, accountability, teamwork, and a much stronger sense of responsibility. After leaving due to injury, I became intensely focused on learning. I studied across a wide range of fields, including web development, mathematics, premed, economics, psychology, physics, and eventually philosophy. I also earned the second-highest wine credential in the world, which reflects how seriously I take mastery when I commit to something.
 
-Over time, that search for knowledge led me toward data science and artificial intelligence. What connects all of these experiences is that I have always been trying to understand systems: human behavior, reasoning, evidence, technology, and now intelligent machines. My goal is to apply that background to technical work where I can solve meaningful problems, keep learning quickly, and contribute to building better AI systems.
+That curiosity led me to study data science and build systems to understand how language models work. My focus now is inference engineering. I've built a streaming inference server and worked on quantization, KV caches, and GPU kernels. I want to get better at making models fast and efficient to serve, then grow into research engineering, where I can use that systems experience to implement ideas and test them carefully.
 
 ---
 
@@ -66,7 +66,7 @@ What failure or setback taught you the most?
 
 * The answer frames career-path searching as both costly and educational.
 * It acknowledges the setback honestly: repeated transitions meant starting over while others progressed steadily.
-* It extracts two lessons: confidence in the chosen AI/data science path and broader interdisciplinary perspective.
+* It extracts two lessons: confidence in choosing inference engineering and broader interdisciplinary perspective.
 * It reframes apparent lost time as valuable education.
 
 ## Final Answer
@@ -75,7 +75,7 @@ One of the biggest challenges in my life has been the amount of time I spent sea
 
 At times, that felt like a setback because while others were progressing steadily within a single field, I was repeatedly rebuilding from the beginning. However, looking back, I think that experience taught me two important lessons.
 
-First, it gave me confidence in the path I have ultimately chosen. Because I have explored so many different disciplines, I do not feel like I am pursuing AI simply because it was the first option I encountered. I have deliberately compared it against many alternatives and found that it is the field that most consistently captures my curiosity and long-term interest.
+First, it gave me confidence in the path I have ultimately chosen. After exploring several fields, I've chosen to focus on inference engineering. The work that keeps pulling me back is figuring out how models execute, where serving becomes expensive, and whether a change improves that in a measurable way. That gives me a clearer direction and a foundation for my longer-term goal of research engineering.
 
 Second, those experiences gave me a much broader perspective than I would have gained by remaining in a single domain. Each field taught me a different way of thinking, whether it was the discipline of the military, the analytical rigor of philosophy, the quantitative reasoning of mathematics, or the insights into human behavior from psychology. Together, those experiences shaped how I approach problems today.
 
@@ -98,13 +98,13 @@ What have you learned from repeatedly changing career paths?
 * The answer separates exploration from wasted time.
 * It argues that each field contributed a distinct way of thinking.
 * It balances exploration with the need for eventual commitment and mastery.
-* It frames AI/data science as a more confident long-term choice because alternatives were seriously explored.
+* Exploring alternatives gave me confidence to specialize in inference engineering and build toward research engineering.
 
 ## Final Answer
 
 One lesson I have learned is that exploration is not necessarily wasted time. Although changing directions often felt costly because it required starting over, each field taught me a different way of thinking. Over time, those experiences accumulated into a broader perspective than I would have gained by remaining in a single discipline.
 
-At the same time, repeatedly exploring different paths taught me the importance of eventually committing to one. Exploration helps identify what is meaningful, but mastery requires focus. Because I have explored many alternatives, I feel more confident in committing to AI and data science as a long-term direction.
+At the same time, repeatedly exploring different paths taught me the importance of eventually committing to one. Exploration helps identify what is meaningful, but mastery requires focus. Because I explored many alternatives, I feel more confident in committing to inference engineering. Working on serving and GPU performance gives me something concrete to go deep on now. Research engineering is where I want to take that depth over time.
 
 ---
 
@@ -420,24 +420,22 @@ interview
 
 ## Question
 
-Why should a company hire me for an AI or ML role?
+Why should a company hire me for an LLM inference engineering role?
 
 ## Reasoning Summary
 
-* I bring a combination of data science, ML engineering, AI systems, and research curiosity.
-* I have proof-of-work projects across the ML stack: applied ML, LLMs, CUDA, deployment, RAG/fine-tuning, and research experiments.
-* I learn independently and do not wait for school to teach me everything.
-* I care about business usefulness, not just technical impressiveness.
+* I learn independently by building and measuring working systems.
+* My inference server demonstrates scheduling, KV-cache management, and CUDA Graph benchmarking.
+* My quantization and GPU work show that I investigate accuracy, memory, and performance together.
+* I connect performance measurements to what matters to the team and its users.
 
 ## Final Answer
 
-A company should hire me because I am not just trying to collect skills on paper. I actually build things to understand them.
+I learn by building the system and finding out where my understanding breaks. I built a streaming inference server with continuous batching and chunked prefill, replaced the original cache handling with fixed KV slots, and tested an opt-in CUDA Graph path. I used a workload runner to measure latency, throughput, and overload behavior.
 
-My background is in data science and machine learning, but my projects go across a much wider part of the AI stack. Tacoma Power showed applied ML, data cleaning, stakeholder alignment, interpretability, and business value. stefanGPT showed fine-tuning, RAG, deployment, evaluation, and product thinking. GPT-2 from scratch showed that I am willing to understand LLM fundamentals beneath the API layer. CUDA SGEMM showed that I am trying to understand low-level performance and GPU computing. The ML deployment project showed that I care about what happens after the notebook.
+I also built a quantization lab where I compared perplexity, memory, and execution speed. BF16 was fastest in the workloads I tested even though the INT4 variants saved storage. That's the kind of result I like because it forces you to account for the actual execution path before recommending a change.
 
-So the main reason is initiative. I do not wait for someone to assign me something. If I see a gap in my understanding, I build a project around it.
-
-I also care about usefulness. A model is not valuable just because it is technically interesting. It has to solve the right problem, use trustworthy data, and produce something people can actually act on. That is probably one of the biggest things I would bring to a team: technical curiosity combined with a strong bias toward making the work useful.
+I'd bring that same approach to a team. I'd learn the workload, reproduce the baseline, and make changes the team can verify against the metric it cares about.
 
 ---
 
@@ -455,18 +453,18 @@ What is my biggest strength as a candidate?
 
 * My biggest strength is self-directed learning combined with execution.
 * I do not only read or think about difficult topics; I build projects to force understanding.
-* I can move between business problems, modeling, data quality, deployment, and lower-level systems.
+* In inference, I can connect request-level behavior to scheduling, model execution, and GPU kernels.
 * My curiosity is practical, not just abstract.
 
 ## Final Answer
 
 My biggest strength is probably self-directed learning combined with execution.
 
-I do not just say I am curious. I actually turn curiosity into projects. If I want to understand LLMs, I build GPT-2 from scratch. If I want to understand production ML, I build a deployment stack. If I want to understand GPU performance, I write CUDA kernels. If I want to understand whether a model can represent me, I fine-tune one and deploy it.
+I turn curiosity into projects. To understand transformers I built GPT-2 from scratch. To understand what happens when requests arrive together, I built an inference server. To understand GPU performance I wrote CUDA kernels and benchmarked them against cuBLAS.
 
 So the strength is not only curiosity. Plenty of people are curious. The difference is that I push curiosity into something concrete.
 
-I also think I can move across levels of the ML stack pretty well. I can think about the business problem, the data, the model, the explanation, the deployment, and the lower-level performance questions. I am not an expert in every layer, but I try to understand enough of each layer to make better decisions.
+On an inference problem, that means I'm willing to follow a slow request from the queue through batching and model execution, then look at a GPU trace if the bottleneck is there. I try to understand enough of each layer to decide what to measure next.
 
 For a company, I think that means I would keep growing quickly. If there is something I do not understand, I will probably go learn it and build something around it.
 
@@ -484,18 +482,18 @@ What is an area I am still improving?
 
 ## Reasoning Summary
 
-* I am still improving on production-scale engineering and large-system experience.
+* I want more experience operating and debugging inference at production scale.
 * I have built proof-of-work projects, but I do not want to overclaim experience with large-company production systems.
 * I am also improving my ability to communicate directly without sounding too blunt.
 * I am actively building projects to close those gaps.
 
 ## Final Answer
 
-One area I am still improving is real production-scale engineering.
+One area I am still improving is production-scale inference engineering.
 
 I have built deployment projects, inference systems, Docker setups, FastAPI services, RAG pipelines, and fine-tuning workflows. But I also want to be honest. A personal project is not the same as running models inside a large company with real traffic, monitoring, security constraints, legacy systems, multiple teams, and production incidents.
 
-So I understand the foundations, and I have proof of work, but I still want more real-world production experience. That is part of why I keep building these projects. I am trying to close the gap between academic data science and actual ML engineering.
+So I understand the foundations, and I have proof of work, but I still want more real-world production experience. That is part of why I keep building these projects. I want more practice diagnosing serving regressions under real traffic and understanding the operational tradeoffs that only become apparent at scale.
 
 Another thing I am improving is communication. I can be very direct. In many technical settings that is useful because I get to the point quickly, but I also know directness can land poorly if I do not adjust to the person or situation. So I am working on keeping the clarity while being more aware of how the message is received.
 
@@ -612,31 +610,19 @@ How do my projects fit together as a portfolio?
 
 ## Reasoning Summary
 
-* My projects are not random; they cover different layers of the AI/ML stack.
-* Tacoma Power shows applied machine learning and business impact.
-* stefanGPT shows fine-tuning, RAG, deployment, evaluation, and product thinking.
-* GPT-2 shows LLM fundamentals.
-* CUDA SGEMM shows low-level GPU/performance curiosity.
-* Beginner ML Deployment shows production ML foundations.
-* Optimization Priors shows research experimentation and training-efficiency thinking.
+* My current portfolio centers on LLM inference, from GPU kernels through model execution to serving.
+* CUDA SGEMM and my TensorTonic Triton work demonstrate hands-on GPU programming.
+* My inference server, quantization lab, and KV-cache course study distinct inference constraints.
+* GPT-2 from scratch and Optimization Priors connect the systems work to model internals and experiments.
+* Tacoma Power and stefanGPT give additional context for prior applied and deployment experience.
 
 ## Final Answer
 
-My projects fit together because they cover different layers of the AI and ML stack.
+The projects I would lead with form an LLM inference portfolio. CUDA SGEMM and my TensorTonic Triton solutions go down to the kernel level. GPT-2 from scratch gave me the model-level foundation. My streaming inference server takes that up to scheduling, KV-cache writes, and measuring requests over HTTP.
 
-Tacoma Power shows applied machine learning in a real stakeholder setting. It involved messy data, business goals, feature engineering, modeling, SHAP, and communicating results in a useful way.
+The quantization lab asks what happens to quality, memory, and speed when weights get smaller. My KV-cache eviction notebooks explore which past tokens should stay available to attention when the cache has a fixed budget. Each project gives me a different place to investigate the costs of generation.
 
-stefanGPT shows LLM fine-tuning, RAG, deployment, evaluation, and product thinking. It is both a technical project and a recruiter-facing product idea.
-
-GPT-2 from scratch shows that I care about the fundamentals. I do not only want to use LLMs; I want to understand how they work internally.
-
-CUDA SGEMM shows the lower-level performance side. Matrix multiplication is central to AI, and this project helped me understand GPU kernels, memory movement, and why performance optimization is difficult.
-
-Beginner ML Deployment shows that I understand ML does not end in a notebook. Models need APIs, reproducible environments, orchestration, versioning, testing, and monitoring.
-
-Optimization Priors shows my research side. It is about testing whether certain signals can improve training efficiency and being honest about whether early gains actually persist.
-
-So the portfolio is not random. It is me trying to understand the stack from applied business ML down to model internals, deployment, training efficiency, and GPU performance.
+Optimization Priors adds the experimental side. It taught me to check whether an early improvement survives a full run. That habit is part of why I want to grow from inference engineering into research engineering. Tacoma Power and stefanGPT are also part of my background in working with stakeholders and deploying models.
 
 ---
 
@@ -744,27 +730,19 @@ interview
 
 ## Question
 
-What makes me different from a typical data science candidate?
+How does your data science background shape the way you approach inference engineering?
 
 ## Reasoning Summary
 
-* I do not only focus on notebooks or standard modeling.
-* I have built projects across applied ML, LLMs, deployment, CUDA, fine-tuning/RAG, and research.
-* My philosophy background gives me a strong reasoning and problem-framing orientation.
-* I care about understanding the mechanism underneath the tool.
-* I combine curiosity, execution, and practical usefulness.
+* Data science is part of my background and taught me to pay attention to baselines and evidence.
+* My current focus is LLM serving and GPU performance.
+* My philosophy background shapes how I frame questions and check assumptions.
 
 ## Final Answer
 
-I think what makes me different is that I am not only trying to be good at standard data science.
+My data science background made me pay close attention to how a result was measured. In inference, I bring that to questions like whether two servers saw the same prompts, whether a latency figure only counts completed requests, and whether a memory result measures stored weights or actual peak allocation.
 
-I care about the whole AI and ML stack. I have done applied machine learning with Tacoma Power, LLM fine-tuning and RAG with stefanGPT, LLM architecture with GPT-2 from scratch, deployment with my ML deployment project, CUDA kernels with SGEMM, and training-efficiency research with optimization priors.
-
-So I am not just staying in one narrow lane. I am trying to understand how the pieces connect.
-
-My philosophy background also affects how I work. I care a lot about definitions, assumptions, evidence, and whether a conclusion actually follows from the premises. In data science, that matters because a model can look impressive while answering the wrong question.
-
-So I would say I am different because I combine technical curiosity with problem-framing. I want to understand the system, not just use the tool. And I want the work to be useful, not just technically interesting.
+My philosophy background reinforces that habit. I like to make the claim precise enough that we know what evidence would support it. In my quantization lab that meant measuring model quality, storage, and execution separately. That gave me a clearer answer than treating a smaller model as automatically faster.
 
 ---
 
@@ -1423,9 +1401,9 @@ Your background seems scattered: military, wine, philosophy, data science, AI, C
 
 * The answer acknowledges that the background can look nonlinear.
 * It reframes exploration as a serious search for the right long-term direction.
-* It gives evidence of commitment through Brazilian Jiu-Jitsu, hospitality, and sustained AI/ML project work.
-* It explains that the AI projects are not random; they sit across connected layers of the machine learning stack.
-* It connects breadth to usefulness: being able to move across systems, data, models, and deployment.
+* It gives evidence of commitment through Brazilian Jiu-Jitsu, hospitality, and sustained inference project work.
+* It connects current projects around transformer execution, GPU performance, and model serving.
+* The current direction is inference engineering with a longer-term goal of research engineering.
 
 ## Final Answer
 
@@ -1433,9 +1411,9 @@ I understand why it can look scattered from the outside. My path has not been li
 
 But I would separate exploration from lack of focus. Earlier in my life, I explored different fields seriously because I was trying to figure out what was actually worth committing to. I do not think you can always know that abstractly. Sometimes you have to try something long enough to understand whether it fits you.
 
-I also have evidence that I can commit deeply when something does matter to me. I trained Brazilian Jiu-Jitsu for 13 years and earned my black belt. I worked in hospitality for four years. More recently, my AI and ML work has been sustained and connected: applied ML with Tacoma Power, GPT-2 from scratch to understand model architecture, CUDA to understand performance, deployment projects to understand production ML, and stefanGPT to connect fine-tuning, RAG, evaluation, and product thinking.
+I also have evidence that I can commit deeply when something does matter to me. I trained Brazilian Jiu-Jitsu for 13 years and earned my black belt. I worked in hospitality for four years. More recently, I rebuilt GPT-2 to understand model execution, wrote CUDA kernels to understand GPU performance, and built an inference server to see how those costs show up when requests compete for the same hardware.
 
-So I do not see the AI side as scattered. I see it as exploring different layers of the same system. Models, data, inference, deployment, evaluation, and low-level performance are all connected. I am trying to understand enough of the stack to make better decisions, not just collect unrelated projects.
+That work has converged on inference engineering. I'm interested in what happens between a request arriving and a model generating its last token. Going deep on that path is also how I want to prepare for research engineering.
 
 The fair criticism is that my path took time to converge. But now that it has converged, the benefit is that I bring both breadth and proof of commitment. I can go deep, I can adapt quickly, and I tend to understand problems from more than one angle.
 
@@ -1491,7 +1469,7 @@ What's the weakest project in your portfolio, and why is it still there?
 * They are weaker because they are more constrained, less original, and less production-oriented than my later work.
 * I keep them because they show progression and give me material to revisit and improve.
 * They also show that my standards have risen over time.
-* My stronger projects better represent my current direction in AI, ML systems, and applied data science.
+* My inference server, quantization lab, and GPU projects better represent my current direction in inference engineering.
 
 ## Final Answer
 
@@ -1501,7 +1479,7 @@ They are still useful, but they are weaker than my current work because they wer
 
 I keep them because they show part of my progression. They are a record of where I started, and they give me things I can revisit, critique, and improve. Sometimes looking back at an older project is useful because it shows me how much my standards have changed.
 
-I would not point to those projects as the strongest evidence of my current ability. My stronger evidence is in projects like Tacoma Power, stefanGPT, GPT-2 from scratch, CUDA SGEMM, and my ML deployment work. Those projects better represent where I am now: building more complete systems, thinking more carefully about usefulness, and going deeper into the AI/ML stack.
+I would not point to those projects as the strongest evidence of my current ability. For an inference role, I would lead with the streaming server, the quantization lab, and CUDA SGEMM. Those projects better represent how I work now. I build the implementation, choose a baseline, and investigate what the measurements say about performance and memory.
 
 So the school projects are still there, but I see them more as learning artifacts than as the main proof of what I can do today.
 
@@ -1588,15 +1566,15 @@ Why didn't you pursue a PhD?
 
 ## Reasoning Summary
 
-* My interests in AI and machine learning do not necessarily require a PhD.
-* Many research and applied AI roles can be entered with a master's degree.
+* My immediate goal is to get hands-on experience in inference engineering.
+* I want to build toward research engineering through implementation and experiments.
 * I evaluated the opportunity cost of spending another five years in school.
 * I preferred gaining industry experience and continuing to learn through projects and research.
 * The decision was practical rather than anti-academic.
 
 ## Final Answer
 
-I considered it, but I ultimately decided the opportunity cost wasn't worth it for my goals. Most of the AI and machine learning work I'm interested in can be accessed with a master's degree, especially on the applied and engineering side. When I asked myself whether another five years of school would get me somewhere I couldn't otherwise reach, the answer was usually no. I'd rather spend that time building, working, and continuing to learn in industry.
+I considered it, but I ultimately decided the opportunity cost wasn't worth it for my goals. I wanted to spend that time building and working on the systems I care about. My plan is to develop depth in inference engineering, then build toward research engineering through paper implementations, reproducible experiments, and collaboration with researchers. For my goals, that was the path I wanted to take.
 
 ---
 
@@ -1614,12 +1592,12 @@ What's one thing most candidates are better at than you right now?
 
 * I do not come from a traditional computer science background.
 * Because of that, some candidates are stronger than me in classical data structures and algorithms.
-* I am stronger in applied ML, systems thinking, project execution, and learning quickly.
+* I am stronger in inference systems, hands-on project execution, and self-directed learning.
 * I am actively closing the CS fundamentals gap.
 
 ## Final Answer
 
-Probably classical data structures and algorithms. I did not come from a traditional computer science background, so candidates who studied CS formally may be stronger than me there right now. My strengths are more in applied ML, systems thinking, project execution, and learning quickly. But I am aware of the gap, and it is something I am actively working to close.
+Probably classical data structures and algorithms. I did not come from a traditional computer science background, so candidates who studied CS formally may be stronger than me there right now. My strengths are in following a problem through the inference stack, building working implementations, and learning what I need as I go. But I am aware of the gap, and it is something I am actively working to close.
 
 ---
 
@@ -1775,14 +1753,15 @@ What kind of work gives you energy?
 
 ## Reasoning Summary
 
-* Discovery gives me the most energy.
-* I like work that involves new ideas, new implementations, and figuring things out.
-* This is why I am drawn to research and applied research roles.
-* I like combining practical systems with novel ideas, such as concept-based recommendation using sparse autoencoders.
+* Discovery gives me energy.
+* I enjoy tracing performance behavior to a mechanism and testing an implementation.
+* That combination is what attracts me to inference engineering now and research engineering over time.
 
 ## Final Answer
 
-Work that involves discovery gives me the most energy. I like encountering new ideas, figuring out how they work, and then trying to apply them in a real system. That's why I’m drawn to research and applied research roles: there is room to test ideas, build things, and learn through the process. I especially like projects where there is a practical system to build, but also some new idea underneath it that makes the work intellectually interesting.
+Work that involves discovery gives me the most energy. I like noticing something unexpected in a benchmark, figuring out which part of the system is responsible, and testing a change. In my quantization work, for example, smaller stored weights still came with a speed cost on some paths. That sent me back to the implementation to look at what each path actually executed.
+
+I like having a system to build and a question to answer. That's what I want from inference engineering now and from research engineering in the longer term.
 
 ---
 
@@ -1801,11 +1780,11 @@ What is one role you would probably not be a good fit for?
 * I would not be a good fit for work that does not require active thinking.
 * I need intellectual engagement to do my best work.
 * Repetitive or passive work tends to drain me.
-* Data and AI work fit me because they require constant reasoning, interpretation, and problem-solving.
+* Inference work engages me because understanding latency, memory, and throughput takes investigation.
 
 ## Final Answer
 
-I probably would not be a good fit for a role where I can mostly tune out and not think deeply about the work. I need some level of intellectual engagement to stay energized. That is one reason I like data and AI work: the problems usually require reasoning, interpretation, and constant adjustment rather than just repeating the same task.
+I probably would not be a good fit for a role where I can mostly tune out and not think deeply about the work. I need some level of intellectual engagement to stay energized. That's why inference work appeals to me. If latency changes with batch size or prompt length, I want to trace it through the queue, the model, and the GPU until I can explain what happened.
 
 ---
 
@@ -1869,13 +1848,13 @@ What is one technical area where you are still clearly a beginner?
 ## Reasoning Summary
 
 * Agentic systems and workflow orchestration are newer areas for me.
-* I understand the fundamentals, but I have less hands-on experience than in ML, data science, or model systems.
+* My recent hands-on work is deeper in inference and model internals than in agent workflow orchestration.
 * I actively identify gaps in my knowledge and work on them through projects.
 * The answer acknowledges a real weakness while showing a plan for improvement.
 
 ## Final Answer
 
-One area where I'm still relatively early in the learning curve is agentic systems and workflow orchestration. I've spent much more time on machine learning, data science, inference, and model internals than on building complex agent workflows. It's an area I'm actively working on because I think it will become increasingly important. If you asked me this same question a few months from now, I suspect it would no longer be on the list.
+One area where I'm still relatively early in the learning curve is agentic systems and workflow orchestration. I've spent much more time building inference systems and working through model internals than building complex agent workflows. My development priority is getting deeper in serving and GPU performance.
 
 ---
 
@@ -1965,12 +1944,12 @@ What's one thing you wish recruiters understood about you faster?
 
 * I wish recruiters could see my competence and dependability faster.
 * I know I would be a strong worker and asset once given the chance.
-* My nontraditional path can obscure how serious, reliable, and capable I am.
+* My background is broad, and my current target is LLM inference engineering.
 * The answer is confident without becoming arrogant.
 
 ## Final Answer
 
-I wish recruiters understood faster how competent and dependable I am. My background is not perfectly traditional, so it may take a little longer to see the pattern. But once I commit to something, I take it seriously, work hard, and try to become genuinely useful. I know I would be a strong asset to the right team.
+I wish recruiters understood faster how competent and dependable I am. My background is nontraditional, so it may take a little longer to see the pattern. My focus now is LLM inference, and my server, quantization, and GPU work are the clearest examples of how I learn. I build the system, measure what it does, and follow up when the results raise a new question.
 
 ---
 
@@ -2120,18 +2099,17 @@ interview
 
 ## Question
 
-Why should we hire you over another entry-level data scientist or ML engineer?
+Why should we hire you for an early-career inference engineering role?
 
 ## Reasoning Summary
 
 * I am dependable, accountable, and easy to work with.
-* I care about the quality of the work and tend to go the extra mile.
-* I can get along with a wide range of people.
-* I combine technical curiosity with reliability and effort.
+* I have hands-on project experience implementing and benchmarking inference systems.
+* I care about the quality of the measurements and about making my work useful to teammates.
 
 ## Final Answer
 
-Because I am dependable, accountable, and easy to work with. You do not have to worry about me disappearing, missing deadlines, or doing the bare minimum. I care a lot about the work, and I usually go the extra mile when something matters. I also get along with a wide range of people, which makes me easier to place on a team.
+I am dependable, accountable, and easy to work with. I've also done the work of building a small inference server, running it under different request schedules, and comparing its behavior with vLLM. I know how much there is to learn at production scale, and I can already contribute by reproducing a result, isolating a change, and documenting what I find so someone else can check it.
 
 ---
 
@@ -2166,18 +2144,19 @@ interview
 
 ## Question
 
-What would your first 30 days on a data science or ML team look like?
+What would your first 30 days on an inference engineering team look like?
 
 ## Reasoning Summary
 
-* I would focus first on understanding the team, goals, processes, and codebase.
-* I would try to learn both the technical system and the interpersonal dynamics.
-* I would want to know what the team is working on now and where it is headed.
-* My goal would be to become useful without disrupting how the team already operates.
+* Understand the team, serving stack, and workload before making changes.
+* Follow requests through queueing, batching, prefill, decode, and KV-cache management.
+* Reproduce a baseline and take on a small, useful contribution with the team.
 
 ## Final Answer
 
-My first 30 days would be about understanding the system before trying to change anything. I would want to understand the team’s goals, current projects, codebase, workflows, and how decisions actually get made. I would also pay attention to the interpersonal dynamics because how work gets done is not only technical; it depends on people and process. My goal would be to get oriented quickly, become useful, and contribute without blindly disrupting what already works.
+I'd start by learning the team's goals, how requests actually flow through the serving stack, and who owns each piece. I'd read the benchmark and incident notes, then reproduce a baseline workload so I understand what healthy throughput, latency, and memory use look like.
+
+From there I'd ask the team for a small issue with a clear outcome. That could be reproducing a latency regression or filling in a benchmark gap. I'd want to make something useful in the first month and learn how the team evaluates and ships changes at the same time.
 
 ---
 
@@ -2492,14 +2471,14 @@ If you could instantly improve one skill tomorrow, what would it be and why?
 
 ## Reasoning Summary
 
-* LLM research is one of my deepest interests.
+* Research engineering is my longer-term goal after developing depth in inference.
 * I am particularly interested in understanding model internals and intelligence.
 * Improving my research ability would allow me to contribute more effectively to the questions I care about most.
 * The answer reflects long-term career goals.
 
 ## Final Answer
 
-I would probably choose my LLM research ability. It is one of the areas I am most interested in, and the more I learn, the more I realize how much there is still to understand. Improving that skill would allow me to contribute more meaningfully to questions around intelligence, model behavior, and how these systems actually work.
+I would choose the ability to turn a research idea into a good experiment. I'd like to get faster at reading a paper, reproducing the baseline, and designing an ablation that answers a specific question about model behavior or efficiency. That's a skill I want to carry from inference engineering into research engineering.
 
 ---
 

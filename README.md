@@ -11,6 +11,10 @@ v002 is currently deployed and operational on my github pages. Try it out: https
 
 Later on I will add more robust evaluation.
 
+The chat core now routes between RAG and direct answers. RunPod, FastAPI, and
+evaluation share one workflow and model loader. An unrecognized routing label
+uses RAG. See [the chat-core contract and checks](docs/chat_core.md).
+
 
 ## v001 specs
 
@@ -32,30 +36,29 @@ Added CI/CD via Github Actions for CI and RunPod Serverless for CD.
 
 Changed from 0.2 val set to 0.1 because training data is precious and hard to make.
 
-## quick install and run commands
+## v003 training and evaluation on a RunPod GPU pod
 
-Note: this assumes running on an instance that has CUDA and torch already
+Use a CUDA pod with BF16 support and a checkout that includes `data/v003`,
+`configs/qwen_lora_v003.json`, the routed backend, and the rebuilt `rag_index`.
+Install the pinned dependencies into the pod's Python environment.
 
-git clone https://github.com/stefanind/stefanGPT
+```bash
+python -m pip install -r requirements.txt 'httpx>=0.27,<1'
+python -m unittest discover -s tests -v
+python scripts/validate_jsonl.py v003
+python scripts/check_token_lengths.py v003
+python scripts/train_qlora.py configs/qwen_lora_v003.json
+```
 
-pip install --upgrade pip  
-pip install -r requirements.txt  
+Training saves the adapter and tokenizer under `outputs/v003-qwen-stefan-lora`.
+Evaluate that directory on the same pod using fresh result filenames.
 
----
+```bash
+python scripts/run_eval.py outputs/v003-qwen-stefan-lora evals/results_v003_routing.jsonl evals/scores_v003_routing.csv --questions evals/routing_questions.jsonl
+python scripts/run_eval.py outputs/v003-qwen-stefan-lora evals/results_v003_routed.jsonl evals/scores_v003_routed.csv
+```
 
-create data:  
-python scripts/build_sft_jsonl.py (put version here)  
-
-validate data:  
-python scripts/validate_jsonl.py (put version here)  
-
-training:  
-python scripts/train_qlora.py configs/qwen_lora_v002.json  
-
-training writes metrics and run metadata locally in the adapter output folder
-
-evaluation:  
-python scripts/run_eval.py outputs/v002-qwen-stefan-lora evals/results_v002.jsonl evals/scores_v002.csv  
-
-command for VERIFYING CUDA + TORCH, if needed  
-python -c "import torch; print(torch.__version__); print(torch.cuda.is_available()); print(torch.version.cuda)"  
+These pod evaluations load the local adapter directory. A separate RunPod
+Serverless staging test uses a worker image containing the routed backend and
+RAG index, with `DEPLOYMENT_ENV=staging` selecting a manifest that points at
+the published v003 adapter. The production manifest currently selects v002.

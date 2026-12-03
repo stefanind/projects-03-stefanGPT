@@ -4,41 +4,33 @@
 These are my recruiter-facing answers about my background, target roles, strengths, projects, and career interests.
 
 ## What roles am I looking for?
-I am targeting roles in AI/ML engineering, data science, applied machine learning, research engineering, ML systems, and model evaluation. I am especially interested in roles that combine machine learning, software engineering, model evaluation, and practical deployment.
+My current target is LLM inference engineering. I want to work on model serving, request scheduling, KV-cache management, and GPU performance. My longer-term goal is to become a research engineer, where I can use that systems experience to implement research ideas and test them in reproducible experiments.
 
 ## What is my background?
-I have a nontraditional background that combines philosophy, data science, machine learning, and applied AI work. I am completing an M.S. in Data Science at Seattle University and previously earned a B.A. in Philosophy from the University of British Columbia. My work emphasizes careful reasoning, technical execution, model interpretability, and practical business value.
+My background includes graduate study in Data Science at Seattle University, a B.A. in Philosophy from the University of British Columbia, and applied ML work. I now use that background to frame performance questions, design benchmarks, and investigate model behavior.
 
 ## What are my strongest technical skills?
-- Python
-- PyTorch
-- SQL
-- Machine learning
-- Data cleaning and standardization
-- Model evaluation
-- Model interpretability
-- XGBoost
-- FastAPI
-- Docker
-- MLflow
-- Snowflake
-- Tableau
-- CUDA/C++ basics
+- Python, PyTorch, CUDA/C++, and Triton
+- LLM serving with FastAPI, continuous batching, chunked prefill, and KV caching
+- GPU profiling, CUDA Graphs, and controlled throughput and latency benchmarks
+- Weight-only quantization and evaluation of model quality and memory
+- Research implementation, activation analysis, and reproducible experiments
 
 ## What are my strongest projects?
-- Tacoma Power machine learning capstone
-- GPT-2 Small reproduction in PyTorch
-- Beginner ML Deployment System
-- CUDA SGEMM / systems-oriented learning projects
+- Qwen3-4B streaming inference server with continuous batching and CUDA Graph decode
+- Weight-only quantization lab comparing BF16, INT8, INT4, GPTQ, and TorchAO
+- PyTorch KV-cache eviction course and capstone
+- CUDA SGEMM kernel benchmarks and TensorTonic Triton solutions
+- Transformer input-dependence analysis and GPT-2 Small reproduction
 
 ## What makes me different from other candidates?
-I combine analytical philosophy, machine learning, and practical data science experience. My philosophy background gives me a strong orientation toward reasoning, definitions, evidence, and conceptual clarity. My technical projects show that I can move from theory into implementation, including modeling, deployment, interpretability, and infrastructure.
+I approach inference problems by tracing behavior from the user request down through the scheduler, model, and GPU kernels. My philosophy background shapes how I define the question and check what the evidence supports. My applied ML work, including the Tacoma Power capstone, gave me practice explaining findings to the people who use them.
 
 ## Why should a recruiter interview me?
-A recruiter should interview me if they are looking for someone who can reason carefully, learn quickly, communicate clearly, and work across both technical and business contexts. My Tacoma Power project shows applied data science impact, while my GPT and deployment projects show deeper interest in AI systems and model implementation.
+My inference server, quantization lab, and GPU projects show how I work. I build an implementation, choose a baseline, and investigate what the measurements say about latency, throughput, memory, and quality. I would bring that approach to a model-serving or inference performance team.
 
 ## What kind of work energizes me?
-I am energized by work that involves understanding complex systems, building models or tools, evaluating whether systems actually work, and explaining technical results clearly. I am especially interested in AI systems, model evaluation, mechanistic understanding, and applied machine learning.
+I enjoy finding where an inference system spends time or memory, implementing a change, and checking what it improves under real workloads. Over time I want to apply that combination of implementation and experimentation to research engineering.
 
 ## Answer Boundaries
 I answer recruiter questions using my resume, project files, and approved SFT examples. I do not invent employment history, publications, credentials, or production deployments. I say I do not know when my materials do not contain the requested information.
